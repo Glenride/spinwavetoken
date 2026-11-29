@@ -7,7 +7,7 @@ Last updated: 2026-11-09
 
 An open letter · October 18, 2026
 ## $SPIN is now STANZA.
-A name should mean something before it means money. The work has to live up to the name.
+A name should mean something before it means money.
 That's why the token is now **STANZA**, by **SpinWave**. SpinWave is the database and storage layer of the Glenride think tank — the repository where scholars publish as stanzas and earn directly from reader licenses. STANZA is the mode of data transfer that powers it, represented by monetary value or attested certificates. One name for the work, one name for the money, and the straight line between them.
 ## What changed, plainly
 STANZA — the token going forward

@@ -58,17 +58,17 @@
 </nav>
 
 <p id="authError" class="auth-error" hidden></p>
-<header class="hero" id="top">
+<header class="hero" id="top" role="img" aria-label="Reynard slipping through the tower gate with scrolls, pages drifting toward outstretched hands">
   <canvas id="ember-canvas" aria-hidden="true"></canvas>
-  <img class="hero-img-mobile" src="painting-hero-gate.jpg" alt="Reynard slipping through the tower gate with scrolls, pages drifting toward outstretched hands">
   <div class="hero-grid">
     <div class="hero-copy">
       <h1>The straight line.</h1>
-      <p class="hero-a">SpinWave is the database and storage layer of the Glenride think tank. STANZA is its mode of data transfer, represented by monetary value or by attested certificates, for recognizing scholars. Scholars earn it for manuscripts and datasets freed from paywalls; readers will use it to license that work directly.</p>
+      <p class="hero-line">Set knowledge free. Scholars honored, work anchored on Base.</p>
       <div class="hero-cta">
         <a class="btn" href="#notify">Run with Reynard</a>
-        <a class="btn-quiet" href="#verify">Verify a certificate</a>
+        <a class="btn-quiet" href="#verify">Verify a certificate →</a>
       </div>
+      <p class="hero-proofline">STANZA live on Base · 3 works licensing live</p>
     </div>
     <div class="hero-panel">
       <div class="hero-chip chip-top"><span class="chip-k">STANZA</span>Live on Base</div>
@@ -81,7 +81,6 @@
           <div class="row"><span class="k">Tiers</span><span class="v">$1 / $25 / $150 / $500</span></div>
         </div>
       </div>
-      <div class="hero-painting"><img src="painting-hero-gate.jpg" alt="Reynard slipping through the tower gate with scrolls, pages drifting toward outstretched hands"></div>
       <div class="hero-chip chip-bottom"><span class="chip-k">Cross-Chain licensing</span>live</div>
     </div>
   </div>
@@ -96,12 +95,20 @@
 </div>
 <section class="wrap section-pad">
   <h2 class="section-title">How it works</h2>
+  <div class="def-card">
+    <div class="mini-ui">
+      <div class="row"><span class="k">SpinWave</span><span class="v">Database &amp; storage layer, Glenride think tank</span></div>
+      <div class="row"><span class="k">STANZA</span><span class="v">Mode of transfer — money or attested certificates</span></div>
+      <div class="row"><span class="k">Scholars</span><span class="v">Earn STANZA for manuscripts &amp; datasets</span></div>
+      <div class="row"><span class="k">Readers</span><span class="v">License the work directly</span></div>
+    </div>
+  </div>
   <div class="steps">
     <div class="step">
       <span class="step-mark">1</span>
       <div>
         <h3>Submit in ThinkTank OS</h3>
-        <p>Drafts are submitted in ThinkTank OS. SpinWave does not accept submissions.</p>
+        <p>Drafts go in through ThinkTank OS.</p>
       </div>
     </div>
     <div class="step">
@@ -115,34 +122,48 @@
       <span class="step-mark">3</span>
       <div>
         <h3>Anchored on Base, certified</h3>
-        <p>A record is certified only when its Base anchor has confirmed. Pending is not a certificate.</p>
+        <p>Certified only when the Base anchor confirms.</p>
       </div>
     </div>
   </div>
 </section>
 <section class="wrap" id="facts">
-  <h2 class="section-title">Recognition</h2>
-  <ul class="ticks">
-    <li><strong>25,000 STANZA</strong> — accepted manuscript</li>
-    <li><strong>40,000 STANZA</strong> — accepted dataset</li>
-    <li><strong>55,000 STANZA</strong> — dataset with a worked example</li>
-    <li><strong>60% of every reader license</strong> — straight to the scholar</li>
-  </ul>
-  <p class="fine">It is not an investment, and it is not trading yet: the contract is live, the pool is deployed, and no market has formed.</p>
-</section>
-<section id="verify" class="wrap">
-  <h2 class="section-title">Verify a certificate</h2>
-  <p class="fine center">Anyone can check a SpinWave certificate here, with no sign-in. Enter a record ID, a certificate ID, or a Base transaction hash.</p>
-  <div class="verify-row">
-    <input type="text" id="verify-input" placeholder="Record ID, certificate ID, or Base hash" aria-label="Record ID, certificate ID, or Base hash">
-    <button class="btn" type="button" id="verify-btn">Verify</button>
+  <div class="container-card">
+    <div class="container-head">
+      <h2>Recognition</h2>
+      <p class="head-note">Not an investment. Contract live, pool deployed, no market yet.</p>
+    </div>
+    <div class="recog-grid">
+      <div class="recog-card">
+        <div class="mini-ui">
+          <div class="row"><span class="k">Manuscript</span><span class="v">25,000 STANZA</span></div>
+          <div class="row"><span class="k">State</span><span class="v">Accepted</span></div>
+        </div>
+        <h3>Accepted manuscript</h3>
+      </div>
+      <div class="recog-card">
+        <div class="mini-ui">
+          <div class="row"><span class="k">Dataset</span><span class="v">40,000 STANZA</span></div>
+          <div class="row"><span class="k">State</span><span class="v">Accepted</span></div>
+        </div>
+        <h3>Accepted dataset</h3>
+      </div>
+      <div class="recog-card">
+        <div class="mini-ui">
+          <div class="row"><span class="k">Dataset + example</span><span class="v">55,000 STANZA</span></div>
+          <div class="row"><span class="k">Reader license</span><span class="v">60% to scholar</span></div>
+        </div>
+        <h3>Worked example &amp; licenses</h3>
+      </div>
+    </div>
   </div>
-  <p class="fine" id="verify-result" role="status" aria-live="polite"></p>
 </section>
+
 <section class="wrap" id="license">
   <div class="band">
     <h2>License a work</h2>
-    <p class="band-sub">Three manuscripts are live for licensing now, through STANZA Cross-Chain. Read $1, Citation $25, Commercial $150, Exclusive $500. One license has settled so far.</p>
+    <p class="band-sub">Three manuscripts live now. One license settled.</p>
+    <p class="band-sub">Read $1 · Citation $25 · Commercial $150 · Exclusive $500</p>
     <div class="band-rows">
         <div class="band-row">
           <div class="row-main">
@@ -169,11 +190,23 @@
   </div>
   <p class="fine center"><a href="https://crosschain.spinwave.tech/">License one at Cross-Chain</a> — pay from any chain, settle on Base, license recorded on-chain.</p>
 </section>
+<section id="verify" class="wrap">
+  <div class="card verify-card">
+    <h2 class="section-title">Verify a certificate</h2>
+    <p class="fine center">No sign-in. Record ID, certificate ID, or Base hash.</p>
+    <div class="verify-row">
+      <input type="text" id="verify-input" placeholder="Record ID, certificate ID, or Base hash" aria-label="Record ID, certificate ID, or Base hash">
+      <button class="btn" type="button" id="verify-btn">Verify</button>
+    </div>
+    <p class="fine" id="verify-result" role="status" aria-live="polite"></p>
+  </div>
+</section>
 <section class="wrap" id="journey">
   <p class="fine center"><a href="tale.html">The tale</a> &nbsp;·&nbsp; <a href="how.html">How it will work</a> &nbsp;·&nbsp;  <a href="trust.html">Trust Center</a> &nbsp;·&nbsp; <a href="token.html">Token status</a></p>
 </section>
 <section id="notify" class="wrap">
   <h2 class="section-title">Run with Reynard</h2>
+  <div class="cta-grid">
   <div class="card den-card" id="den-card">
       <h3>Den standing</h3>
       <p class="fine">Connect your wallet and the den will know you.</p>
@@ -187,7 +220,7 @@
       <p class="fine" id="den-note"></p>
     </div>
   <div class="card quest-mail">
-      <p>Prefer the quiet path? Leave your email and we&apos;ll write when Phase 1 opens.</p>
+      <p>Leave your email. We&apos;ll write when Phase 1 opens.</p>
       <form id="notify-form" novalidate>
         <label for="notify-email">Your email</label>
         <input id="notify-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
@@ -195,6 +228,7 @@
         <p id="form-note" role="status" aria-live="polite"></p>
       </form>
     </div>
+  </div>
 </section>
 <footer class="site-footer">
   <div class="foot-inner">

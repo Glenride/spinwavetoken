@@ -24,7 +24,7 @@ The address above is the only STANZA contract.
 
 Published: September 2026 · Updated: October 19, 2026
 ## THE TOKEN IS LIVE. Trading is not here yet.
-This page shows the token exactly as it stands — no more, no less. Live on Base.
+The token exactly as it stands. Live on Base.
 ## Is STANZA trading yet?
 No — not yet. The contract is live on Base and the pool is deployed, but no trade has ever executed, so there is no price. “Live” means the token exists on-chain; “trading” means a market has formed. We are at the first and not the second, and we will say so plainly until that changes.
 Contract status as of **October 19, 2026** — verify on [Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3).

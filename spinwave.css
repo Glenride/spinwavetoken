@@ -153,24 +153,43 @@ a:hover{color:var(--umber);}
   .nav-links.open .nav-drop .drop-menu a{display:block;padding:.35rem 0;color:var(--sepia);}
 }
 
-/* ---------- hero (Kindly composition, Reynard world) ---------- */
-.hero{position:relative;border-bottom:3px double var(--gold);overflow:hidden;}
+/* ---------- hero (full-bleed painting, headline + CTAs only) ---------- */
+.hero{
+  position:relative;display:flex;align-items:center;
+  min-height:min(88vh,720px);width:100%;
+  background:url('painting-hero-gate.jpg') center 35%/cover no-repeat, var(--umber);
+  border-bottom:3px double var(--gold);overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:0;
+  background:linear-gradient(92deg, rgba(22,15,9,.72) 0%, rgba(22,15,9,.5) 46%, rgba(22,15,9,.18) 78%),linear-gradient(0deg, rgba(22,15,9,.45) 0%, rgba(22,15,9,0) 42%);
+}
 .hero-grid{
+  position:relative;z-index:2;width:100%;
   display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
   gap:clamp(1.5rem,5vw,3.5rem);align-items:center;
   max-width:var(--page-max);margin:0 auto;
-  padding:clamp(2.5rem,7vw,4.5rem) clamp(1.25rem,5vw,2.5rem);
+  padding:clamp(3rem,8vw,5rem) clamp(1.25rem,5vw,2.5rem);
 }
-.hero-copy h1{margin-bottom:1.1rem;}
+.hero-copy h1{color:var(--vellum);text-shadow:0 2px 18px rgba(0,0,0,.7);margin-bottom:1rem;}
+.hero-line{color:var(--vellum);text-shadow:0 1px 12px rgba(0,0,0,.75);font-size:clamp(1.05rem,2vw,1.25rem);margin:0 0 1.4rem;}
+.hero-proofline{color:rgba(237,228,208,.92);text-shadow:0 1px 10px rgba(0,0,0,.8);font-size:.95rem;margin-top:1.2rem;font-family:'Cormorant Garamond',serif;font-variant:small-caps;letter-spacing:.08em;font-weight:600;}
+.def-card{max-width:52rem;margin:0 auto 1.8rem;background:var(--paper);border-radius:var(--radius-card);box-shadow:var(--shadow-card);padding:1.2rem 1.3rem;}
+.recog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;}
+.recog-card{background:var(--paper);border-radius:var(--radius-card);padding:1.3rem 1.4rem;box-shadow:var(--shadow-card);}
+.recog-card h3{font-size:1.2rem;margin-top:1rem;}
+.verify-card{max-width:52rem;margin:0 auto;}
+#notify .cta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem;align-items:start;}
+#notify .cta-grid .card{margin-top:0;}
 .hero-a{color:var(--sepia);font-size:clamp(1.05rem,2vw,1.2rem);line-height:1.65;max-width:34em;margin:0 0 1.6rem;}
 .hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;}
+.hero .btn-quiet{color:var(--vellum);border-color:rgba(237,228,208,.85);background:rgba(22,15,9,.45);}
+.hero .btn-quiet:hover{background:rgba(237,228,208,.92);color:var(--umber);}
 .hero-proof{margin-top:1.3rem;color:var(--sepia);font-size:.98rem;}
 .hero-proof .dot{display:inline-block;vertical-align:middle;margin-right:.45rem;}
 .hero-panel{
-  position:relative;border-radius:var(--radius-container);
-  background:linear-gradient(145deg,#E9B48A 0%,#D98A5F 45%,var(--burnt) 78%,var(--oxblood) 115%);
-  padding:clamp(1.4rem,3.5vw,2.2rem);
-  box-shadow:var(--shadow-lift);
+  position:relative;
+  padding:clamp(1.2rem,3vw,1.8rem);
 }
 .hero-card{
   background:var(--paper);border-radius:var(--radius-card);
@@ -187,12 +206,12 @@ a:hover{color:var(--umber);}
 .hero-chip .chip-k{display:block;font-family:'Cormorant Garamond',serif;font-variant:small-caps;letter-spacing:.08em;font-weight:700;color:var(--oxblood);font-size:.82rem;}
 .hero-chip.chip-top{top:.9rem;right:.9rem;}
 .hero-chip.chip-bottom{bottom:.9rem;left:.9rem;}
-.hero-painting{margin-top:1.1rem;border-radius:var(--radius-card);overflow:hidden;border:3px double rgba(237,228,208,.7);}
-.hero-painting img{display:block;width:100%;height:auto;}
-#ember-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;}
+#ember-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;}
 .hero-img-mobile{display:none;}
 @media(max-width:900px){
-  .hero-grid{grid-template-columns:1fr;}
+  .hero{min-height:0;background-position:center 30%;}
+  .hero::before{background:linear-gradient(180deg, rgba(22,15,9,.58) 0%, rgba(22,15,9,.42) 55%, rgba(22,15,9,.55) 100%);}
+  .hero-grid{grid-template-columns:1fr;padding-top:2.75rem;padding-bottom:2.75rem;}
   #ember-canvas{display:none;}
   .hero-chip.chip-bottom{position:static;margin-top:.8rem;display:inline-block;}
   .hero-chip.chip-top{position:static;display:inline-block;margin-bottom:.8rem;}

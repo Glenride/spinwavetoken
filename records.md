@@ -7,7 +7,7 @@ Last updated: 2026-11-05
 
 ## At a glance
 
-A record is certified only when its anchor has confirmed on Base. An anchor shown as pending is not a certificate, and a record without a payment reference was never paid through this pipeline.
+Certified only when the Base anchor has confirmed.
 
 | Field | What it means |
 |---|---|
@@ -21,7 +21,7 @@ A record is certified only when its anchor has confirmed on Base. An anchor show
 | Certificate | Issued only after the anchor confirms |
 
 ## Record
-A record is certified only when its anchor has confirmed on Base. An anchor shown as pending is not a certificate, and a record without a payment reference was never paid through this pipeline.
+Certified only when the Base anchor has confirmed.
 
 ## Related
 
