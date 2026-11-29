@@ -23,16 +23,15 @@ Amounts are counted in STANZA, never in dollars.
 The address above is the only STANZA contract.
 
 Published: September 2026 · Updated: October 19, 2026
-Live · Base
 ## THE TOKEN IS LIVE. Trading is not here yet.
-This page shows the token exactly as it stands — no more, no less.
+The token exactly as it stands. Live on Base.
 ## Is STANZA trading yet?
 No — not yet. The contract is live on Base and the pool is deployed, but no trade has ever executed, so there is no price. “Live” means the token exists on-chain; “trading” means a market has formed. We are at the first and not the second, and we will say so plainly until that changes.
 Contract status as of **October 19, 2026** — verify on [Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3).
 ## STANZA vs $SPIN — which one do I use?
 **STANZA.** It is the current token — contract `0xf629f16ba91086e266accc417d10742f76207ba3`, on Base and only Base. $SPIN (`0x4c972afefa2e4552307b87cf944e53136c361ba3`) was the first deployment, launched September 27, 2026; its pool never saw a single trade, and it is superseded. We keep it on record below so the history stays verifiable — but for anything you do, verify, or hold, STANZA is the one.
-↻ Rebrand · October 2026
 ## STANZA by SpinWave
+Rebrand, October 2026.
 SpinWave is the database and storage layer of the Glenride think tank. **STANZA** is the mode of data transfer, represented by monetary value or attested certificates. A name should mean something before it means money — the work has to live up to the name. [Read the open letter →](https://spinwave.tech/letter.html)
 | Fact | Detail |
 |---|---|

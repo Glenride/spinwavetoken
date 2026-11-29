@@ -6,7 +6,6 @@ Canonical: https://spinwave.tech/terms.html
 Last updated: 2026-11-09
 
 ## TERMS OF SERVICE
-Read it in five minutes
 The whole arrangement, without the legalese fog.
 ## The short version
 STANZA is a utility token for recognizing scholars and licensing their work. It is not an investment, and we make no promises about its value. Use the site, read everything, verify on-chain — that is the whole arrangement. By using spinwave.tech, you agree to these terms.

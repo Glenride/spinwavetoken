@@ -86,7 +86,9 @@ export async function onRequestGet({ request, env }) {
   const expiry = Math.floor(Date.now() / 1000) + 2592000;
   const sig = await hmacHex(env.WORKOS_API_KEY, `${email}.${expiry}`);
   const session = b64urlEncode(`${email}.${expiry}.${sig}`);
-  const headers = new Headers({ Location: '/' });
+  // Land signed-in visitors on the dashboard directly (index would
+  // bounce them there anyway; skip the extra hop).
+  const headers = new Headers({ Location: '/dashboard.html' });
   headers.append(
     'Set-Cookie',
     `sp_session=${session}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=2592000`,

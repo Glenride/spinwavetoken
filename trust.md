@@ -7,8 +7,7 @@ Last updated: 2026-11-09
 
 Published: 2026 · Updated: October 19, 2026
 ## TRUST CENTER
-The fox keeps honest books
-What is live, what is not, and what a pending recognition actually is. Written to be read in five minutes.
+What is live, what is not. Five minutes, plainly.
 ## On this page
 How recognition works
 What “pending” means

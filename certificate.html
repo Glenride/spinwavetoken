@@ -7,20 +7,28 @@
 <meta name="description" content="A SpinWave certificate, rendered from its canonical JSON. If this page and the JSON disagree, the JSON, the record, and the Base anchor win.">
 <link rel="alternate" type="text/markdown" href="https://spinwave.tech/certificate.md">
 <meta name="ai-summary" content="A SpinWave certificate, rendered from its canonical JSON. A certificate verifies only with a confirmed Base anchor (12 or more confirmations); if the page and the JSON disagree, the JSON, the record, and the anchor win.">
-<style>
-  body{font-family:Georgia,serif;color:#2E2419;background:#EDE4D0;margin:0;padding:2rem;line-height:1.7;}
-  .wrap{max-width:720px;margin:0 auto;background:#DCCFAF;border:3px double #A8894A;padding:2.5rem;}
-  h1{font-variant:small-caps;letter-spacing:.2em;color:#6E3232;text-align:center;}
-  .field{margin:.8rem 0;} .field b{font-variant:small-caps;letter-spacing:.08em;color:#6E3232;}
-  code{word-break:break-all;font-size:.85rem;}
-  .btn{font-variant:small-caps;letter-spacing:.15em;background:#6E3232;color:#EDE4D0;border:1px solid #6E3232;padding:.7rem 1.5rem;cursor:pointer;}
-  @media print{ body{background:#fff;padding:0;} .noprint{display:none;} }
-</style>
+<link rel="icon" href="spinwave-fox-icon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="spinwave.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="wrap">
+<nav class="nav noprint">
+  <a class="brand" href="/">
+    <span class="brand-seal" aria-hidden="true"><img src="spinwave-fox-icon.jpg" alt=""></span>
+    <span class="brand-word">SpinWave</span>
+  </a>
+  <nav class="nav-links" aria-label="Account">
+    <a href="/auth/login" id="authLogin">Sign in</a>
+    <span id="authSigned" class="auth-signed" hidden>Signed in · <a href="/auth/logout">Sign out</a></span>
+  </nav>
+</nav>
+<p id="authError" class="auth-error" hidden></p>
+<div class="cert-wrap">
   <h1>SpinWave Certificate</h1>
-  <p id="status">Loading certificate&hellip;</p>
+  <p class="cert-status" id="status">Loading certificate&hellip;</p>
   <div id="cert" hidden></div>
   <p class="noprint"><button class="btn" type="button" onclick="window.print()">Print / save as PDF</button> &nbsp; <a id="json-link" href="#">Canonical JSON</a> &nbsp; <a id="verify-link" href="#">Verify</a></p>
   <p><small>This page renders the canonical certificate JSON. If this page and the JSON disagree, the JSON, the SpinWave record, and the Base anchor win. A certificate verifies only with a confirmed anchor (12+ Base confirmations).</small></p>
@@ -51,6 +59,46 @@
       f('Document fingerprint', '<code>' + (d.document_fingerprint || '') + '</code>');
     cert.hidden = false;
   }).catch(function(){ st.textContent = 'Could not load the certificate right now.'; });
+})();
+</script>
+<script>
+/* Verified-state styling only: when the certificate script above reports
+   CERTIFIED, mark the status line so it renders in the verified teal.
+   This script never changes certificate data or the canonical JSON. */
+(function(){
+  var st = document.getElementById('status');
+  if (!st) return;
+  function mark(){ st.classList.toggle('certified', st.textContent.trim() === 'CERTIFIED'); }
+  new MutationObserver(mark).observe(st, { childList: true, characterData: true, subtree: true });
+  mark();
+})();
+</script>
+<script>
+/* ===== Sign-in state (WorkOS, live 2026-10-28): shows Signed in + Sign out when a session exists ===== */
+(function(){
+  "use strict";
+  var TEXT = {
+    workos_rejected: "The sign-in was declined. Try again.",
+    invalid_state: "The sign-in expired before it finished. Try again.",
+    not_owner: "That account isn't on the owner list. Sign in with dvaughnhouse@gmail.com.",
+    workos_unreachable: "The sign-in service couldn't be reached. Try again.",
+    not_configured: "Sign-in isn't configured right now. Try again in a bit."
+  };
+  var login = document.getElementById("authLogin");
+  var signed = document.getElementById("authSigned");
+  var err = document.getElementById("authError");
+  var m = window.location.hash.match(/^#auth_error=([^&]+)/);
+  if (m) {
+    var msg = TEXT[decodeURIComponent(m[1])];
+    if (msg && err) { err.textContent = msg; err.hidden = false; }
+    window.history.replaceState(null, "", window.location.pathname + window.location.search);
+  }
+  fetch("/api/me").then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+    if (d && d.email && login && signed) {
+      login.hidden = true;
+      signed.hidden = false;
+    }
+  }).catch(function(){});
 })();
 </script>
 </body>

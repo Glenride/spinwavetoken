@@ -10,113 +10,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --vellum:#EDE4D0; --parchment:#DCCFAF; --umber:#2E2419; --sepia:#4A3B28;
-    --oxblood:#6E3232; --olive:#5E5E3B; --gold:#A8894A;
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  html{scroll-behavior:smooth;}
-  body{font-family:'EB Garamond',Georgia,serif;background:var(--vellum);color:var(--umber);line-height:1.65;}
-  .wrap{max-width:820px;margin:0 auto;padding:0 1.4rem;}
-  /* ---------- nav ---------- */
-  .nav{
-    position:sticky;top:0;z-index:50;
-    display:flex;align-items:center;justify-content:space-between;gap:1rem;
-    padding:.65rem clamp(1.25rem,5vw,2.5rem);
-    background:rgba(237,228,208,.97);
-    border-bottom:3px double var(--gold);
-  }
-  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;flex:none;}
-  .brand-seal{width:38px;height:38px;border:2px double var(--gold);border-radius:50%;overflow:hidden;background:var(--parchment);flex:none;}
-  .brand-seal img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:sepia(.45) contrast(.92) brightness(1.03);}
-  .brand-word{font-family:'Cormorant Garamond',serif;font-variant:small-caps;letter-spacing:.28em;text-indent:.28em;font-weight:700;font-size:1.12rem;color:var(--umber);}
-  .nav-links{display:flex;gap:1.7rem;align-items:center;}
-  .nav-links > a{font-family:'Cormorant Garamond',serif;font-variant:small-caps;letter-spacing:.08em;font-weight:600;font-size:.98rem;color:var(--sepia);text-decoration:none;}
-  .nav-links > a:hover{color:var(--oxblood);}
-  .nav-links a.trust-link{
-    color:var(--oxblood);font-weight:700;
-    border:1.5px solid var(--gold);border-radius:999px;
-    padding:.28rem 1rem;white-space:nowrap;
-  }
-  .nav-links a.trust-link:hover{background:#83662A;color:#fff;}
-  .nav-drop{position:relative;}
-  .nav-drop .drop-menu{
-    display:none;position:absolute;top:100%;right:0;min-width:230px;
-    background:var(--umber);border:1px solid var(--gold);border-radius:6px;
-    padding:.5rem 0;box-shadow:0 10px 28px rgba(46,36,25,.3);z-index:100;
-  }
-  .nav-drop .drop-menu::before{
-    content:"";position:absolute;top:-.6rem;left:0;right:0;height:.6rem;
-  }
-  .nav-drop:hover .drop-menu{display:block;}
-  .nav-drop .drop-menu a{
-    display:block;padding:.55rem 1.25rem;color:var(--parchment);text-decoration:none;
-    font-size:.95rem;letter-spacing:.03em;white-space:nowrap;
-  }
-  .nav-drop .drop-menu a:hover{color:var(--gold);background:rgba(168,137,74,.14);}
-  .nav-drop .drop-menu a.drop-home{border-bottom:1px solid rgba(168,137,74,.35);margin-bottom:.35rem;padding-bottom:.7rem;font-weight:700;}
-  @media(max-width:760px){.nav-links{display:none;}}
-  .hero{padding:3.2rem 0 1.6rem;text-align:center;}
-  .kicker{letter-spacing:.28em;text-transform:uppercase;font-size:.8rem;color:var(--oxblood);margin:.1rem 0 .8rem;}
-  h1{font-size:2.6rem;font-weight:600;letter-spacing:.04em;margin-bottom:.7rem;}
-  .sub{font-style:italic;color:var(--sepia);font-size:1.12rem;max-width:34rem;margin:0 auto;}
-  .onpage{margin:1.8rem 0 0;padding:1rem 1.2rem;border:1px solid var(--gold);background:rgba(255,255,255,.4);}
-  .onpage h2{font-size:.85rem;letter-spacing:.24em;text-transform:uppercase;color:var(--sepia);margin-bottom:.6rem;}
-  .onpage a{display:inline-block;margin:.22rem .5rem .22rem 0;padding:.28rem 1rem;border:1px solid var(--gold);border-radius:999px;font-size:.92rem;color:var(--umber);text-decoration:none;background:rgba(255,255,255,.35);}
-  .onpage a:hover{background:#83662A;color:#fff;}
-  section.block{margin:2.6rem 0;scroll-margin-top:5.5rem;}
-  section.block h2{font-size:1.7rem;font-weight:600;margin-bottom:.4rem;color:var(--umber);}
-  section.block h2 .rule{display:block;width:3.2rem;height:3px;background:var(--gold);margin-top:.45rem;}
-  section.block p{margin:.7rem 0;color:var(--sepia);font-size:1.06rem;}
-  section.block p strong{color:var(--umber);}
-  .card{background:rgba(255,255,255,.5);border:1px solid var(--gold);padding:1.3rem 1.4rem;margin:1rem 0;}
-  .live-list{list-style:none;margin:.6rem 0;}
-  .live-list li{display:flex;gap:.7rem;align-items:baseline;padding:.5rem 0;border-bottom:1px dotted rgba(168,137,74,.6);}
-  .chip{display:inline-flex;align-items:center;gap:.45rem;font-size:.95rem;}
-  .dot{width:.6rem;height:.6rem;border-radius:50%;flex:none;}
-  .dot.live{background:var(--olive);box-shadow:0 0 0 3px rgba(94,94,59,.18);}
-  .dot.pending{background:#C9973F;box-shadow:0 0 0 3px rgba(201,151,63,.18);}
-  .dot.locked{background:var(--oxblood);}
-  .lbl{font-weight:600;}
-  .risk-list{list-style:none;margin:.8rem 0;}
-  .risk-list li{padding:.65rem 0 .65rem 2rem;position:relative;border-bottom:1px dotted rgba(168,137,74,.6);color:var(--sepia);}
-  .risk-list li::before{content:"⚠";position:absolute;left:.2rem;color:var(--oxblood);}
-  .risk-list li strong{color:var(--umber);}
-  .btn{display:inline-block;margin-top:.8rem;padding:.6rem 1.4rem;background:var(--umber);color:var(--vellum);text-decoration:none;letter-spacing:.1em;font-size:.95rem;border:2px solid var(--umber);}
-  .btn:hover{background:var(--oxblood);border-color:var(--oxblood);}
-  /* ---------- footer ---------- */
-  .site-footer{
-    margin-top:clamp(4rem,10vw,6rem);
-    background:var(--umber);
-    color:var(--parchment);
-    border-top:4px solid var(--gold);
-    padding:3.5rem 0 2.75rem;
-  }
-  .site-footer .foot-inner{max-width:900px;margin:0 auto;padding:0 clamp(1.25rem,5vw,2.5rem);}
-  .site-footer .seal-mark{color:var(--gold);font-size:1.6rem;display:block;text-align:center;margin-bottom:1.25rem;}
-  .site-footer .foot-tag{text-align:center;font-size:1.08rem;line-height:1.6;max-width:36rem;margin:0 auto 1.5rem;color:var(--parchment);}
-  .site-footer .foot-contract{text-align:center;margin:0 0 1.5rem;}
-  .site-footer .contract{
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-    font-size:.82rem;color:var(--umber);background:var(--parchment);
-    border:1px solid var(--gold);padding:.55rem 1rem;border-radius:3px;
-    display:inline-block;max-width:100%;overflow-wrap:anywhere;
-  }
-  .site-footer .foot-disclaimers{max-width:42rem;margin:0 auto 2rem;text-align:center;font-size:.92rem;line-height:1.7;color:var(--parchment);opacity:.88;}
-  .site-footer .foot-disclaimers p{margin-bottom:.65rem;}
-  .site-footer .foot-nav{
-    text-align:center;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;
-    padding-top:1.75rem;border-top:1px solid rgba(168,137,74,.4);margin-bottom:1rem;
-  }
-  .site-footer .foot-nav a{color:var(--parchment);text-decoration:none;opacity:.85;}
-  .site-footer .foot-nav a:hover{color:var(--gold);opacity:1;}
-  .site-footer .foot-legal{text-align:center;font-size:.82rem;margin-bottom:1.75rem;}
-  .site-footer .foot-legal a{color:var(--parchment);text-decoration:none;opacity:.7;}
-  .site-footer .foot-legal a:hover{color:var(--gold);opacity:1;}
-  .site-footer .fineprint{text-align:center;font-size:.8rem;color:var(--parchment);opacity:.6;}
-  @media(max-width:640px){h1{font-size:2rem;}}
-</style>
+<link rel="stylesheet" href="spinwave.css">
+<link rel="icon" href="spinwave-fox-icon.jpg">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <nav class="nav">
@@ -124,66 +20,69 @@
     <span class="brand-seal" aria-hidden="true"><img src="spinwave-fox-icon.jpg" alt=""></span>
     <span class="brand-word">SpinWave</span>
   </a>
-  <div class="nav-links">
-    <a href="tale.html#maze">The maze</a>
-    <a href="tale.html#timeline">Timeline</a>
-    <a href="tale.html#reynard">Reynard</a>
-    <a href="how.html#recognition">Recognition</a>
+  <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <nav class="nav-links" id="nav-links" aria-label="Primary">
+    <a href="tale.html">The tale</a>
+    <a href="how.html">How it works</a>
+    <a href="records.html">Records</a>
     <div class="nav-drop">
       <a href="trust.html" class="trust-link">Trust Center &#9662;</a>
-      <div class="drop-menu">
+      <nav class="drop-menu" aria-label="Trust Center sections">
         <a href="trust.html" class="drop-home">Trust Center</a>
         <a href="how.html">How It Will Work</a>
         <a href="flow.html">Capital Flow</a>
         <a href="trust.html#pending">What Pending Means</a>
         <a href="token.html">Token Status</a>
         <a href="trust.html#risks">Risks</a>
-      </div>
+      </nav>
     </div>
-  </div>
+    <a href="https://crosschain.spinwave.tech/">Cross-Chain</a>
+    <a href="/auth/login" id="authLogin">Sign in</a>
+    <span id="authSigned" class="auth-signed" hidden>Signed in · <a href="/auth/logout">Sign out</a></span>
+  </nav>
 </nav>
+<p id="authError" class="auth-error" hidden></p>
 
-<div class="wrap">
-  <div class="hero">
+<main class="wrap-narrow">
+  <div class="section-pad">
     <h1>TERMS OF SERVICE</h1>
-    <div class="kicker">Read it in five minutes</div>
-    <p class="sub">The whole arrangement, without the legalese fog.</p>
+    <p class="hero-a">The whole arrangement, without the legalese fog.</p>
   </div>
 
-  <section class="block">
-    <h2>The short version<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">The short version</h2>
     <p>STANZA is a utility token for recognizing scholars and licensing their work. It is not an investment, and we make no promises about its value. Use the site, read everything, verify on-chain &mdash; that is the whole arrangement. By using spinwave.tech, you agree to these terms.</p>
   </section>
 
-  <section class="block">
-    <h2>Who we are<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">Who we are</h2>
     <p>SpinWave is the database and storage layer of <strong>Glenride</strong>, an independent think tank. These terms cover <strong>spinwave.tech</strong> (&ldquo;the site&rdquo;). Glenride operates the site and the repository; changes to the mechanism go through the larger Glenride body &mdash; no single party moves the rules alone.</p>
   </section>
 
-  <section class="block">
-    <h2>What STANZA is<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">What STANZA is</h2>
     <p><strong>STANZA</strong> (<code class="addr">0xf629f16ba91086e266accc417d10742f76207ba3</code>) is an ERC-20 token on the Base blockchain. Its purpose is recognition: honoring scholars for manuscripts and datasets, and letting readers license that work directly. Amounts are counted in STANZA, never in dollars.</p>
     <p>An earlier deployment, <strong>$SPIN</strong> (<code class="addr">0x4c972afefa2e4552307b87cf944e53136c361ba3</code>), launched September 27, 2026, never saw a single trade, and is <strong>superseded</strong>. For anything you do, verify, or hold, STANZA is the mode of data transfer, represented by monetary value or attested certificates.</p>
   </section>
 
-  <section class="block">
-    <h2>What STANZA is not<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">What STANZA is not</h2>
     <p>STANZA is not an investment, a security offering, or a promise of profit. We make no promises about its value, and nothing on this site is financial advice. Recognition balances are <strong>pending until Phase 1</strong> &mdash; counted, not paid, and not withdrawable, transferable, or spendable until then.</p>
   </section>
 
-  <section class="block">
-    <h2>What is live and what is not<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">What is live and what is not</h2>
     <p><strong>Live:</strong> the STANZA token contract, the Uniswap V4 pool position, and this trust layer. <strong>Not yet live:</strong> the repository itself &mdash; scholar uploads, review, and reader licensing arrive in Phases 1 and 2. The mechanism pages describe the frozen spec: what is decided, not what is shipped.</p>
     <p>The pool has seen no trades since deployment. Until a market forms, there is no price.</p>
   </section>
 
-  <section class="block">
-    <h2>Eligibility<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">Eligibility</h2>
     <p>You must be at least 18 years old to interact with the token or connect a wallet. The informational pages may be read by anyone.</p>
   </section>
 
-  <section class="block">
-    <h2>Your responsibilities<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">Your responsibilities</h2>
     <p><strong>Your wallet, your keys.</strong> Never share a seed phrase &mdash; with us or anyone. We will never ask for it.</p>
     <p><strong>Verify the contract.</strong> STANZA lives only on Base at the address above. An unrelated token on Solana also calls itself &ldquo;SPIN,&rdquo; and other tokens on other chains may use similar names. Anything else wearing the name is not ours.</p>
     <p><strong>Transactions are irreversible.</strong> Anything you sign on Base cannot be undone.</p>
@@ -191,64 +90,119 @@
     <p><strong>Use the site lawfully.</strong> No abuse, no interference with the site&rsquo;s operation, nothing that infringes the rights of others.</p>
   </section>
 
-  <section class="block">
-    <h2>Intellectual property<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">Intellectual property</h2>
     <p>The site&rsquo;s text, design, and the SpinWave fox mark belong to Glenride. You may quote and share our pages with attribution &mdash; sunlight is the point &mdash; but you may not present modified versions as ours, use our marks to imply endorsement, or misrepresent the token, the contracts, or the mechanism.</p>
   </section>
 
-  <section class="block">
-    <h2>Third-party services<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">Third-party services</h2>
     <p>The site links to and reads from third parties &mdash; Uniswap, BaseScan, public Base RPC endpoints, Google Fonts. They operate under their own terms; we don&rsquo;t control them and aren&rsquo;t responsible for what they do. Leaving our pages means leaving our promises.</p>
   </section>
 
-  <section class="block">
-    <h2>Disclaimers<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">Disclaimers</h2>
     <p>The site and everything on it is provided <strong>&ldquo;as is,&rdquo;</strong> without warranties of any kind. We work in the open and verify on-chain, but we don&rsquo;t warrant that the site will always be available, error-free, or fit for any particular purpose. Smart contracts, liquidity, and regulation all carry risk &mdash; interact accordingly.</p>
   </section>
 
-  <section class="block">
-    <h2>Limitation of liability<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">Limitation of liability</h2>
     <p>To the fullest extent the law allows, Glenride and its operators are not liable for any indirect, incidental, or consequential damages arising from your use of the site or the token &mdash; including anything that happens in your wallet, on Base, or on third-party services. If you don&rsquo;t accept that, don&rsquo;t use the site.</p>
   </section>
 
-  <section class="block">
-    <h2>Changes<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">Changes</h2>
     <p>These terms may be updated as the repository is built. Material changes will be dated here &mdash; check the &ldquo;Last updated&rdquo; line; that&rsquo;s the record. Continued use after changes means you accept them.</p>
   </section>
 
-  <section class="block">
-    <h2>Governing law<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">Governing law</h2>
     <p>These terms are governed by the laws of the State of Ohio, without regard to conflict-of-law rules.</p>
   </section>
 
-  <section class="block">
-    <h2>Contact<span class="rule"></span></h2>
+  <section class="prose">
+    <h2 class="section-title left">Contact</h2>
     <p>Questions about these terms: write to the Glenride team through the contact page at <strong>dvaughnhouse.com</strong>.</p>
     <p class="fine">Last updated: October 19, 2026.</p>
   </section>
 
-</div>
+</main>
 
 <footer class="site-footer">
   <div class="foot-inner">
-    <span class="seal-mark" aria-hidden="true">&#10086;</span>
-    <p class="foot-tag">STANZA is a utility token on Base for recognizing scholars and powering the SpinWave repository.</p>
-    <p class="foot-contract"><code class="contract">0xf629f16ba91086e266accc417d10742f76207ba3</code></p>
+    <div class="foot-cols">
+      <div class="foot-brand">
+        <span class="seal-mark" aria-hidden="true">❦</span>
+        <p class="foot-tag">STANZA is a utility token on Base for recognizing scholars and powering the SpinWave repository.</p>
+        <p class="foot-contract"><code class="contract">0xf629f16ba91086e266accc417d10742f76207ba3</code></p>
+      </div>
+      <div class="foot-col">
+        <h3>Read</h3>
+        <a href="tale.html">The Tale</a>
+        <a href="how.html">How It Will Work</a>
+      </div>
+      <div class="foot-col">
+        <h3>Trust</h3>
+        <a href="trust.html">Trust Center</a>
+        <a href="flow.html">Capital Flow</a>
+        <a href="trust.html#pending">What Pending Means</a>
+        <a href="token.html">Token Status</a>
+        <a href="trust.html#risks">Risks</a>
+      </div>
+    </div>
     <div class="foot-disclaimers">
       <p>It is not an investment, and we make no promises about its value. Nothing here is financial advice.</p>
       <p>Recognition is pending and locked until Phase 1. It is not a balance and cannot be withdrawn, transferred, or spent until then.</p>
       <p>The token is live on Base and the pool is deployed, but no market has formed yet &mdash; the pool has seen no trades. Verify the contract above; any other address is not STANZA.</p>
     </div>
-    <nav class="foot-nav">
-      <a href="trust.html">Trust Center</a> &nbsp;&middot;&nbsp; <a href="flow.html">Capital Flow</a> &nbsp;&middot;&nbsp; <a href="trust.html#pending">What Pending Means</a> &nbsp;&middot;&nbsp; <a href="token.html">Token Status</a> &nbsp;&middot;&nbsp; <a href="trust.html#risks">Risks</a>
-    </nav>
-    <nav class="foot-legal">
-      <a href="privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms of Service</a>
-    </nav>
-    <p class="fineprint"><a href="/terms.md">View as Markdown</a></p>
+    <div class="foot-legal">
+      <span><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a></span>
+      <span><a href="/terms.md">View as Markdown</a></span>
+    </div>
     <p class="fineprint">&copy; 2026 Glenride &middot; Built in the open, everything verifiable on-chain.</p>
   </div>
 </footer>
 
+<script>
+/* ===== Mobile nav toggle: links hide under 860px, so Menu opens them ===== */
+(function(){
+  "use strict";
+  var t = document.getElementById("nav-toggle");
+  var l = document.getElementById("nav-links");
+  if (t && l) t.addEventListener("click", function(){
+    var open = l.classList.toggle("open");
+    t.setAttribute("aria-expanded", open ? "true" : "false");
+    t.textContent = open ? "Close" : "Menu";
+  });
+})();
+</script>
+<script>
+/* ===== Sign-in state (WorkOS, live 2026-10-28): shows Signed in + Sign out when a session exists ===== */
+(function(){
+  "use strict";
+  var TEXT = {
+    workos_rejected: "The sign-in was declined. Try again.",
+    invalid_state: "The sign-in expired before it finished. Try again.",
+    not_owner: "That account isn't on the owner list. Sign in with dvaughnhouse@gmail.com.",
+    workos_unreachable: "The sign-in service couldn't be reached. Try again.",
+    not_configured: "Sign-in isn't configured right now. Try again in a bit."
+  };
+  var login = document.getElementById("authLogin");
+  var signed = document.getElementById("authSigned");
+  var err = document.getElementById("authError");
+  var m = window.location.hash.match(/^#auth_error=([^&]+)/);
+  if (m) {
+    var msg = TEXT[decodeURIComponent(m[1])];
+    if (msg && err) { err.textContent = msg; err.hidden = false; }
+    window.history.replaceState(null, "", window.location.pathname + window.location.search);
+  }
+  fetch("/api/me").then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+    if (d && d.email && login && signed) {
+      login.hidden = true;
+      signed.hidden = false;
+    }
+  }).catch(function(){});
+})();
+</script>
 </body>
 </html>

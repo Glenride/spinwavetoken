@@ -6,7 +6,6 @@ Canonical: https://spinwave.tech/privacy.html
 Last updated: 2026-11-09
 
 ## PRIVACY POLICY
-No accounts, no trackers
 What we collect, what we don't, and why there's so little to say.
 ## The short version
 This is a static website. There are no accounts, no sign-ups, no analytics, and no advertising trackers. We collect almost nothing — and everything that passes through is listed below, plainly.
