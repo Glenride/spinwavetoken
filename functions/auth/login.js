@@ -19,10 +19,29 @@ async function hmacHex(secret, data) {
   return [...new Uint8Array(sig)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 
-export async function onRequestGet({ env }) {
-  const redirectUri = env.WORKOS_REDIRECT_URI || 'https://spinwave.tech/auth/callback';
+export async function onRequestGet({ request, env }) {
+  // Host-aware redirect URI: use the configured URI only when it belongs
+  // to the host actually serving this request; otherwise derive the
+  // callback from the request origin (preview hosts need their own
+  // URI registered in the WorkOS dashboard).
+  const origin = new URL(request.url).origin;
+  let redirectUri = `${origin}/auth/callback`;
+  if (env.WORKOS_REDIRECT_URI) {
+    try {
+      if (new URL(env.WORKOS_REDIRECT_URI).origin === origin) {
+        redirectUri = env.WORKOS_REDIRECT_URI;
+      }
+    } catch {
+      // malformed configured URI: fall back to the derived one
+    }
+  }
   if (!env.WORKOS_CLIENT_ID || !env.WORKOS_API_KEY) {
-    return new Response('Sign-in is not configured.', { status: 500 });
+    // Land on the home page with the friendly auth-error banner instead
+    // of a raw 500 body.
+    return new Response(null, {
+      status: 302,
+      headers: { Location: '/#auth_error=not_configured' },
+    });
   }
   const nonce = crypto.randomUUID();
   const sig = await hmacHex(env.WORKOS_API_KEY, nonce);

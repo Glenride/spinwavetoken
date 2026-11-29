@@ -37,9 +37,11 @@
       </nav>
     </div>
     <a href="https://crosschain.spinwave.tech/">Cross-Chain</a>
-    <a href="/auth/login">Sign in</a>
+    <a href="/auth/login" id="authLogin">Sign in</a>
+    <span id="authSigned" class="auth-signed" hidden>Signed in · <a href="/auth/logout">Sign out</a></span>
   </nav>
 </nav>
+<p id="authError" class="auth-error" hidden></p>
 
 <main class="wrap-narrow">
   <div class="section-pad">
@@ -172,6 +174,34 @@
     t.setAttribute("aria-expanded", open ? "true" : "false");
     t.textContent = open ? "Close" : "Menu";
   });
+})();
+</script>
+<script>
+/* ===== Sign-in state (WorkOS, live 2026-10-28): shows Signed in + Sign out when a session exists ===== */
+(function(){
+  "use strict";
+  var TEXT = {
+    workos_rejected: "The sign-in was declined. Try again.",
+    invalid_state: "The sign-in expired before it finished. Try again.",
+    not_owner: "That account isn't on the owner list. Sign in with dvaughnhouse@gmail.com.",
+    workos_unreachable: "The sign-in service couldn't be reached. Try again.",
+    not_configured: "Sign-in isn't configured right now. Try again in a bit."
+  };
+  var login = document.getElementById("authLogin");
+  var signed = document.getElementById("authSigned");
+  var err = document.getElementById("authError");
+  var m = window.location.hash.match(/^#auth_error=([^&]+)/);
+  if (m) {
+    var msg = TEXT[decodeURIComponent(m[1])];
+    if (msg && err) { err.textContent = msg; err.hidden = false; }
+    window.history.replaceState(null, "", window.location.pathname + window.location.search);
+  }
+  fetch("/api/me").then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+    if (d && d.email && login && signed) {
+      login.hidden = true;
+      signed.hidden = false;
+    }
+  }).catch(function(){});
 })();
 </script>
 </body>
