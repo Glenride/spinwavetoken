@@ -437,6 +437,9 @@ body.signed-in .dash-nav{display:inline !important;}
 #dashboard.reveal,#dashboard .reveal{opacity:1;transform:none;transition:none;}
 .dash-head h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(2rem,4vw,2.9rem);line-height:1.1;color:var(--umber);margin:1.75rem 0 1rem;}
 .dash-lede{max-width:70ch;font-size:1.08rem;line-height:1.7;color:var(--sepia);margin:0 0 .75rem;}
+.dash-cta{margin:0 0 1.5rem;}
+.step-go{display:inline-block;margin-top:.75rem;font-family:var(--mono);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--oxblood);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px;}
+.step-go:hover{color:var(--burnt);}
 .dash-email{color:var(--sepia);font-size:.98rem;margin:0 0 1.75rem;}
 .dash-summary{display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;border-top:3px double var(--gold);border-bottom:1px solid rgba(168,137,74,.5);padding:1.25rem 0;margin:0 0 2.5rem;}
 .dash-summary > span{font-size:1.02rem;color:var(--umber);}
