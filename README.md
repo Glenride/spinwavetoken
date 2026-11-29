@@ -1,8 +1,10 @@
-# SpinWave — Teaser Site
+# SpinWave
 
-SpinWave site — the database and storage layer of the Glenride think tank. STANZA is its mode of data transfer, represented by monetary value or attested certificates.
+SpinWave site. The database and storage layer of the Glenride think tank. STANZA is its mode of data transfer, represented by monetary value or attested certificates.
 
-- **Live:** https://spinwave.pages.dev
+- **Live:** https://spinwave.tech/
+- **Licensing:** https://crosschain.spinwave.tech/ (3 works live. Read $1, Citation $25, Commercial $150, Exclusive $500)
+- **GitHub Pages mirror:** https://glenride.github.io/spinwavetoken/ (source in `docs/`. Canonical stays https://spinwave.tech/)
 - **Theme:** "Reynard" — Renaissance illuminated-manuscript style (vellum, umber, oxblood, tarnished gold)
 - **Stack:** static HTML/CSS/vanilla JS. No build step, no backend.
 
@@ -22,6 +24,7 @@ python3 ~/workspace/custom-connectors/custom.legacy-cloudflare/bin/pages_wrangle
 - `flow.html` / `token.html` / `trust.html` — Capital Flow, Token Status, Trust Center
 - `painting-*.jpg` — the six commissioned oil-painting plates
 - `spinwave-fox-mark.jpg` / `spinwave-fox-icon.jpg` — the fox artwork (large / small uses)
+- `docs/` — GitHub Pages mirror (licensing page linking to https://spinwave.tech/). Not part of the spinwave.tech sitemap. Canonical stays on spinwave.tech.
 
 ## Quest links
 
@@ -35,7 +38,7 @@ text/markdown` on the HTML URL (only when its q-value beats `text/html`;
 The catalog is at `GET /api/md/_catalog`. `llms.txt`, `llms-full.txt` and
 `ai.txt` are generated, never hand-edited; `robots.txt` names the AI
 search crawlers and disallows `/api/` and `/auth/`; `sitemap.xml` lists
-the 10 HTML pages only.
+the 12 HTML pages only.
 
 - Regenerate after editing a page or `status.js`:
   `python3 scripts/generate-ai-files.py`
