@@ -10,106 +10,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --vellum:#EDE4D0; --parchment:#DCCFAF; --umber:#2E2419; --sepia:#4A3B28;
-    --oxblood:#6E3232; --olive:#5E5E3B; --gold:#A8894A;
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  html{scroll-behavior:smooth;}
-  body{font-family:'EB Garamond',Georgia,serif;background:var(--vellum);color:var(--umber);line-height:1.65;}
-  .wrap{max-width:860px;margin:0 auto;padding:0 1.4rem;}
-  /* ---------- nav ---------- */
-  .nav{
-    position:sticky;top:0;z-index:50;
-    display:flex;align-items:center;justify-content:space-between;gap:1rem;
-    padding:.65rem clamp(1.25rem,5vw,2.5rem);
-    background:rgba(237,228,208,.97);
-    border-bottom:3px double var(--gold);
-  }
-  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;flex:none;}
-  .brand-seal{width:38px;height:38px;border:2px double var(--gold);border-radius:50%;overflow:hidden;background:var(--parchment);flex:none;}
-  .brand-seal img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:sepia(.45) contrast(.92) brightness(1.03);}
-  .brand-word{font-family:'Cormorant Garamond',serif;font-variant:small-caps;letter-spacing:.28em;text-indent:.28em;font-weight:700;font-size:1.12rem;color:var(--umber);}
-  .nav-links{display:flex;gap:1.7rem;align-items:center;}
-  .nav-links > a{font-family:'Cormorant Garamond',serif;font-variant:small-caps;letter-spacing:.08em;font-weight:600;font-size:.98rem;color:var(--sepia);text-decoration:none;}
-  .nav-links > a:hover{color:var(--oxblood);}
-  .nav-links a.trust-link{
-    color:var(--oxblood);font-weight:700;
-    border:1.5px solid var(--gold);border-radius:999px;
-    padding:.28rem 1rem;white-space:nowrap;
-  }
-  .nav-links a.trust-link:hover{background:#83662A;color:#fff;}
-  .nav-drop{position:relative;}
-  .nav-drop .drop-menu{
-    display:none;position:absolute;top:100%;right:0;min-width:230px;
-    background:var(--umber);border:1px solid var(--gold);border-radius:6px;
-    padding:.5rem 0;box-shadow:0 10px 28px rgba(46,36,25,.3);z-index:100;
-  }
-  .nav-drop .drop-menu::before{
-    content:"";position:absolute;top:-.6rem;left:0;right:0;height:.6rem;
-  }
-  .nav-drop:hover .drop-menu{display:block;}
-  .nav-drop .drop-menu a{
-    display:block;padding:.55rem 1.25rem;color:var(--parchment);text-decoration:none;
-    font-size:.95rem;letter-spacing:.03em;white-space:nowrap;
-  }
-  .nav-drop .drop-menu a:hover{color:var(--gold);background:rgba(168,137,74,.14);}
-  .nav-drop .drop-menu a.drop-home{border-bottom:1px solid rgba(168,137,74,.35);margin-bottom:.35rem;padding-bottom:.7rem;font-weight:700;}
-  @media(max-width:760px){.nav-links{display:none;}}
-  .hero{padding:3rem 0 1rem;text-align:center;}
-  .banner{display:inline-block;padding:.35rem 1.1rem;border:2px solid var(--olive);color:var(--olive);letter-spacing:.22em;font-size:.78rem;text-transform:uppercase;margin-bottom:1rem;}
-  h1{font-size:2.6rem;font-weight:600;letter-spacing:.04em;margin-bottom:.6rem;}
-  .sub{font-style:italic;color:var(--sepia);font-size:1.12rem;max-width:36rem;margin:0 auto;}
-  section.block{margin:2.8rem 0;}
-  section.block h2{font-size:1.7rem;font-weight:600;margin-bottom:.3rem;}
-  section.block h2 .rule{display:block;width:3.2rem;height:3px;background:var(--gold);margin-top:.45rem;}
-  section.block>p.lede{color:var(--sepia);font-size:1.06rem;margin:.6rem 0 1.2rem;}
-  .diagram{background:rgba(255,255,255,.45);border:1px solid var(--gold);padding:1.2rem .6rem;margin:1rem 0;}
-  .diagram svg{width:100%;height:auto;display:block;}
-  .diagram .cap{text-align:center;font-style:italic;color:var(--sepia);font-size:.95rem;margin-top:.6rem;}
-  .hop{border:1px solid var(--gold);background:rgba(255,255,255,.4);margin:.7rem 0;padding:.9rem 1.1rem;display:flex;gap:1rem;align-items:flex-start;}
-  .hop .n{font-weight:600;font-size:1.3rem;color:#82652A;flex:none;width:2rem;}
-  .hop .body{flex:1;}
-  .hop .body strong{font-size:1.08rem;}
-  .hop .body p{color:var(--sepia);font-size:.98rem;margin-top:.15rem;}
-  .pill{display:inline-block;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;padding:.2rem .7rem;border:1px solid;margin-bottom:.4rem;}
-  .pill.done{color:var(--olive);border-color:var(--olive);}
-  .pill.pending{color:#7F641D;border-color:#C9973F;}
-  .pill.locked{color:var(--oxblood);border-color:var(--oxblood);}
-  .note{font-style:italic;color:var(--sepia);border-left:3px solid var(--gold);padding:.4rem 0 .4rem 1rem;margin:1.6rem 0;}
-  /* ---------- footer ---------- */
-  .site-footer{
-    margin-top:clamp(4rem,10vw,6rem);
-    background:var(--umber);
-    color:var(--parchment);
-    border-top:4px solid var(--gold);
-    padding:3.5rem 0 2.75rem;
-  }
-  .site-footer .foot-inner{max-width:900px;margin:0 auto;padding:0 clamp(1.25rem,5vw,2.5rem);}
-  .site-footer .seal-mark{color:var(--gold);font-size:1.6rem;display:block;text-align:center;margin-bottom:1.25rem;}
-  .site-footer .foot-tag{text-align:center;font-size:1.08rem;line-height:1.6;max-width:36rem;margin:0 auto 1.5rem;color:var(--parchment);}
-  .site-footer .foot-contract{text-align:center;margin:0 0 1.5rem;}
-  .site-footer .contract{
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-    font-size:.82rem;color:var(--umber);background:var(--parchment);
-    border:1px solid var(--gold);padding:.55rem 1rem;border-radius:3px;
-    display:inline-block;max-width:100%;overflow-wrap:anywhere;
-  }
-  .site-footer .foot-disclaimers{max-width:42rem;margin:0 auto 2rem;text-align:center;font-size:.92rem;line-height:1.7;color:var(--parchment);opacity:.88;}
-  .site-footer .foot-disclaimers p{margin-bottom:.65rem;}
-  .site-footer .foot-nav{
-    text-align:center;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;
-    padding-top:1.75rem;border-top:1px solid rgba(168,137,74,.4);margin-bottom:1rem;
-  }
-  .site-footer .foot-nav a{color:var(--parchment);text-decoration:none;opacity:.85;}
-  .site-footer .foot-nav a:hover{color:var(--gold);opacity:1;}
-  .site-footer .foot-legal{text-align:center;font-size:.82rem;margin-bottom:1.75rem;}
-  .site-footer .foot-legal a{color:var(--parchment);text-decoration:none;opacity:.7;}
-  .site-footer .foot-legal a:hover{color:var(--gold);opacity:1;}
-  .site-footer .fineprint{text-align:center;font-size:.8rem;color:var(--parchment);opacity:.6;}
-  @media(max-width:640px){h1{font-size:2rem;}.hop{flex-direction:column;gap:.3rem;}}
-</style>
+<link rel="stylesheet" href="spinwave.css">
+<link rel="icon" href="spinwave-fox-icon.jpg">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <nav class="nav">
@@ -117,11 +20,11 @@
     <span class="brand-seal" aria-hidden="true"><img src="spinwave-fox-icon.jpg" alt=""></span>
     <span class="brand-word">SpinWave</span>
   </a>
-  <nav class="nav-links" aria-label="Primary">
-    <a href="tale.html#maze">The maze</a>
-    <a href="tale.html#timeline">Timeline</a>
-    <a href="tale.html#reynard">Reynard</a>
-    <a href="how.html#recognition">Recognition</a>
+  <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <nav class="nav-links" id="nav-links" aria-label="Primary">
+    <a href="tale.html">The tale</a>
+    <a href="how.html">How it works</a>
+    <a href="records.html">Records</a>
     <div class="nav-drop">
       <a href="trust.html" class="trust-link">Trust Center &#9662;</a>
       <nav class="drop-menu" aria-label="Trust Center sections">
@@ -133,21 +36,22 @@
         <a href="trust.html#risks">Risks</a>
       </nav>
     </div>
+    <a href="https://crosschain.spinwave.tech/">Cross-Chain</a>
+    <a href="/auth/login">Sign in</a>
   </nav>
 </nav>
 
 <main class="wrap">
-  <div class="hero">
-    <span class="banner">Live · On-chain</span>
+  <div class="section-pad">
     <h1>CAPITAL FLOW</h1>
-    <p class="sub">Where the STANZA sits today and how it will move — hop by hop, nothing hidden.</p>
+    <p class="hero-a">Where the STANZA sits today and how it will move — hop by hop, nothing hidden. Live, on-chain.</p>
   </div>
 
-  <section class="block">
-    <h2>Today — where the 100 billion sits<span class="rule"></span></h2>
-    <p class="lede">Every figure below is read from the Base chain. STANZA was launched once, on October 17, 2026, and the supply has not moved since except as shown. The first deployment, $SPIN (September 27, 2026), never saw a single trade and is superseded — its figures live on the <a href="token.html" style="color:var(--oxblood);">token page</a>.</p>
+  <section>
+    <h2 class="section-title left">Today — where the 100 billion sits</h2>
+    <p class="fine">Every figure below is read from the Base chain. STANZA was launched once, on October 17, 2026, and the supply has not moved since except as shown. The first deployment, $SPIN (September 27, 2026), never saw a single trade and is superseded — its figures live on the <a href="token.html">token page</a>.</p>
 
-    <div class="diagram">
+    <div class="card">
       <svg viewBox="0 0 760 300" role="img" aria-label="Diagram: 100 billion STANZA minted, splitting into 85 billion in the Uniswap V4 pool paired with Wrapped TAO, and 15 billion under creator vesting.">
         <defs>
           <marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
@@ -176,20 +80,15 @@
         <text x="586" y="231" text-anchor="middle" fill="#4A3B28" font-size="14.5">Creator vesting</text>
         <text x="586" y="253" text-anchor="middle" fill="#4A3B28" font-size="14.5" font-style="italic">1 year, 30-day cliff</text>
       </svg>
-      <p class="cap">No trades since deployment. The dashed box is the creator vesting reserve — 1 year, 30-day cliff; nothing moves for the first 30 days.</p>
-    </div>
-
-    <div class="hop"><span class="n">1</span><div class="body"><span class="pill done">Done</span><br><strong>100B STANZA minted</strong><p>One mint, one supply, eighteen decimals. October 17, 2026.</p></div></div>
-    <div class="hop"><span class="n">2</span><div class="body"><span class="pill done">Done</span><br><strong>85B seeded into the Uniswap V4 pool</strong><p>Paired with ForeverMoney Wrapped TAO on Base. The pool is deployed and visible on-chain.</p></div></div>
-    <div class="hop"><span class="n">3</span><div class="body"><span class="pill done">Done · mechanics unpublished</span><br><strong>15B held under creator vesting</strong><p>One year, 30-day cliff — nothing moves for the first 30 days.</p></div></div>
-    <div class="hop"><span class="n">4</span><div class="body"><span class="pill pending">Not yet</span><br><strong>The first trade</strong><p>Zero trades since deployment. There is a pool but effectively no market — yet.</p></div></div>
+      <p class="fine center">No trades since deployment. The dashed box is the creator vesting reserve — 1 year, 30-day cliff; nothing moves for the first 30 days.</p>
+    <div class="steps"><div class="step"><span class="step-mark">1</span><div><span class="state-badge">Done</span><h3>100B STANZA minted</h3><p>One mint, one supply, eighteen decimals. October 17, 2026.</p></div></div><div class="step"><span class="step-mark">2</span><div><span class="state-badge">Done</span><h3>85B seeded into the Uniswap V4 pool</h3><p>Paired with ForeverMoney Wrapped TAO on Base. The pool is deployed and visible on-chain.</p></div></div><div class="step"><span class="step-mark">3</span><div><span class="state-badge">Done · mechanics unpublished</span><h3>15B held under creator vesting</h3><p>One year, 30-day cliff — nothing moves for the first 30 days.</p></div></div><div class="step"><span class="step-mark">4</span><div><span class="state-badge">Not yet</span><h3>The first trade</h3><p>Zero trades since deployment. There is a pool but effectively no market — yet.</p></div></div></div></div>
   </section>
 
-  <section class="block">
-    <h2>Tomorrow — how STANZA will move<span class="rule"></span></h2>
-    <p class="lede">The repository economy, as planned. Every hop below is locked until its phase opens — the diagram shows the shape of the thing, not a promise of timing.</p>
+  <section>
+    <h2 class="section-title left">Tomorrow — how STANZA will move</h2>
+    <p class="fine">The repository economy, as planned. Every hop below is locked until its phase opens — the diagram shows the shape of the thing, not a promise of timing.</p>
 
-    <div class="diagram">
+    <div class="card">
       <svg viewBox="0 0 760 330" role="img" aria-label="Diagram: scholar uploads manuscript, recognition recorded as pending, then STANZA paid when Phase 1 opens. Reader pays STANZA, licenses data, STANZA flows to scholar and repository in Phase 2.">
         <defs>
           <marker id="ah2" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
@@ -232,36 +131,58 @@
         <path d="M560,216 L586,216" stroke="#A8894A" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah2)"></path>
         <text x="20" y="300" fill="#4A3B28" font-size="14" font-style="italic">Dashed lines and boxes are locked — they open with their phase. Solid lines are the shape of the design.</text>
       </svg>
-    </div>
-
-    <div class="hop"><span class="n">1</span><div class="body"><span class="pill locked">Locked · Phase 1</span><br><strong>The repository opens</strong><p>Scholars upload manuscripts and datasets. Nothing to upload to yet.</p></div></div>
-    <div class="hop"><span class="n">2</span><div class="body"><span class="pill locked">Locked · Phase 1</span><br><strong>Recognition is recorded — as pending</strong><p>Counted in STANZA, never in dollars. Pending is not a balance.</p></div></div>
-    <div class="hop"><span class="n">3</span><div class="body"><span class="pill locked">Locked · Phase 1</span><br><strong>Pending recognition settles</strong><p>Under the terms published when Phase 1 opens.</p></div></div>
-    <div class="hop"><span class="n">4</span><div class="body"><span class="pill locked">Locked · Phase 2</span><br><strong>Readers pay STANZA to license data</strong><p>Splits between scholar and repository published at Phase 2.</p></div></div>
+    <div class="steps"><div class="step"><span class="step-mark">1</span><div><span class="state-badge">Locked · Phase 1</span><h3>The repository opens</h3><p>Scholars upload manuscripts and datasets. Nothing to upload to yet.</p></div></div><div class="step"><span class="step-mark">2</span><div><span class="state-badge">Locked · Phase 1</span><h3>Recognition is recorded — as pending</h3><p>Counted in STANZA, never in dollars. Pending is not a balance.</p></div></div><div class="step"><span class="step-mark">3</span><div><span class="state-badge">Locked · Phase 1</span><h3>Pending recognition settles</h3><p>Under the terms published when Phase 1 opens.</p></div></div><div class="step"><span class="step-mark">4</span><div><span class="state-badge">Locked · Phase 2</span><h3>Readers pay STANZA to license data</h3><p>Splits between scholar and repository published at Phase 2.</p></div></div></div></div>
   </section>
 
-  <p class="note">The on-chain figures above are read from Base. The planned flows are not live — nothing is promised but the work. Amounts are counted in STANZA, never in dollars.</p>
+  <div class="card"><p>The on-chain figures above are read from Base. The planned flows are not live — nothing is promised but the work. Amounts are counted in STANZA, never in dollars.</p></div>
 </main>
 
 <footer class="site-footer">
   <div class="foot-inner">
-    <span class="seal-mark" aria-hidden="true">&#10086;</span>
-    <p class="foot-tag">STANZA is a utility token on Base for recognizing scholars and powering the SpinWave repository.</p>
-    <p class="foot-contract"><code class="contract">0xf629f16ba91086e266accc417d10742f76207ba3</code></p>
+    <div class="foot-cols">
+      <div class="foot-brand">
+        <span class="seal-mark" aria-hidden="true">❦</span>
+        <p class="foot-tag">STANZA is a utility token on Base for recognizing scholars and powering the SpinWave repository.</p>
+        <p class="foot-contract"><code class="contract">0xf629f16ba91086e266accc417d10742f76207ba3</code></p>
+      </div>
+      <div class="foot-col">
+        <h3>Read</h3>
+        <a href="tale.html">The Tale</a>
+        <a href="how.html">How It Will Work</a>
+      </div>
+      <div class="foot-col">
+        <h3>Trust</h3>
+        <a href="trust.html">Trust Center</a>
+        <a href="flow.html">Capital Flow</a>
+        <a href="trust.html#pending">What Pending Means</a>
+        <a href="token.html">Token Status</a>
+        <a href="trust.html#risks">Risks</a>
+      </div>
+    </div>
     <div class="foot-disclaimers">
       <p>It is not an investment, and we make no promises about its value. Nothing here is financial advice.</p>
       <p>Recognition is pending and locked until Phase 1. It is not a balance and cannot be withdrawn, transferred, or spent until then.</p>
       <p>The token is live on Base and the pool is deployed, but no market has formed yet &mdash; the pool has seen no trades. Verify the contract above; any other address is not STANZA.</p>
     </div>
-    <nav class="foot-nav">
-      <a href="trust.html">Trust Center</a> &nbsp;&middot;&nbsp; <a href="flow.html">Capital Flow</a> &nbsp;&middot;&nbsp; <a href="trust.html#pending">What Pending Means</a> &nbsp;&middot;&nbsp; <a href="token.html">Token Status</a> &nbsp;&middot;&nbsp; <a href="trust.html#risks">Risks</a>
-    </nav>
-    <nav class="foot-legal">
-      <a href="privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms of Service</a>
-    </nav>
-    <p class="fineprint"><a href="/flow.md">View as Markdown</a></p>
+    <div class="foot-legal">
+      <span><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a></span>
+      <span><a href="/flow.md">View as Markdown</a></span>
+    </div>
     <p class="fineprint">&copy; 2026 Glenride &middot; Built in the open, everything verifiable on-chain.</p>
   </div>
 </footer>
+<script>
+/* ===== Mobile nav toggle: links hide under 860px, so Menu opens them ===== */
+(function(){
+  "use strict";
+  var t = document.getElementById("nav-toggle");
+  var l = document.getElementById("nav-links");
+  if (t && l) t.addEventListener("click", function(){
+    var open = l.classList.toggle("open");
+    t.setAttribute("aria-expanded", open ? "true" : "false");
+    t.textContent = open ? "Close" : "Menu";
+  });
+})();
+</script>
 </body>
 </html>

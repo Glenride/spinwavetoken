@@ -3,12 +3,24 @@
 > Archimedes wrote: of all lines with the same extremities, the straight line is the least. A lion king summoned Reynard the fox — the ember still burns. SpinWave is the straight line.
 
 Canonical: https://spinwave.tech/
-Last updated: 2026-11-22
+Last updated: 2026-11-28
 
-The Tale of Reynard
 ## The straight line.
 SpinWave is the database and storage layer of the Glenride think tank. STANZA is its mode of data transfer, represented by monetary value or by attested certificates, for recognizing scholars. Scholars earn it for manuscripts and datasets freed from paywalls; readers will use it to license that work directly.
-Run with Reynard
+Run with Reynard · Verify a certificate
+
+STANZA on Base
+- Token: Live on Base
+- Contract: 0xf629f16ba91086e266accc417d10742f76207ba3
+- Licensing: 3 works live
+- Tiers: $1 / $25 / $150 / $500
+
+STANZA live on Base · 3 works licensing live · Certificates verifiable on Base · Built by Glenride
+
+## How it works
+1. Submit in ThinkTank OS — Drafts are submitted in ThinkTank OS. SpinWave does not accept submissions.
+2. Validated and recorded on SpinWave — The work is validated and recorded on SpinWave.
+3. Anchored on Base, certified — A record is certified only when its Base anchor has confirmed. Pending is not a certificate.
 ## Recognition
 - **25,000 STANZA** — accepted manuscript
 - **40,000 STANZA** — accepted dataset

@@ -5,9 +5,8 @@
 Canonical: https://spinwave.tech/flow.html
 Last updated: 2026-11-09
 
-Live · On-chain
 ## CAPITAL FLOW
-Where the STANZA sits today and how it will move — hop by hop, nothing hidden.
+Where the STANZA sits today and how it will move — hop by hop, nothing hidden. Live, on-chain.
 ## Today — where the 100 billion sits
 Every figure below is read from the Base chain. STANZA was launched once, on October 17, 2026, and the supply has not moved since except as shown. The first deployment, $SPIN (September 27, 2026), never saw a single trade and is superseded — its figures live on the [token page](https://spinwave.tech/token.html).
 No trades since deployment. The dashed box is the creator vesting reserve — 1 year, 30-day cliff; nothing moves for the first 30 days.

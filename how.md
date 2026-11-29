@@ -5,9 +5,8 @@
 Canonical: https://spinwave.tech/how.html
 Last updated: 2026-11-09
 
-Frozen spec · Not live yet
 ## HOW IT WILL WORK
-The mechanism, step by step — scholars in, readers in, money moving. Decided, not built. When it changes, the trust center changes with it.
+The mechanism, step by step — scholars in, readers in, money moving. Decided, not built. When it changes, the trust center changes with it. Frozen spec, not live yet.
 ## What the chain holds
 The blockchain is the cash register and the notary — not the library.
 The money
