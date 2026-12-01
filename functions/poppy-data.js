@@ -1,16 +1,21 @@
 /**
- * SpinWave Poppy Stage 1 — shared discovery + tasks data (2026-11-14).
+ * SpinWave Poppy — shared discovery + tasks data (2026-11-14).
  *
- * Stage 1 is SIGNED-OUT ONLY: no issuer, no sign-in, no scopes, no
- * Company Agent, no browser join. This module is data, not behavior:
- * the poppy.json document and the tasks response are the same for
- * every caller, so nothing here uses Session claims.
+ * Stage 1 (2026-11-14) was signed-out only. Sign-in was added
+ * 2026-12-01: the issuer is the Glenride Poppy Issuer in front of
+ * Albert Pass (WorkOS) at auth.glenride.com/spinwave, verified
+ * end-to-end (Direct + Device Sign-In, DPoP-bound tokens). This
+ * module is still data, not behavior: the poppy.json document and
+ * the tasks response are the same for every caller, so nothing
+ * here uses Session claims. No SpinWave API endpoint verifies
+ * access tokens yet — the scopes below describe what sign-in
+ * grants; per-endpoint enforcement lands with the signed-in API.
  *
  * poppy.json is served ONLY on spinwave.tech (see _middleware.js).
  * The same deploy also serves spinwave.pages.dev — that host must
  * never speak as the Company, so it gets a 404 for poppy.json.
- * Do not add an `auth`, `agent`, or `browser_session_endpoint`
- * entry here until the corresponding build exists and is proven.
+ * Do not add an `agent` or `browser_session_endpoint` entry here
+ * until the corresponding build exists and is proven.
  */
 
 export const POPPY_JSON = {
@@ -18,6 +23,17 @@ export const POPPY_JSON = {
   organization: {
     name: 'SpinWave',
     domain: 'spinwave.tech',
+  },
+  auth: {
+    issuer: 'https://auth.glenride.com/spinwave',
+    scopes: {
+      'works:read': 'Read your works, records, and certificates',
+      'waitlist:write': 'Join or update your waitlist entry',
+    },
+    scope_hints: {
+      'works:read': { changes: 'none', personal_data: true },
+      'waitlist:write': { changes: 'reversible', personal_data: true },
+    },
   },
   web: {},
   tasks: {
@@ -28,9 +44,20 @@ export const POPPY_JSON = {
       type: 'openapi',
       url: 'https://spinwave.tech/poppy/openapi.json',
       description:
-        'Read SpinWave records, verify certificates, and read canonical certificate documents. Signed-out; no sign-in is offered through this description.',
+        'Read SpinWave records, verify certificates, and read canonical certificate documents. These endpoints are signed-out.',
     },
   ],
+};
+
+/**
+ * RFC 9728 protected resource metadata (Poppy §3.2): names the
+ * issuer Personal Agents use for this domain. Served at
+ * /.well-known/oauth-protected-resource, canonical host only.
+ */
+export const PROTECTED_RESOURCE = {
+  resource: 'https://spinwave.tech',
+  authorization_servers: ['https://auth.glenride.com/spinwave'],
+  scopes_supported: ['works:read', 'waitlist:write'],
 };
 
 /**

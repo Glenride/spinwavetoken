@@ -23,7 +23,7 @@
  * markdown-rendered and never appear in llms.txt / the catalog.
  */
 import { REGISTRY, SITE_URL } from "./md-registry.js";
-import { POPPY_JSON } from "./poppy-data.js";
+import { POPPY_JSON, PROTECTED_RESOURCE } from "./poppy-data.js";
 import { logPoppySession } from "./poppy-session-log.js";
 
 const INTERNAL = "x-spinwave-md-internal";
@@ -310,6 +310,33 @@ export async function onRequest(context) {
       return new Response(null, { status: 200, headers });
     }
     return new Response(JSON.stringify(POPPY_JSON, null, 2), { status: 200, headers });
+  }
+
+  // --- Poppy issuer discovery (2026-12-01): RFC 9728 protected
+  // resource metadata naming this Company's issuer. Same canonical
+  // host gate as poppy.json above.
+  if (path === "/.well-known/oauth-protected-resource") {
+    if (url.hostname !== "spinwave.tech") {
+      return new Response(JSON.stringify({ error: "not_found" }), {
+        status: 404,
+        headers: { "Content-Type": "application/json; charset=utf-8" },
+      });
+    }
+    if (request.method !== "GET" && request.method !== "HEAD") {
+      return new Response(
+        JSON.stringify({ error: "invalid_request", message: "Only GET is supported on this endpoint." }),
+        { status: 405, headers: { "Content-Type": "application/json; charset=utf-8", Allow: "GET" } },
+      );
+    }
+    const headers = {
+      "Content-Type": "application/json; charset=utf-8",
+      "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400",
+      "Access-Control-Allow-Origin": "*",
+    };
+    if (request.method === "HEAD") {
+      return new Response(null, { status: 200, headers });
+    }
+    return new Response(JSON.stringify(PROTECTED_RESOURCE, null, 2), { status: 200, headers });
   }
 
   if (request.method === "OPTIONS" &&
