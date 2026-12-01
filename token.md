@@ -22,7 +22,7 @@ Last updated: 2026-11-09
 Amounts are counted in STANZA, never in dollars.
 The address above is the only STANZA contract.
 
-Published: September 2026 · Updated: October 19, 2026
+Published: September 2026 · Updated: December 1, 2026
 ## THE TOKEN IS LIVE. Trading is not here yet.
 The token exactly as it stands. Live on Base.
 ## Is STANZA trading yet?
@@ -62,7 +62,7 @@ Every term on this page, without the jargon.
 | Wrapped TAO | TAO is the token of the Bittensor network; “wrapped” means a version that works on Base. The pool pairs STANZA against it — so TAO's own price moves will move the pair. |
 | Vesting | 15% of STANZA (15B) is reserved under creator vesting and unlocks on a schedule instead of all at once: 1 year, 30-day cliff — nothing moves for the first 30 days. It exists so the reserve can't flood the market on day one. |
 | Control | STANZA was deployed through Bankr on October 17, 2026. The $SPIN deployment was administered through a Bankr ERC-4337 smart account — no seed phrase existed to lose or steal — and its supply was fixed at 100B: no mint function, no more could ever be created. |
-| Utility mechanics | What STANZA will actually do: scholars earn STANZA for manuscripts and datasets; readers pay STANZA to browse and license. That is the whole economy. Scholar recognition (Phase 1) and reader licensing (Phase 2) are not live yet. |
+| Utility mechanics | What STANZA will actually do: scholars earn STANZA for manuscripts and datasets; readers pay STANZA to browse and license. That is the whole economy. Scholar recognition (Phase 1) is not live yet. Reader licensing is live via Cross-Chain. |
 ## Get STANZA
 People like us see the world as a canvas — a slab of clay. We paint with our souls and minds that which we want to see. If we do not decide voluntarily to “do the work,” if we decide not to stand up, we allow bad actors to commandeer our good nature, our health, and our right to pursue happiness. Real change requires your gut, good intentions, and grit. Your support ensures the right ideas and people are elevated in society — not suppressed in a 100-year-old build of a 400-year-old institution. And it's to be expected, because it's a process. Those who join early get to see and affect the most positive change, because they believed in something greater than themselves. That takes real courage. That's your soul jumping out.
 Here's the whole path, honestly. The pool has seen zero trades and liquidity is thin. Only use funds you can walk away from.

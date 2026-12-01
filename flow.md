@@ -41,9 +41,9 @@ Locked · Phase 1
 Pending recognition settles
 Under the terms published when Phase 1 opens.
 4
-Locked · Phase 2
+Live · Cross-Chain
 Readers pay STANZA to license data
-Splits between scholar and repository published at Phase 2.
+Live now at crosschain.spinwave.tech. Splits between scholar and repository published with the repository.
 The on-chain figures above are read from Base. The planned flows are not live — nothing is promised but the work. Amounts are counted in STANZA, never in dollars.
 
 ## Related

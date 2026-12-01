@@ -5,7 +5,7 @@
 Canonical: https://spinwave.tech/trust.html
 Last updated: 2026-11-09
 
-Published: 2026 · Updated: October 19, 2026
+Published: 2026 · Updated: December 1, 2026
 ## TRUST CENTER
 What is live, what is not. Five minutes, plainly.
 ## On this page
@@ -18,8 +18,8 @@ Privacy
 Security
 Risks
 ## How recognition works
-SpinWave is becoming a **scholarly repository**: scholars upload manuscripts and datasets, and the clever recognize their own — in STANZA. Readers will pay SPIN to browse and license data. That is the whole economy, and it is deliberately simple.
-The repository opens in **Phase 1**. Until then, any recognition recorded for scholars is **pending** — counted, not paid. Reader licensing follows in **Phase 2**. Amounts are always counted in STANZA, never in dollars. We do not promise what a token is worth; we only promise to keep the books straight.
+SpinWave is becoming a **scholarly repository**: scholars upload manuscripts and datasets, and the clever recognize their own — in STANZA. Readers pay STANZA to browse and license data. That is the whole economy, and it is deliberately simple.
+The repository opens in **Phase 1**. Until then, any recognition recorded for scholars is **pending** — counted, not paid. Reader licensing is **live now** via Cross-Chain at crosschain.spinwave.tech (Read $1 / Citation $25 / Commercial $150 / Exclusive $500; first license settled on-chain). Amounts are always counted in STANZA, never in dollars. We do not promise what a token is worth; we only promise to keep the books straight.
 [SEE HOW IT WILL WORK →](https://spinwave.tech/how.html)
 ## What “pending” means
 **Pending means reserved, not paid.** Nothing has been sent to you and nothing is held in an account in your name. It is not a balance and is never shown as one.
@@ -45,7 +45,7 @@ Said plainly, because the fox respects a reader who reads:
 - **Vesting reserve.** 15B STANZA is reserved under creator vesting — 1 year, 30-day cliff, nothing claimable before mid-November.
 - **Ticker confusion.** An unrelated token on Solana also calls itself SPIN. Ours lives on Base at the contract in the footer — anything else wearing the ticker is not us.
 - **The pool is paired with TAO.** TAO's own price moves will move the pair.
-- **The repository does not exist yet.** Scholar recognition and reader licensing are Phase 1 and Phase 2. Pending is not a balance.
+- **The repository does not exist yet.** Scholar recognition is Phase 1; reader licensing is live via Cross-Chain. Pending is not a balance.
 - **Nothing here is financial advice**, and holding STANZA is not an investment.
 
 ## Related

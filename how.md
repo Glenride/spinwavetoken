@@ -55,7 +55,7 @@ Phase 0 · Now
 The foundation: the repository, the review standard, the token mechanics — built in the open. Today you can read the covenant, verify the contract, and see exactly where it stands.
 Phase 1 · Next
 For scholars: bring your manuscript or dataset out from behind the paywall and be recognized for it — named, counted, on the record. 25,000 STANZA for an accepted manuscript, 40,000 for a dataset, 55,000 with a worked example.
-Phase 2 · Then
+Live · Cross-Chain
 For readers: license what you need, directly — no subscriptions, no gates. 60% of every license goes straight to the scholar who wrote it.
 We’re building it in the open, and we’re telling you exactly where it stands.
 [BACK TO THE TRUST CENTER →](https://spinwave.tech/trust.html)
