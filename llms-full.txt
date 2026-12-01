@@ -206,7 +206,7 @@ Not yet
 The first trade
 Zero trades since deployment. There is a pool but effectively no market — yet.
 ## Tomorrow — how STANZA will move
-The repository economy, as planned. Every hop below is locked until its phase opens — the diagram shows the shape of the thing, not a promise of timing.
+The repository economy, as planned. Every hop below is locked until its phase opens, except reader licensing, which is live now via Cross-Chain — the diagram shows the shape of the thing, not a promise of timing.
 1
 Locked · Phase 1
 The repository opens
