@@ -24,6 +24,7 @@
  */
 import { REGISTRY, SITE_URL } from "./md-registry.js";
 import { POPPY_JSON } from "./poppy-data.js";
+import { logPoppySession } from "./poppy-session-log.js";
 
 const INTERNAL = "x-spinwave-md-internal";
 const DESCRIBEDBY =
@@ -272,6 +273,16 @@ export async function onRequest(context) {
 
   // Internal asset/API fetches from this middleware go straight through.
   if (request.headers.get(INTERNAL)) return next();
+
+  // --- Poppy Session presence logging (Stage 1 hardening, 2026-12-01).
+  // Measurement only: Stage 1 uses no Session claims, so this never
+  // verifies, attributes, or changes any response. Canonical host
+  // only; fail-open via waitUntil (see poppy-session-log.js).
+  if (url.hostname === "spinwave.tech" && request.headers.get("Poppy-Session")) {
+    const logging = logPoppySession(context, url);
+    if (typeof context.waitUntil === "function") context.waitUntil(logging);
+    else logging.catch(() => {});
+  }
 
   // --- Poppy discovery (Stage 1, 2026-11-14): /.well-known/poppy.json
   // Served ONLY on the canonical Company host, spinwave.tech. The same

@@ -38,9 +38,10 @@ export const POPPY_JSON = {
  * offer through Poppy at all — not via API, Company Agent, or browser
  * session. Every alternative carries instructions and, only where a
  * real URL exists, a web reference. No alternative invents a contact
- * or a URL: the licensing negotiation contact and the ThinkTank OS
- * submission route are still owed, so those alternatives are
- * instructions-only until they are named.
+ * or a URL. Hardened 2026-12-01: the ThinkTank OS submission route
+ * is now named (thinktank.glenride.com, live) and licensing points
+ * at the live checkout plus the site contact page; no direct
+ * negotiation address is published on the site, so none is named.
  */
 export const TASKS_RESPONSE = {
   excluded_tasks: [
@@ -48,8 +49,11 @@ export const TASKS_RESPONSE = {
       task: 'Buy or license a work',
       alternative: {
         instructions:
-          'Licensing follows payment and negotiation. Reader licenses pay the scholar in STANZA. Start at the cross-chain checkout.',
-        references: [{ type: 'web', url: 'https://crosschain.spinwave.tech/' }],
+          'Licensing follows payment and negotiation. Reader licenses pay the scholar in STANZA. Start at the cross-chain checkout; for negotiation, use the SpinWave contact page.',
+        references: [
+          { type: 'web', url: 'https://crosschain.spinwave.tech/' },
+          { type: 'web', url: 'https://spinwave.tech/contact.html' },
+        ],
       },
     },
     {
@@ -57,6 +61,7 @@ export const TASKS_RESPONSE = {
       alternative: {
         instructions:
           'Submissions happen in ThinkTank OS, where scholars link a wallet and submit draft manuscripts. SpinWave holds validated documents only and accepts no submissions.',
+        references: [{ type: 'web', url: 'https://thinktank.glenride.com/' }],
       },
     },
     {
