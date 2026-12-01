@@ -9,7 +9,7 @@ Last updated: 2026-11-09
 
 | Fact | Detail |
 |---|---|
-| Status | Live — deployed and on-chain, as of October 19, 2026 |
+| Status | Live — deployed and on-chain, as of December 1, 2026 |
 | Contract (STANZA) | `0xf629f16ba91086e266accc417d10742f76207ba3` ([View on Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3)) |
 | Network | Base — and only Base |
 | Supply | 100,000,000,000 STANZA |
@@ -27,7 +27,7 @@ Published: September 2026 · Updated: December 1, 2026
 The token exactly as it stands. Live on Base.
 ## Is STANZA trading yet?
 No — not yet. The contract is live on Base and the pool is deployed, but no trade has ever executed, so there is no price. “Live” means the token exists on-chain; “trading” means a market has formed. We are at the first and not the second, and we will say so plainly until that changes.
-Contract status as of **October 19, 2026** — verify on [Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3).
+Contract status as of **December 1, 2026** — verify on [Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3).
 ## STANZA vs $SPIN — which one do I use?
 **STANZA.** It is the current token — contract `0xf629f16ba91086e266accc417d10742f76207ba3`, on Base and only Base. $SPIN (`0x4c972afefa2e4552307b87cf944e53136c361ba3`) was the first deployment, launched September 27, 2026; its pool never saw a single trade, and it is superseded. We keep it on record below so the history stays verifiable — but for anything you do, verify, or hold, STANZA is the one.
 ## STANZA by SpinWave

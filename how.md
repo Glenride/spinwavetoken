@@ -25,7 +25,7 @@ Phase 1 · Scholars
 - 4**Set license tiers** — read, commercial, exclusive.
 - 5**Share the page.** The scholar markets their own link.
 - 6**Get paid in STANZA** on every license — notified each time.
-Phase 2 · Readers
+Live · Readers
 ### One page, one price, one button
 - 1**Browse** the repository.
 - 2**See the terms** — what it is, what it costs, what the license allows.

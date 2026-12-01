@@ -163,8 +163,8 @@
   if (board) board.innerHTML = STATUS.map(function(s){
     return '<span class="chip"><span class="dot ' + s.state + '"></span>' + s.label + " · " + s.text + "</span>";
   }).join("");
-  /* phase dots: Phase 0 live, Phase 1 pending, Phase 2 locked */
-  var phaseStates = ["live", "pending", "locked"];
+  /* phase dots: Phase 0 live, Phase 1 pending, reader licensing live */
+  var phaseStates = ["live", "pending", "live"];
   Array.prototype.forEach.call(document.querySelectorAll(".phase"), function(p, i){
     var d = document.createElement("span");
     d.className = "pdot dot " + (phaseStates[i] || "locked");

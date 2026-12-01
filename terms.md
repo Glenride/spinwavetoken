@@ -17,7 +17,7 @@ An earlier deployment, **$SPIN** (`0x4c972afefa2e4552307b87cf944e53136c361ba3`),
 ## What STANZA is not
 STANZA is not an investment, a security offering, or a promise of profit. We make no promises about its value, and nothing on this site is financial advice. Recognition balances are **pending until Phase 1** — counted, not paid, and not withdrawable, transferable, or spendable until then.
 ## What is live and what is not
-**Live:** the STANZA token contract, the Uniswap V4 pool position, and this trust layer. **Not yet live:** the repository itself — scholar uploads, review, and reader licensing arrive in Phases 1 and 2. The mechanism pages describe the frozen spec: what is decided, not what is shipped.
+**Live:** the STANZA token contract, the Uniswap V4 pool position, and this trust layer. **Not yet live:** the repository itself — scholar uploads and review arrive in Phase 1. **Reader licensing is live** via Cross-Chain at crosschain.spinwave.tech. The mechanism pages describe the frozen spec: what is decided, not what is shipped.
 The pool has seen no trades since deployment. Until a market forms, there is no price.
 ## Eligibility
 You must be at least 18 years old to interact with the token or connect a wallet. The informational pages may be read by anyone.
@@ -41,7 +41,7 @@ These terms may be updated as the repository is built. Material changes will be 
 These terms are governed by the laws of the State of Ohio, without regard to conflict-of-law rules.
 ## Contact
 Questions about these terms: write to the Glenride team through the contact page at **dvaughnhouse.com**.
-Last updated: October 19, 2026.
+Last updated: December 1, 2026.
 
 ## Related
 
