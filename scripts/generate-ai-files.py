@@ -641,8 +641,9 @@ def main():
             f"{st['stanza']['contract']}), launched "
             f"{st['stanza']['launched']} via Bankr, with a supply of "
             f"{st['stanza']['supply']} STANZA. No trade has ever executed. "
-            "Scholar recognition opens in Phase 1; reader licensing opens "
-            "in Phase 2. Contact: " + CONTACT + ".", "",
+            "Scholar recognition opens in Phase 1; reader licensing is "
+            "live via Cross-Chain at crosschain.spinwave.tech. Contact: "
+            + CONTACT + ".", "",
             "## Core pages", ""]
     llms += [link_line(by_slug[s]) for s in core] + ["", "## Token and trust", ""]
     llms += [link_line(by_slug[s]) for s in docs] + ["", "## Machine-readable", "",
@@ -777,6 +778,10 @@ Sitemap: https://spinwave.tech/sitemap.xml
   X-Robots-Tag: noindex, follow
   Cache-Control: public, s-maxage=3600, stale-while-revalidate=86400
   Access-Control-Allow-Origin: *
+/trust.html
+  Cache-Control: public, max-age=300, must-revalidate
+/*.html
+  Cache-Control: public, max-age=300, must-revalidate
 """
     (ROOT / "_headers").write_text(headers)
     print("wrote _headers")
