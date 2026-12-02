@@ -3,20 +3,13 @@
 > What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.
 
 Canonical: https://spinwave.tech/trust.html
-Last updated: 2026-11-09
+Last updated: 2026-12-01
 
 Published: 2026 · Updated: December 1, 2026
 ## TRUST CENTER
 What is live, what is not. Five minutes, plainly.
 ## On this page
-How recognition works
-What “pending” means
-What is live and what is not
-Token status
-Trail-marks
-Privacy
-Security
-Risks
+How recognition works What “pending” means What is live and what is not Token status Trail-marks Privacy Security Risks
 ## How recognition works
 SpinWave is becoming a **scholarly repository**: scholars upload manuscripts and datasets, and the clever recognize their own — in STANZA. Readers pay STANZA to browse and license data. That is the whole economy, and it is deliberately simple.
 The repository opens in **Phase 1**. Until then, any recognition recorded for scholars is **pending** — counted, not paid. Reader licensing is **live now** via Cross-Chain at crosschain.spinwave.tech (Read $1 / Citation $25 / Commercial $150 / Exclusive $500; first license settled on-chain). Amounts are always counted in STANZA, never in dollars. We do not promise what a token is worth; we only promise to keep the books straight.

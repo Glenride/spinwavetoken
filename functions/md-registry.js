@@ -35,7 +35,7 @@ export const REGISTRY = {
     "title": "Capital Flow \u2014 SpinWave",
     "description": "Where the STANZA sits today and how it will move, hop by hop.",
     "ai_summary": "Capital flow for STANZA: 100 billion minted October 17, 2026; 85 billion in the Uniswap V4 pool paired with Wrapped TAO, 15 billion under creator vesting, and no trades since deployment. Scholar recognition is locked until Phase 1; reader licensing is live via Cross-Chain.",
-    "lastmod": "2026-12-01",
+    "lastmod": "2026-12-02",
     "dynamic": false
   },
   "token": {
@@ -71,7 +71,7 @@ export const REGISTRY = {
     "title": "How It Will Work \u2014 SpinWave",
     "description": "The frozen SpinWave mechanism: scholar upload, license tiers, reader access. What's being built next.",
     "ai_summary": "How SpinWave will work: scholars upload manuscripts and datasets, recognition is recorded as pending STANZA, and readers pay STANZA to license work directly via Cross-Chain, live now. The repository mechanism is decided, not built.",
-    "lastmod": "2026-12-01",
+    "lastmod": "2026-12-02",
     "dynamic": false
   },
   "letter": {
@@ -83,7 +83,7 @@ export const REGISTRY = {
     "title": "An Open Letter on the Rebrand \u2014 SpinWave",
     "description": "$SPIN is now STANZA. SpinWave is the database and storage layer of the Glenride think tank; STANZA is the mode of data transfer \u2014 both contracts, plainly stated.",
     "ai_summary": "$SPIN is now STANZA. SpinWave is the database and storage layer of the Glenride think tank; STANZA is the mode of data transfer. The STANZA contract is 0xf629f16ba91086e266accc417d10742f76207ba3 on Base.",
-    "lastmod": "2026-12-01",
+    "lastmod": "2026-12-02",
     "dynamic": false
   },
   "certificate": {
@@ -95,7 +95,7 @@ export const REGISTRY = {
     "title": "Certificate \u2014 SpinWave",
     "description": "A SpinWave certificate, rendered from its canonical JSON. If this page and the JSON disagree, the JSON, the record, and the Base anchor win.",
     "ai_summary": "A SpinWave certificate, rendered from its canonical JSON. A certificate verifies only with a confirmed Base anchor (12 or more confirmations); if the page and the JSON disagree, the JSON, the record, and the anchor win.",
-    "lastmod": "2026-11-05",
+    "lastmod": "2026-11-29",
     "dynamic": true
   },
   "records": {
@@ -107,7 +107,7 @@ export const REGISTRY = {
     "title": "Record \u2014 SpinWave",
     "description": "A validated SpinWave record, with its pipeline state and, once confirmed, its Base anchor.",
     "ai_summary": "A validated SpinWave record, with its pipeline state and, once confirmed, its Base anchor. A record is certified only when its anchor has confirmed on Base.",
-    "lastmod": "2026-11-05",
+    "lastmod": "2026-11-29",
     "dynamic": true
   },
   "privacy": {
@@ -118,8 +118,8 @@ export const REGISTRY = {
     "canonical": "https://spinwave.tech/privacy.html",
     "title": "Privacy Policy \u2014 SpinWave",
     "description": "What SpinWave collects (almost nothing) and what it does not. Plain language.",
-    "ai_summary": "SpinWave is a static website with no accounts, no sign-ups, no analytics, and no advertising trackers. It collects almost nothing.",
-    "lastmod": "2026-12-01",
+    "ai_summary": "SpinWave is a mostly static website with optional sign-in, no analytics, and no advertising trackers. Signed out it collects almost nothing; signed in it keeps only what sign-in, the waitlist, and your dashboard need.",
+    "lastmod": "2026-12-02",
     "dynamic": false
   },
   "terms": {

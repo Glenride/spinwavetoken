@@ -3,13 +3,13 @@
 > STANZA exactly as it stands: live on Base, pool deployed, no trades yet.
 
 Canonical: https://spinwave.tech/token.html
-Last updated: 2026-11-09
+Last updated: 2026-12-01
 
 ## At a glance
 
 | Fact | Detail |
 |---|---|
-| Status | Live — deployed and on-chain, as of December 1, 2026 |
+| Status | Live — deployed and on-chain, as of October 19, 2026 |
 | Contract (STANZA) | `0xf629f16ba91086e266accc417d10742f76207ba3` ([View on Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3)) |
 | Network | Base — and only Base |
 | Supply | 100,000,000,000 STANZA |
@@ -38,7 +38,9 @@ SpinWave is the database and storage layer of the Glenride think tank. **STANZA*
 | STANZA — current | `0xf629f16ba91086e266accc417d10742f76207ba3` [View on Basescan →](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3) Launched October 17, 2026 via Bankr on Base. 100B supply — 85% LP, 15% creator vesting (1 year, 30-day cliff). This is the token going forward. |
 | $SPIN — superseded | `0x4c972afefa2e4552307b87cf944e53136c361ba3` [View on Basescan →](https://basescan.org/address/0x4c972afefa2e4552307b87cf944e53136c361ba3) First deployment, September 27, 2026. The pool deployed but never saw a single trade. Superseded by STANZA — kept on record so the history stays verifiable. |
 ## STANZA — the current token
-> **⚠ The address above is the only STANZA contract.** It is published here first. Treat any address you see anywhere else — in a DM, a comment, a “new official” post — as fake. When in doubt, come back to this page. **Watch the ticker:** an unrelated token on Solana also calls itself “SPIN.” Different chain, different contract — not us. Ours lives on Base, at the address above.
+⚠ The address above is the only STANZA contract.
+It is published here first. Treat any address you see anywhere else — in a DM, a comment, a “new official” post — as fake. When in doubt, come back to this page.
+**Watch the ticker:** an unrelated token on Solana also calls itself “SPIN.” Different chain, different contract — not us. Ours lives on Base, at the address above.
 ## $SPIN — superseded (history)
 The first deployment, September 27, 2026. Superseded by STANZA — kept on record so the history stays verifiable.
 | Fact | Detail |
@@ -66,11 +68,16 @@ Every term on this page, without the jargon.
 ## Get STANZA
 People like us see the world as a canvas — a slab of clay. We paint with our souls and minds that which we want to see. If we do not decide voluntarily to “do the work,” if we decide not to stand up, we allow bad actors to commandeer our good nature, our health, and our right to pursue happiness. Real change requires your gut, good intentions, and grit. Your support ensures the right ideas and people are elevated in society — not suppressed in a 100-year-old build of a 400-year-old institution. And it's to be expected, because it's a process. Those who join early get to see and affect the most positive change, because they believed in something greater than themselves. That takes real courage. That's your soul jumping out.
 Here's the whole path, honestly. The pool has seen zero trades and liquidity is thin. Only use funds you can walk away from.
-- **A wallet that speaks Base** — Coinbase Wallet, MetaMask, or Rainbow.
-- **ETH on Base** — buy it there or bridge it over.
-- **Open the swap** — the button below loads Uniswap with STANZA already filled in.
-- **Verify the contract** — it must match `0xf629f16ba91086e266accc417d10742f76207ba3`. If it doesn't, stop.
-- **Swap.** Start small — you're early, and early is thin.
+1
+**A wallet that speaks Base** — Coinbase Wallet, MetaMask, or Rainbow.
+2
+**ETH on Base** — buy it there or bridge it over.
+3
+**Open the swap** — the button below loads Uniswap with STANZA already filled in.
+4
+**Verify the contract** — it must match `0xf629f16ba91086e266accc417d10742f76207ba3`. If it doesn't, stop.
+5
+**Swap.** Start small — you're early, and early is thin.
 Contract address — scan to copy it straight into your wallet.
 [OPEN IN UNISWAP →](https://app.uniswap.org/swap?chain=base&inputCurrency=ETH&outputCurrency=0xf629f16ba91086e266accc417d10742f76207ba3)
 Loads the STANZA/ETH swap on Base with the verified contract prefilled. Nothing here is financial advice.

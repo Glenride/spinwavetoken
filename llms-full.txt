@@ -2,7 +2,7 @@
 
 > SpinWave is the database and storage layer of the Glenride think tank. STANZA is its mode of data transfer, represented by monetary value or attested certificates, for recognizing scholars and licensing their work directly.
 
-Generated: 2026-12-01
+Generated: 2026-12-02
 
 ---
 
@@ -13,20 +13,71 @@ Generated: 2026-12-01
 > Archimedes wrote: of all lines with the same extremities, the straight line is the least. A lion king summoned Reynard the fox — the ember still burns. SpinWave is the straight line.
 
 Canonical: https://spinwave.tech/
-Last updated: 2026-11-09
+Last updated: 2026-12-01
 
-The Tale of Reynard
 ## The straight line.
-SpinWave is the database and storage layer of the Glenride think tank. STANZA is its mode of data transfer, represented by monetary value or by attested certificates, for recognizing scholars. Scholars earn it for manuscripts and datasets freed from paywalls; readers use it to license that work directly via Cross-Chain, live now.
+Set knowledge free. Scholars honored, work anchored on Base.
 Run with Reynard
+Verify a certificate →
+STANZA live on Base · 3 works licensing live
+STANZA
+live on Base
+3 works
+licensing live
+Certificates verifiable on Base
+Built by
+Glenride
+## How it works
+SpinWave
+Database & storage layer, Glenride think tank
+STANZA
+Mode of transfer — money or attested certificates
+Scholars
+Earn STANZA for manuscripts & datasets
+Readers
+License the work directly
+1
+### Submit in ThinkTank OS
+Drafts go in through ThinkTank OS.
+[Open ThinkTank OS](https://thinktank.glenride.com)
+2
+### Validated and recorded on SpinWave
+The work is validated and recorded on SpinWave.
+3
+### Anchored on Base, certified
+Certified only when the Base anchor confirms.
 ## Recognition
-- **25,000 STANZA** — accepted manuscript
-- **40,000 STANZA** — accepted dataset
-- **55,000 STANZA** — dataset with a worked example
-- **60% of every reader license** — straight to the scholar
-It is not an investment, and it is not trading yet: the contract is live, the pool is deployed, and no market has formed.
+Not an investment. Contract live, pool deployed, no market yet.
+Manuscript
+25,000 STANZA
+State
+Accepted
+### Accepted manuscript
+Dataset
+40,000 STANZA
+State
+Accepted
+### Accepted dataset
+Dataset + example
+55,000 STANZA
+Reader license
+60% to scholar
+### Worked example & licenses
+## License a work
+Three manuscripts live now. One license settled.
+Read $1 · Citation $25 · Commercial $150 · Exclusive $500
+### A Replication of “A Flexible Design for Funding Public Goods”
+numerical verification of quadratic funding equilibria · [DOI 10.5281/zenodo.24661787](https://doi.org/10.5281/zenodo.24661787) · [ThinkTank OS](https://thinktank.glenride.com/briefs/728fc5e0-175a-57a0-95c1-95d43414643e)
+[License](https://crosschain.spinwave.tech/)
+### License It From Anywhere
+a cross-chain design for licensing scholarly works · [DOI 10.5281/zenodo.24661872](https://doi.org/10.5281/zenodo.24661872) · [ThinkTank OS](https://thinktank.glenride.com/briefs/dcade1be-cf34-52aa-a059-65d4a659b676)
+[License](https://crosschain.spinwave.tech/)
+### A Replication of “Harness Engineering”
+anatomy, architecture, and evolution of coding agents · [DOI 10.5281/zenodo.24661954](https://doi.org/10.5281/zenodo.24661954) · [ThinkTank OS](https://thinktank.glenride.com/briefs/36d4ca42-54e3-5e9c-9b18-10ba7149f3d9)
+[License](https://crosschain.spinwave.tech/)
+[License one at Cross-Chain](https://crosschain.spinwave.tech/) — pay from any chain, settle on Base, license recorded on-chain.
 ## Verify a certificate
-Anyone can check a SpinWave certificate here, with no sign-in. Enter a record ID, a certificate ID, or a Base transaction hash.
+No sign-in. Record ID, certificate ID, or Base hash.
 [The tale](https://spinwave.tech/tale.html) · [How it will work](https://spinwave.tech/how.html) · [Trust Center](https://spinwave.tech/trust.html) · [Token status](https://spinwave.tech/token.html)
 
 ## Related
@@ -45,7 +96,7 @@ Anyone can check a SpinWave certificate here, with no sign-in. Enter a record ID
 > The tale behind SpinWave: Archimedes, Reynard the fox, and the straight line through the paywall maze.
 
 Canonical: https://spinwave.tech/tale.html
-Last updated: 2026-11-09
+Last updated: 2026-12-01
 
 Published: 2026 · Updated: October 19, 2026
 ## The maze
@@ -93,13 +144,13 @@ Ideas set free.
 > STANZA exactly as it stands: live on Base, pool deployed, no trades yet.
 
 Canonical: https://spinwave.tech/token.html
-Last updated: 2026-11-09
+Last updated: 2026-12-01
 
 ## At a glance
 
 | Fact | Detail |
 |---|---|
-| Status | Live — deployed and on-chain, as of December 1, 2026 |
+| Status | Live — deployed and on-chain, as of October 19, 2026 |
 | Contract (STANZA) | `0xf629f16ba91086e266accc417d10742f76207ba3` ([View on Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3)) |
 | Network | Base — and only Base |
 | Supply | 100,000,000,000 STANZA |
@@ -113,23 +164,24 @@ Amounts are counted in STANZA, never in dollars.
 The address above is the only STANZA contract.
 
 Published: September 2026 · Updated: December 1, 2026
-Live · Base
 ## THE TOKEN IS LIVE. Trading is not here yet.
-This page shows the token exactly as it stands — no more, no less.
+The token exactly as it stands. Live on Base.
 ## Is STANZA trading yet?
 No — not yet. The contract is live on Base and the pool is deployed, but no trade has ever executed, so there is no price. “Live” means the token exists on-chain; “trading” means a market has formed. We are at the first and not the second, and we will say so plainly until that changes.
 Contract status as of **December 1, 2026** — verify on [Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3).
 ## STANZA vs $SPIN — which one do I use?
 **STANZA.** It is the current token — contract `0xf629f16ba91086e266accc417d10742f76207ba3`, on Base and only Base. $SPIN (`0x4c972afefa2e4552307b87cf944e53136c361ba3`) was the first deployment, launched September 27, 2026; its pool never saw a single trade, and it is superseded. We keep it on record below so the history stays verifiable — but for anything you do, verify, or hold, STANZA is the one.
-↻ Rebrand · October 2026
 ## STANZA by SpinWave
+Rebrand, October 2026.
 SpinWave is the database and storage layer of the Glenride think tank. **STANZA** is the mode of data transfer, represented by monetary value or attested certificates. A name should mean something before it means money — the work has to live up to the name. [Read the open letter →](https://spinwave.tech/letter.html)
 | Fact | Detail |
 |---|---|
 | STANZA — current | `0xf629f16ba91086e266accc417d10742f76207ba3` [View on Basescan →](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3) Launched October 17, 2026 via Bankr on Base. 100B supply — 85% LP, 15% creator vesting (1 year, 30-day cliff). This is the token going forward. |
 | $SPIN — superseded | `0x4c972afefa2e4552307b87cf944e53136c361ba3` [View on Basescan →](https://basescan.org/address/0x4c972afefa2e4552307b87cf944e53136c361ba3) First deployment, September 27, 2026. The pool deployed but never saw a single trade. Superseded by STANZA — kept on record so the history stays verifiable. |
 ## STANZA — the current token
-> **⚠ The address above is the only STANZA contract.** It is published here first. Treat any address you see anywhere else — in a DM, a comment, a “new official” post — as fake. When in doubt, come back to this page. **Watch the ticker:** an unrelated token on Solana also calls itself “SPIN.” Different chain, different contract — not us. Ours lives on Base, at the address above.
+⚠ The address above is the only STANZA contract.
+It is published here first. Treat any address you see anywhere else — in a DM, a comment, a “new official” post — as fake. When in doubt, come back to this page.
+**Watch the ticker:** an unrelated token on Solana also calls itself “SPIN.” Different chain, different contract — not us. Ours lives on Base, at the address above.
 ## $SPIN — superseded (history)
 The first deployment, September 27, 2026. Superseded by STANZA — kept on record so the history stays verifiable.
 | Fact | Detail |
@@ -157,11 +209,16 @@ Every term on this page, without the jargon.
 ## Get STANZA
 People like us see the world as a canvas — a slab of clay. We paint with our souls and minds that which we want to see. If we do not decide voluntarily to “do the work,” if we decide not to stand up, we allow bad actors to commandeer our good nature, our health, and our right to pursue happiness. Real change requires your gut, good intentions, and grit. Your support ensures the right ideas and people are elevated in society — not suppressed in a 100-year-old build of a 400-year-old institution. And it's to be expected, because it's a process. Those who join early get to see and affect the most positive change, because they believed in something greater than themselves. That takes real courage. That's your soul jumping out.
 Here's the whole path, honestly. The pool has seen zero trades and liquidity is thin. Only use funds you can walk away from.
-- **A wallet that speaks Base** — Coinbase Wallet, MetaMask, or Rainbow.
-- **ETH on Base** — buy it there or bridge it over.
-- **Open the swap** — the button below loads Uniswap with STANZA already filled in.
-- **Verify the contract** — it must match `0xf629f16ba91086e266accc417d10742f76207ba3`. If it doesn't, stop.
-- **Swap.** Start small — you're early, and early is thin.
+1
+**A wallet that speaks Base** — Coinbase Wallet, MetaMask, or Rainbow.
+2
+**ETH on Base** — buy it there or bridge it over.
+3
+**Open the swap** — the button below loads Uniswap with STANZA already filled in.
+4
+**Verify the contract** — it must match `0xf629f16ba91086e266accc417d10742f76207ba3`. If it doesn't, stop.
+5
+**Swap.** Start small — you're early, and early is thin.
 Contract address — scan to copy it straight into your wallet.
 [OPEN IN UNISWAP →](https://app.uniswap.org/swap?chain=base&inputCurrency=ETH&outputCurrency=0xf629f16ba91086e266accc417d10742f76207ba3)
 Loads the STANZA/ETH swap on Base with the verified contract prefilled. Nothing here is financial advice.
@@ -181,48 +238,47 @@ Loads the STANZA/ETH swap on Base with the verified contract prefilled. Nothing 
 > Where the STANZA sits today and how it will move, hop by hop.
 
 Canonical: https://spinwave.tech/flow.html
-Last updated: 2026-11-09
+Last updated: 2026-12-02
 
-Live · On-chain
 ## CAPITAL FLOW
-Where the STANZA sits today and how it will move — hop by hop, nothing hidden.
+Where STANZA sits today, hop by hop. Live, on-chain.
 ## Today — where the 100 billion sits
 Every figure below is read from the Base chain. STANZA was launched once, on October 17, 2026, and the supply has not moved since except as shown. The first deployment, $SPIN (September 27, 2026), never saw a single trade and is superseded — its figures live on the [token page](https://spinwave.tech/token.html).
 No trades since deployment. The dashed box is the creator vesting reserve — 1 year, 30-day cliff; nothing moves for the first 30 days.
 1
 Done
-100B STANZA minted
+### 100B STANZA minted
 One mint, one supply, eighteen decimals. October 17, 2026.
 2
 Done
-85B seeded into the Uniswap V4 pool
+### 85B seeded into the Uniswap V4 pool
 Paired with ForeverMoney Wrapped TAO on Base. The pool is deployed and visible on-chain.
 3
 Done · mechanics unpublished
-15B held under creator vesting
+### 15B held under creator vesting
 One year, 30-day cliff — nothing moves for the first 30 days.
 4
 Not yet
-The first trade
+### The first trade
 Zero trades since deployment. There is a pool but effectively no market — yet.
 ## Tomorrow — how STANZA will move
 The repository economy, as planned. Every hop below is locked until its phase opens, except reader licensing, which is live now via Cross-Chain — the diagram shows the shape of the thing, not a promise of timing.
 1
 Locked · Phase 1
-The repository opens
+### The repository opens
 Scholars upload manuscripts and datasets. Nothing to upload to yet.
 2
 Locked · Phase 1
-Recognition is recorded — as pending
+### Recognition is recorded — as pending
 Counted in STANZA, never in dollars. Pending is not a balance.
 3
 Locked · Phase 1
-Pending recognition settles
+### Pending recognition settles
 Under the terms published when Phase 1 opens.
 4
 Live · Cross-Chain
-Readers pay STANZA to license data
-Splits between scholar and repository published with the repository.
+### Readers pay STANZA to license data
+Live now at crosschain.spinwave.tech. Splits between scholar and repository published with the repository.
 The on-chain figures above are read from Base. The planned flows are not live — nothing is promised but the work. Amounts are counted in STANZA, never in dollars.
 
 ## Related
@@ -240,21 +296,13 @@ The on-chain figures above are read from Base. The planned flows are not live �
 > What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.
 
 Canonical: https://spinwave.tech/trust.html
-Last updated: 2026-11-09
+Last updated: 2026-12-01
 
 Published: 2026 · Updated: December 1, 2026
 ## TRUST CENTER
-The fox keeps honest books
-What is live, what is not, and what a pending recognition actually is. Written to be read in five minutes.
+What is live, what is not. Five minutes, plainly.
 ## On this page
-How recognition works
-What “pending” means
-What is live and what is not
-Token status
-Trail-marks
-Privacy
-Security
-Risks
+How recognition works What “pending” means What is live and what is not Token status Trail-marks Privacy Security Risks
 ## How recognition works
 SpinWave is becoming a **scholarly repository**: scholars upload manuscripts and datasets, and the clever recognize their own — in STANZA. Readers pay STANZA to browse and license data. That is the whole economy, and it is deliberately simple.
 The repository opens in **Phase 1**. Until then, any recognition recorded for scholars is **pending** — counted, not paid. Reader licensing is **live now** via Cross-Chain at crosschain.spinwave.tech (Read $1 / Citation $25 / Commercial $150 / Exclusive $500; first license settled on-chain). Amounts are always counted in STANZA, never in dollars. We do not promise what a token is worth; we only promise to keep the books straight.
@@ -301,42 +349,53 @@ Said plainly, because the fox respects a reader who reads:
 > The frozen SpinWave mechanism: scholar upload, license tiers, reader access. What's being built next.
 
 Canonical: https://spinwave.tech/how.html
-Last updated: 2026-11-09
+Last updated: 2026-12-02
 
-Frozen spec · Not live yet
 ## HOW IT WILL WORK
-The mechanism, step by step — scholars in, readers in, money moving. Decided, not built. When it changes, the trust center changes with it.
+The mechanism, step by step. Decided, not built yet.
 ## What the chain holds
 The blockchain is the cash register and the notary — not the library.
-The money
+### The money
 STANZA — payments settle on Base.
-The proof
+### The proof
 A Glenride attestation: fingerprint, timestamp, and verifier. Proof the work is what it claims to be.
-The license
+### The license
 Who paid whom, for what rights.
 The manuscript or dataset itself lives in normal off-chain storage, held by Glenride.
 ## The two flows
 Phase 1 · Scholars
 ### Publish and get paid
-- 1**Connect a wallet** on the repository.
-- 2**Upload** the manuscript or dataset.
-- 3**Get attested.** Glenride verifies authorship and claims. The attestation travels with the work — readers see the proof before they pay.
-- 4**Set license tiers** — read, commercial, exclusive.
-- 5**Share the page.** The scholar markets their own link.
-- 6**Get paid in STANZA** on every license — notified each time.
+1
+**Connect a wallet** on the repository.
+2
+**Upload** the manuscript or dataset.
+3
+**Get attested.** Glenride verifies authorship and claims. The attestation travels with the work — readers see the proof before they pay.
+4
+**Set license tiers** — read, citation, commercial, exclusive.
+5
+**Share the page.** The scholar markets their own link.
+6
+**Get paid in STANZA** on every license — notified each time.
 Live · Readers
 ### One page, one price, one button
-- 1**Browse** the repository.
-- 2**See the terms** — what it is, what it costs, what the license allows.
-- 3**Pay STANZA.**
-- 4**Access** per the license — read, or reuse commercially.
+1
+**Browse** the repository.
+2
+**See the terms** — what it is, what it costs, what the license allows.
+3
+**Pay STANZA.**
+4
+**Access** per the license — read, or reuse commercially.
 ## License tiers
-Read
+Read — $1
 Pay STANZA to read and browse the work.
-Commercial
+Citation — $25
+Pay STANZA to cite the work in your own published research.
+Commercial — $150
 Pay STANZA to reuse the work commercially.
-Exclusive
-Negotiated — including embargo-style timed exclusives: one outlet, one window, terms visible to everyone. A priced product, not a backroom deal.
+Exclusive — $500
+$500 — including embargo-style timed exclusives: one outlet, one window, terms visible to everyone. A priced product, not a backroom deal.
 **Operated by Glenride.** Glenride holds the manuscripts and runs the platform day to day. Changes to this mechanism go through consensus of the larger Glenride body — and the trust center stays the public record of what is live versus planned.
 This spec was first drafted for $SPIN; the economy now runs on **STANZA** — the token going forward. The $SPIN deployment is superseded, kept on record at the [token page](https://spinwave.tech/token.html).
 ## Recognition
@@ -374,20 +433,20 @@ We’re building it in the open, and we’re telling you exactly where it stands
 > $SPIN is now STANZA. SpinWave is the database and storage layer of the Glenride think tank; STANZA is the mode of data transfer — both contracts, plainly stated.
 
 Canonical: https://spinwave.tech/letter.html
-Last updated: 2026-11-09
+Last updated: 2026-12-02
 
 An open letter · October 18, 2026
 ## $SPIN is now STANZA.
-A name should mean something before it means money. The work has to live up to the name.
-That's why the token is now **STANZA**, by **SpinWave**. SpinWave is the database and storage layer of the Glenride think tank — the repository where scholars publish as stanzas and earn directly from reader licenses. STANZA is the mode of data transfer that powers it, represented by monetary value or attested certificates. One name for the work, one name for the money, and the straight line between them.
+A name should mean something before it means money.
+That's why the token is now **STANZA**, by **SpinWave**. SpinWave is the database and storage layer of the Glenride think tank — the repository being built so scholars can publish as stanzas and earn directly from reader licenses. STANZA is the mode of data transfer that powers it, represented by monetary value or attested certificates. One name for the work, one name for the money, and the straight line between them.
 ## What changed, plainly
-STANZA — the token going forward
-0xf629f16ba91086e266accc417d10742f76207ba3
+**STANZA — the token going forward**
+`0xf629f16ba91086e266accc417d10742f76207ba3`
 Launched October 17, 2026, on Base. 100 billion supply: 85% in the liquidity pool, 15% in creator vesting (one year, 30-day cliff — nothing claimable before mid-November).
-$SPIN — superseded, not erased
-0x4c972afefa2e4552307b87cf944e53136c361ba3
+**$SPIN — superseded, not erased**
+`0x4c972afefa2e4552307b87cf944e53136c361ba3`
 The first deployment, September 27, 2026. The pool went up and never saw a single trade. It stays on the record — on-chain and on our token page — because history you can verify is worth more than history you hide.
-Nothing about the mission moved. Scholars do the work; publishers take the cut — paywalls for readers, pennies for researchers. STANZA is the on-chain repository where that ends: scholars publish as stanzas, readers license directly, everything verifiable on-chain.
+Nothing about the mission moved. Scholars do the work; publishers take the cut — paywalls for readers, pennies for researchers. STANZA powers the on-chain repository where that ends: scholars publish as stanzas, readers license directly, everything verifiable on-chain.
 **What's next:** the build. A working repository, live on spinwave.tech, where the earn-and-license loop runs for real. We're building it in the open and telling you exactly where it stands — that's the whole covenant.
 Verify everything yourself. The contracts are on Basescan, the history is on the token page, and any address you see anywhere else should be treated as fake until it matches what's published there.
 Nothing here is financial advice. We're early, and early is thin. But the name means something now — and the work is going to live up to it.
@@ -407,7 +466,7 @@ Nothing here is financial advice. We're early, and early is thin. But the name m
 > A SpinWave certificate, rendered from its canonical JSON. If this page and the JSON disagree, the JSON, the record, and the Base anchor win.
 
 Canonical: https://spinwave.tech/certificate.html
-Last updated: 2026-11-05
+Last updated: 2026-11-29
 
 ## At a glance
 
@@ -442,7 +501,7 @@ This page renders the canonical certificate JSON. If this page and the JSON disa
 > A validated SpinWave record, with its pipeline state and, once confirmed, its Base anchor.
 
 Canonical: https://spinwave.tech/records.html
-Last updated: 2026-11-05
+Last updated: 2026-11-29
 
 ## At a glance
 
@@ -459,8 +518,9 @@ A record is certified only when its anchor has confirmed on Base. An anchor show
 | Document fingerprint | Recorded on transfer |
 | Certificate | Issued only after the anchor confirms |
 
+[← SpinWave](https://spinwave.tech/) · [Verify a certificate](https://spinwave.tech/#verify)
 ## Record
-A record is certified only when its anchor has confirmed on Base. An anchor shown as pending is not a certificate, and a record without a payment reference was never paid through this pipeline.
+Certified only when the Base anchor has confirmed.
 
 ## Related
 
@@ -476,42 +536,43 @@ A record is certified only when its anchor has confirmed on Base. An anchor show
 > What SpinWave collects (almost nothing) and what it does not. Plain language.
 
 Canonical: https://spinwave.tech/privacy.html
-Last updated: 2026-11-09
+Last updated: 2026-12-02
 
 ## PRIVACY POLICY
-No accounts, no trackers
 What we collect, what we don't, and why there's so little to say.
 ## The short version
-This is a static website. There are no accounts, no sign-ups, no analytics, and no advertising trackers. We collect almost nothing — and everything that passes through is listed below, plainly.
+This is a mostly static website with optional sign-in. There are no analytics and no advertising trackers. If you never sign in, we collect almost nothing. If you sign in, we keep only what the sign-in, the waitlist, and your dashboard need — everything is listed below, plainly.
 ## Who we are
 SpinWave is the database and storage layer of **Glenride**, an independent think tank. This policy covers **spinwave.tech** (“the site”).
 ## What we collect
-**Practically nothing.** The site is static pages served by Cloudflare Pages.
-Two things leave your browser when you visit:
+**Practically nothing — unless you sign in.** The public pages are static, served by Cloudflare Pages.
+Three things can leave your browser when you visit:
 **1. Fonts.** The typefaces load from Google Fonts, so Google receives a routine font request — the way it does on millions of sites. That is the only third party embedded in these pages.
 **2. Chain reads.** The live status indicators and the wallet button talk directly to a public Base RPC endpoint from your own browser — the same way any wallet or block explorer works. The RPC node sees your request the way BaseScan would.
+**3. Sign-in, only if you use it.** Sign-in runs through WorkOS. We receive your email address and set one session cookie so the site knows you are signed in. We never see or store your password.
 Our host, Cloudflare, processes routine security data (such as IP addresses) to protect the site from abuse. We do not see, store, or use that data.
-## The notify form
-The “notify me” email form on the landing page is **not connected yet**. Anything you type into it goes nowhere — the page tells you so, and the input is discarded. When the list is wired up, this policy will be updated **before** a single address is kept, and it will say exactly where addresses go and how to leave the list.
+## The waitlist and your dashboard
+The waitlist is live and sits behind sign-in. Joining stores your email, your track (scholar or supporter), your place in line, and — only if you add one — a public wallet address. Nothing else.
+If you use the signed-in dashboard, we store the works, verdicts, and certificates tied to your account so you can see them when you sign in. That is your data, shown back to you — not sold, not shared, not used for advertising.
 ## Wallet connections
-Connecting a wallet never sends us your keys, seed phrase, or balances. The standing check reads only your **public address**, in your own browser, to see your STANZA position. We never see it leave your machine.
+Connecting a wallet never sends us your keys, seed phrase, or balances. If you link a wallet to your account, we store only the **public address** so recognition and licenses can reach it — the link is proven by a signature from your own wallet, and no funds move when you link.
 ## Cookies
-We set **no cookies** of our own — there is nothing to log into and nothing to remember you by. Cloudflare may set short-lived security cookies to tell humans from bots. Google Fonts does not use cookies to serve typefaces.
+We set **one cookie of our own**: the sign-in session cookie, and only after you sign in. Signed out, we set none. Cloudflare may set short-lived security cookies to tell humans from bots. Google Fonts does not use cookies to serve typefaces.
 ## What we do not do
 **No analytics, fingerprinting, or advertising trackers.**
 **We do not sell, rent, or share personal data** — there is nothing to sell.
 **We do not build profiles** of visitors.
 ## Data retention
-We retain nothing, because we collect nothing. If the notify list or scholar accounts ever change that, this section will say exactly what is kept, for how long, and why — before it happens.
+Signed-out visits: we retain nothing, because we collect nothing. Signed-in data — your waitlist entry and your dashboard works and records — is kept while your account is active so the service works. Write to us and we will delete it.
 ## Children’s privacy
 The site is not directed at children under 13, and we knowingly collect nothing from anyone. Interacting with the STANZA token or a wallet requires you to be at least 18 (see the Terms of Service).
 ## Your rights
-Because we hold no personal data, there is nothing to request, correct, or delete. If that changes, this section will explain how to reach us and what to expect — and the change will be dated below.
+If you never signed in, we hold no personal data about you. If you did, we hold only what is listed above — write to us to see it, correct it, or delete it.
 ## Changes to this policy
 If this policy changes, the new version will be posted here with a new “Last updated” date. Material changes — anything that means we start collecting something we didn’t before — will be called out on the site, not buried.
 ## Contact
 Questions about this policy: write to the Glenride team through the contact page at **dvaughnhouse.com**. We answer plainly, the same way this page is written.
-Last updated: October 19, 2026.
+Last updated: December 2, 2026.
 
 ## Related
 
@@ -527,10 +588,9 @@ Last updated: October 19, 2026.
 > What STANZA is, what it is not, and the responsibilities of using this site. Plain language.
 
 Canonical: https://spinwave.tech/terms.html
-Last updated: 2026-11-09
+Last updated: 2026-12-01
 
 ## TERMS OF SERVICE
-Read it in five minutes
 The whole arrangement, without the legalese fog.
 ## The short version
 STANZA is a utility token for recognizing scholars and licensing their work. It is not an investment, and we make no promises about its value. Use the site, read everything, verify on-chain — that is the whole arrangement. By using spinwave.tech, you agree to these terms.
@@ -582,7 +642,7 @@ Last updated: December 1, 2026.
 > The SpinWave operator dashboard: your works, verdicts, verified wallet, and certificates. Sign-in required.
 
 Canonical: https://spinwave.tech/dashboard.html
-Last updated: 2026-11-09
+Last updated: 2026-12-01
 
 ## Verify a certificate
 Anyone can check a SpinWave certificate here, with no sign-in. Enter a record ID, a certificate ID, or a Base transaction hash.

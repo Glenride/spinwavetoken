@@ -3,11 +3,11 @@
 > A validated SpinWave record, with its pipeline state and, once confirmed, its Base anchor.
 
 Canonical: https://spinwave.tech/records.html
-Last updated: 2026-11-05
+Last updated: 2026-11-29
 
 ## At a glance
 
-Certified only when the Base anchor has confirmed.
+A record is certified only when its anchor has confirmed on Base. An anchor shown as pending is not a certificate, and a record without a payment reference was never paid through this pipeline.
 
 | Field | What it means |
 |---|---|
@@ -20,6 +20,7 @@ Certified only when the Base anchor has confirmed.
 | Document fingerprint | Recorded on transfer |
 | Certificate | Issued only after the anchor confirms |
 
+[← SpinWave](https://spinwave.tech/) · [Verify a certificate](https://spinwave.tech/#verify)
 ## Record
 Certified only when the Base anchor has confirmed.
 

@@ -3,7 +3,7 @@
 > Where the STANZA sits today and how it will move, hop by hop.
 
 Canonical: https://spinwave.tech/flow.html
-Last updated: 2026-11-09
+Last updated: 2026-12-02
 
 ## CAPITAL FLOW
 Where STANZA sits today, hop by hop. Live, on-chain.
@@ -12,37 +12,37 @@ Every figure below is read from the Base chain. STANZA was launched once, on Oct
 No trades since deployment. The dashed box is the creator vesting reserve — 1 year, 30-day cliff; nothing moves for the first 30 days.
 1
 Done
-100B STANZA minted
+### 100B STANZA minted
 One mint, one supply, eighteen decimals. October 17, 2026.
 2
 Done
-85B seeded into the Uniswap V4 pool
+### 85B seeded into the Uniswap V4 pool
 Paired with ForeverMoney Wrapped TAO on Base. The pool is deployed and visible on-chain.
 3
 Done · mechanics unpublished
-15B held under creator vesting
+### 15B held under creator vesting
 One year, 30-day cliff — nothing moves for the first 30 days.
 4
 Not yet
-The first trade
+### The first trade
 Zero trades since deployment. There is a pool but effectively no market — yet.
 ## Tomorrow — how STANZA will move
 The repository economy, as planned. Every hop below is locked until its phase opens, except reader licensing, which is live now via Cross-Chain — the diagram shows the shape of the thing, not a promise of timing.
 1
 Locked · Phase 1
-The repository opens
+### The repository opens
 Scholars upload manuscripts and datasets. Nothing to upload to yet.
 2
 Locked · Phase 1
-Recognition is recorded — as pending
+### Recognition is recorded — as pending
 Counted in STANZA, never in dollars. Pending is not a balance.
 3
 Locked · Phase 1
-Pending recognition settles
+### Pending recognition settles
 Under the terms published when Phase 1 opens.
 4
 Live · Cross-Chain
-Readers pay STANZA to license data
+### Readers pay STANZA to license data
 Live now at crosschain.spinwave.tech. Splits between scholar and repository published with the repository.
 The on-chain figures above are read from Base. The planned flows are not live — nothing is promised but the work. Amounts are counted in STANZA, never in dollars.
 
