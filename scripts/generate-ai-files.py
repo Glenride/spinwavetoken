@@ -66,8 +66,8 @@ PAGES = [
         "ai_summary": "Capital flow for STANZA: 100 billion minted October "
                 "17, 2026; 85 billion in the Uniswap V4 pool paired with "
                 "Wrapped TAO, 15 billion under creator vesting, and no "
-                "trades since deployment. Scholar and reader flows are "
-                "locked until Phases 1 and 2.",
+                "trades since deployment. Scholar recognition is locked "
+                "until Phase 1; reader licensing is live via Cross-Chain.",
         "related": ["token", "trust", "how"],
     },
     {
@@ -87,8 +87,9 @@ PAGES = [
                 "actually is. The SpinWave trust center.",
         "ai_summary": "The SpinWave trust center: what is live, what is "
                 "not, and what a pending recognition actually is. Scholar "
-                "recognition and reader licensing are locked until Phases 1 "
-                "and 2; the STANZA token is live on Base with no trades yet.",
+                "recognition is locked until Phase 1; reader licensing is "
+                "live via Cross-Chain; the STANZA token is live on Base "
+                "with no trades yet.",
         "related": ["token", "flow", "how"],
     },
     {
@@ -97,8 +98,9 @@ PAGES = [
                 "tiers, reader access. What's being built next.",
         "ai_summary": "How SpinWave will work: scholars upload manuscripts "
                 "and datasets, recognition is recorded as pending STANZA, "
-                "and readers will pay STANZA to license work directly. The "
-                "mechanism is decided, not built.",
+                "and readers pay STANZA to license work directly via "
+                "Cross-Chain, live now. The repository mechanism is "
+                "decided, not built.",
         "related": ["trust", "flow", "token"],
     },
     {
@@ -136,9 +138,11 @@ PAGES = [
         "slug": "privacy", "html": "privacy.html",
         "desc": "What SpinWave collects (almost nothing) and what it does "
                 "not. Plain language.",
-        "ai_summary": "SpinWave is a static website with no accounts, no "
-                "sign-ups, no analytics, and no advertising trackers. It "
-                "collects almost nothing.",
+        "ai_summary": "SpinWave is a mostly static website with optional "
+                "sign-in, no analytics, and no advertising trackers. "
+                "Signed out it collects almost nothing; signed in it "
+                "keeps only what sign-in, the waitlist, and your "
+                "dashboard need.",
         "related": ["terms", "trust"],
     },
     {
