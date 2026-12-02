@@ -50,7 +50,7 @@
 
   <section class="prose">
     <h2 class="section-title left">The short version</h2>
-    <p>This is a static website. There are no accounts, no sign-ups, no analytics, and no advertising trackers. We collect almost nothing &mdash; and everything that passes through is listed below, plainly.</p>
+    <p>This is a mostly static website with optional sign-in. There are no analytics and no advertising trackers. If you never sign in, we collect almost nothing. If you sign in, we keep only what the sign-in, the waitlist, and your dashboard need &mdash; everything is listed below, plainly.</p>
   </section>
 
   <section class="prose">
@@ -60,26 +60,28 @@
 
   <section class="prose">
     <h2 class="section-title left">What we collect</h2>
-    <p><strong>Practically nothing.</strong> The site is static pages served by Cloudflare Pages.</p>
-    <p>Two things leave your browser when you visit:</p>
+    <p><strong>Practically nothing &mdash; unless you sign in.</strong> The public pages are static, served by Cloudflare Pages.</p>
+    <p>Three things can leave your browser when you visit:</p>
     <p><strong>1. Fonts.</strong> The typefaces load from Google Fonts, so Google receives a routine font request &mdash; the way it does on millions of sites. That is the only third party embedded in these pages.</p>
     <p><strong>2. Chain reads.</strong> The live status indicators and the wallet button talk directly to a public Base RPC endpoint from your own browser &mdash; the same way any wallet or block explorer works. The RPC node sees your request the way BaseScan would.</p>
+    <p><strong>3. Sign-in, only if you use it.</strong> Sign-in runs through WorkOS. We receive your email address and set one session cookie so the site knows you are signed in. We never see or store your password.</p>
     <p>Our host, Cloudflare, processes routine security data (such as IP addresses) to protect the site from abuse. We do not see, store, or use that data.</p>
   </section>
 
   <section class="prose">
-    <h2 class="section-title left">The notify form</h2>
-    <p>The &ldquo;notify me&rdquo; email form on the landing page is <strong>not connected yet</strong>. Anything you type into it goes nowhere &mdash; the page tells you so, and the input is discarded. When the list is wired up, this policy will be updated <strong>before</strong> a single address is kept, and it will say exactly where addresses go and how to leave the list.</p>
+    <h2 class="section-title left">The waitlist and your dashboard</h2>
+    <p>The waitlist is live and sits behind sign-in. Joining stores your email, your track (scholar or supporter), your place in line, and &mdash; only if you add one &mdash; a public wallet address. Nothing else.</p>
+    <p>If you use the signed-in dashboard, we store the works, verdicts, and certificates tied to your account so you can see them when you sign in. That is your data, shown back to you &mdash; not sold, not shared, not used for advertising.</p>
   </section>
 
   <section class="prose">
     <h2 class="section-title left">Wallet connections</h2>
-    <p>Connecting a wallet never sends us your keys, seed phrase, or balances. The standing check reads only your <strong>public address</strong>, in your own browser, to see your STANZA position. We never see it leave your machine.</p>
+    <p>Connecting a wallet never sends us your keys, seed phrase, or balances. If you link a wallet to your account, we store only the <strong>public address</strong> so recognition and licenses can reach it &mdash; the link is proven by a signature from your own wallet, and no funds move when you link.</p>
   </section>
 
   <section class="prose">
     <h2 class="section-title left">Cookies</h2>
-    <p>We set <strong>no cookies</strong> of our own &mdash; there is nothing to log into and nothing to remember you by. Cloudflare may set short-lived security cookies to tell humans from bots. Google Fonts does not use cookies to serve typefaces.</p>
+    <p>We set <strong>one cookie of our own</strong>: the sign-in session cookie, and only after you sign in. Signed out, we set none. Cloudflare may set short-lived security cookies to tell humans from bots. Google Fonts does not use cookies to serve typefaces.</p>
   </section>
 
   <section class="prose">
@@ -91,7 +93,7 @@
 
   <section class="prose">
     <h2 class="section-title left">Data retention</h2>
-    <p>We retain nothing, because we collect nothing. If the notify list or scholar accounts ever change that, this section will say exactly what is kept, for how long, and why &mdash; before it happens.</p>
+    <p>Signed-out visits: we retain nothing, because we collect nothing. Signed-in data &mdash; your waitlist entry and your dashboard works and records &mdash; is kept while your account is active so the service works. Write to us and we will delete it.</p>
   </section>
 
   <section class="prose">
@@ -101,7 +103,7 @@
 
   <section class="prose">
     <h2 class="section-title left">Your rights</h2>
-    <p>Because we hold no personal data, there is nothing to request, correct, or delete. If that changes, this section will explain how to reach us and what to expect &mdash; and the change will be dated below.</p>
+    <p>If you never signed in, we hold no personal data about you. If you did, we hold only what is listed above &mdash; write to us to see it, correct it, or delete it.</p>
   </section>
 
   <section class="prose">
@@ -112,7 +114,7 @@
   <section class="prose">
     <h2 class="section-title left">Contact</h2>
     <p>Questions about this policy: write to the Glenride team through the contact page at <strong>dvaughnhouse.com</strong>. We answer plainly, the same way this page is written.</p>
-    <p class="fine">Last updated: October 19, 2026.</p>
+    <p class="fine">Last updated: December 2, 2026.</p>
   </section>
 
 </main>

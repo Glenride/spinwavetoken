@@ -6,7 +6,7 @@ window.SPIN_STATUS = [
   { label: "Trading", text: "Not yet — pool deployed, no trades", state: "pending" },
   { label: "Scholar recognition", text: "Locked — opens Phase 1", state: "locked" },
   { label: "Reader licensing", text: "Live — via Cross-Chain (crosschain.spinwave.tech)", state: "live" },
-  { label: "Agent access (Poppy)", text: "Live — public reads only, no sign-in yet", state: "live" },
+  { label: "Agent access (Poppy)", text: "Live — sign-in via Glenride Poppy Issuer; public reads signed-out", state: "live" },
   { label: "The tale", text: "Open", state: "live" }
 ];
 
