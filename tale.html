@@ -45,7 +45,7 @@
 <section class="manifesto">
   <p>It is not an investment, and it is not trading yet: the contract is live, the pool is deployed, and no market has formed. SpinWave is the database and storage layer of the Glenride think tank. STANZA is the mode of data transfer, represented by monetary value or attested certificates. The name comes first; the money, if it ever comes, comes later.</p>
   <p>Centuries before the tale of Reynard, an ancient mathematician named Archimedes formally wrote down an axiom: of all lines which have the same extremities, the straight line is the least. Fast-forward to medieval times: a lion king summons a fox named Reynard. But instead of pleading, he decided to upset the court. Today, that ember still burns brightly.</p>
-  <p><strong>Set knowledge free &mdash; then prove it.</strong> Every work in the repository is Glenride-attested: verified authorship, verified claims, verified provenance. In a world of infinite plausible output, SpinWave is the place where knowledge is <em>proven</em>.</p>
+  <p><strong>Set knowledge free &mdash; then prove it.</strong> Every work in the repository being built will be Glenride-attested: verified authorship, verified claims, verified provenance. In a world of infinite plausible output, SpinWave is the place where knowledge is <em>proven</em>.</p>
 </section>
 <main class="wrap">
 <p class="fine">Published: 2026 &middot; Updated: October 19, 2026</p>
@@ -98,7 +98,7 @@
       <img src="painting-straight-line.jpg" alt="A hand drawing one straight ink line through a maze on vellum" width="1170" height="659">
     </figure>
     <div class="card">
-      <p>SpinWave is a scholarly manuscript and data repository built on one conviction: knowledge belongs to everyone.</p>
+      <p>SpinWave is building a scholarly manuscript and data repository on one conviction: knowledge belongs to everyone.</p>
       <ul class="ticks">
         <li>Scholars bring manuscripts and datasets out of the maze.</li>
         <li>Readers come to learn — no gates, no paywalls.</li>
@@ -125,7 +125,7 @@
     <div class="foot-cols">
       <div class="foot-brand">
         <span class="seal-mark" aria-hidden="true">❦</span>
-        <p class="foot-tag">STANZA is a utility token on Base for recognizing scholars and powering the SpinWave repository.</p>
+        <p class="foot-tag">STANZA is a utility token on Base for recognizing scholars and powering the SpinWave repository being built.</p>
         <p class="foot-contract"><code class="contract">0xf629f16ba91086e266accc417d10742f76207ba3</code></p>
       </div>
       <div class="foot-col">
@@ -209,25 +209,6 @@
     el.addEventListener("pointerleave", function(){ el.style.transform = ""; });
   });
 
-  /* --- copy contract --- */
-  var copyBtn = document.getElementById("copy-contract");
-  if (copyBtn) copyBtn.addEventListener("click", function(){
-    var addr = document.getElementById("spin-contract").textContent.trim();
-    function done(ok){ copyBtn.textContent = ok ? "Copied ✓" : "Copy failed — long-press the address"; setTimeout(function(){ copyBtn.textContent = "Copy"; }, 2200); }
-    function fallback(){
-      try {
-        var t = document.createElement("textarea"); t.value = addr;
-        t.style.position = "fixed"; t.style.opacity = "0";
-        document.body.appendChild(t); t.select();
-        var ok = document.execCommand("copy");
-        t.remove(); done(!!ok);
-      } catch(e){ done(false); }
-    }
-    try {
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(addr).then(function(){ done(true); }, fallback);
-      else fallback();
-    } catch(e){ fallback(); }
-  });
 
 
 

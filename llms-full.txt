@@ -112,7 +112,7 @@ Glenride is a think tank in the traditional structure — manuscripts, peer revi
 In the medieval tales, Reynard was the fox who outwitted kings — summoned to the lion’s court, condemned by wolves, hunted by bears, and he talked his way out every single time. Not with force. With wit. The powerful built their courts and wrote their rules. Reynard built his exits. Eight hundred years later, the court is publishers and the walls are paywalls. The fox is back.
 The SpinWave mark
 ## The line
-SpinWave is a scholarly manuscript and data repository built on one conviction: knowledge belongs to everyone.
+SpinWave is building a scholarly manuscript and data repository on one conviction: knowledge belongs to everyone.
 - Scholars bring manuscripts and datasets out of the maze.
 - Readers come to learn — no gates, no paywalls.
 - Every contribution recognized. Every scholar named.
@@ -169,6 +169,7 @@ The token exactly as it stands. Live on Base.
 ## Is STANZA trading yet?
 No — not yet. The contract is live on Base and the pool is deployed, but no trade has ever executed, so there is no price. “Live” means the token exists on-chain; “trading” means a market has formed. We are at the first and not the second, and we will say so plainly until that changes.
 Contract status as of **December 1, 2026** — verify on [Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3).
+**Staggered launch:** Jan 15, 2027 licensing launch; Feb 15, 2027 Witness attestations; Mar 15, 2027 certificates. Reader licensing is already live via Cross-Chain since November 22, 2026; the January date is the formal licensing launch.
 ## STANZA vs $SPIN — which one do I use?
 **STANZA.** It is the current token — contract `0xf629f16ba91086e266accc417d10742f76207ba3`, on Base and only Base. $SPIN (`0x4c972afefa2e4552307b87cf944e53136c361ba3`) was the first deployment, launched September 27, 2026; its pool never saw a single trade, and it is superseded. We keep it on record below so the history stays verifiable — but for anything you do, verify, or hold, STANZA is the one.
 ## STANZA by SpinWave
@@ -243,7 +244,7 @@ Last updated: 2026-12-02
 ## CAPITAL FLOW
 Where STANZA sits today, hop by hop. Live, on-chain.
 ## Today — where the 100 billion sits
-Every figure below is read from the Base chain. STANZA was launched once, on October 17, 2026, and the supply has not moved since except as shown. The first deployment, $SPIN (September 27, 2026), never saw a single trade and is superseded — its figures live on the [token page](https://spinwave.tech/token.html).
+Every figure below is read from the Base chain. STANZA was launched once, on October 17, 2026, and the supply has not moved since except as shown. The first deployment, $SPIN (September 27, 2026), never saw a single trade and is superseded — its figures live on the [token page](https://spinwave.tech/token.html). Staggered launch: Jan 15, 2027 licensing launch; Feb 15, 2027 Witness attestations; Mar 15, 2027 certificates.
 No trades since deployment. The dashed box is the creator vesting reserve — 1 year, 30-day cliff; nothing moves for the first 30 days.
 1
 Done
@@ -415,7 +416,7 @@ Phase 1 · Next
 For scholars: bring your manuscript or dataset out from behind the paywall and be recognized for it — named, counted, on the record. 25,000 STANZA for an accepted manuscript, 40,000 for a dataset, 55,000 with a worked example.
 Live · Cross-Chain
 For readers: license what you need, directly — no subscriptions, no gates. 60% of every license goes straight to the scholar who wrote it.
-We’re building it in the open, and we’re telling you exactly where it stands.
+We’re building it in the open, and we’re telling you exactly where it stands. Staggered launch: Jan 15, 2027 licensing launch; Feb 15, 2027 Witness attestations; Mar 15, 2027 certificates.
 [BACK TO THE TRUST CENTER →](https://spinwave.tech/trust.html)
 
 ## Related

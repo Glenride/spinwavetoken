@@ -346,25 +346,6 @@ document.getElementById("notify-form").addEventListener("submit", async function
     el.addEventListener("pointerleave", function(){ el.style.transform = ""; });
   });
 
-  /* --- copy contract --- */
-  var copyBtn = document.getElementById("copy-contract");
-  if (copyBtn) copyBtn.addEventListener("click", function(){
-    var addr = document.getElementById("spin-contract").textContent.trim();
-    function done(ok){ copyBtn.textContent = ok ? "Copied ✓" : "Copy failed — long-press the address"; setTimeout(function(){ copyBtn.textContent = "Copy"; }, 2200); }
-    function fallback(){
-      try {
-        var t = document.createElement("textarea"); t.value = addr;
-        t.style.position = "fixed"; t.style.opacity = "0";
-        document.body.appendChild(t); t.select();
-        var ok = document.execCommand("copy");
-        t.remove(); done(!!ok);
-      } catch(e){ done(false); }
-    }
-    try {
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(addr).then(function(){ done(true); }, fallback);
-      else fallback();
-    } catch(e){ fallback(); }
-  });
 
 
 

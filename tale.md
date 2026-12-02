@@ -19,7 +19,7 @@ Glenride is a think tank in the traditional structure — manuscripts, peer revi
 In the medieval tales, Reynard was the fox who outwitted kings — summoned to the lion’s court, condemned by wolves, hunted by bears, and he talked his way out every single time. Not with force. With wit. The powerful built their courts and wrote their rules. Reynard built his exits. Eight hundred years later, the court is publishers and the walls are paywalls. The fox is back.
 The SpinWave mark
 ## The line
-SpinWave is a scholarly manuscript and data repository built on one conviction: knowledge belongs to everyone.
+SpinWave is building a scholarly manuscript and data repository on one conviction: knowledge belongs to everyone.
 - Scholars bring manuscripts and datasets out of the maze.
 - Readers come to learn — no gates, no paywalls.
 - Every contribution recognized. Every scholar named.
