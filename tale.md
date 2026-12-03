@@ -3,9 +3,9 @@
 > The tale behind SpinWave: Archimedes, Reynard the fox, and the straight line through the paywall maze.
 
 Canonical: https://spinwave.tech/tale.html
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
-Published: 2026 · Updated: October 19, 2026
+Published: 2026 · Updated: December 3, 2026
 ## The maze
 For decades, research has sat behind paywalls — written by scholars, locked by publishers. The tower built a maze and called it order. **STANZA is the straight line through it.**
 ## The timeline

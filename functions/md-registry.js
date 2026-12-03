@@ -11,7 +11,7 @@ export const REGISTRY = {
     "title": "SpinWave \u2014 The straight line.",
     "description": "Archimedes wrote: of all lines with the same extremities, the straight line is the least. A lion king summoned Reynard the fox \u2014 the ember still burns. SpinWave is the straight line.",
     "ai_summary": "SpinWave is the database and storage layer of the Glenride think tank. STANZA is its mode of data transfer, represented by monetary value or attested certificates; the STANZA token is live on Base with 100 billion supply and no trades yet.",
-    "lastmod": "2026-12-01",
+    "lastmod": "2026-12-02",
     "dynamic": false
   },
   "tale": {
@@ -23,7 +23,7 @@ export const REGISTRY = {
     "title": "The Tale of Reynard \u2014 SpinWave",
     "description": "The tale behind SpinWave: Archimedes, Reynard the fox, and the straight line through the paywall maze.",
     "ai_summary": "The tale behind SpinWave: Archimedes wrote that the straight line is the least; Reynard the fox routed around the courts of the powerful; SpinWave draws the straight line a third time, through the paywall maze.",
-    "lastmod": "2026-12-01",
+    "lastmod": "2026-12-02",
     "dynamic": false
   },
   "flow": {
@@ -47,7 +47,7 @@ export const REGISTRY = {
     "title": "Token Status \u2014 SpinWave",
     "description": "STANZA exactly as it stands: live on Base, pool deployed, no trades yet.",
     "ai_summary": "STANZA is live on Base at contract 0xf629f16ba91086e266accc417d10742f76207ba3, with 100 billion supply, 85 billion in the liquidity pool and 15 billion under creator vesting. No trade has ever executed, so there is no price.",
-    "lastmod": "2026-12-01",
+    "lastmod": "2026-12-02",
     "dynamic": false
   },
   "trust": {
@@ -143,7 +143,7 @@ export const REGISTRY = {
     "title": "Inside SpinWave",
     "description": "The SpinWave operator dashboard: your works, verdicts, verified wallet, and certificates. Sign-in required.",
     "ai_summary": "Inside SpinWave: the operator dashboard for signed-in scholars and reviewers \u2014 works in the pipeline, verdicts in writing, verified wallet, and certificates. Sign-in required.",
-    "lastmod": "2026-12-01",
+    "lastmod": "2026-12-02",
     "dynamic": false
   }
 };
