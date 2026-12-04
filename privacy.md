@@ -3,7 +3,7 @@
 > What SpinWave collects (almost nothing) and what it does not. Plain language.
 
 Canonical: https://spinwave.tech/privacy.html
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 ## PRIVACY POLICY
 What we collect, what we don't, and why there's so little to say.

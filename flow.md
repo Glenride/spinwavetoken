@@ -3,7 +3,7 @@
 > Where the STANZA sits today and how it will move, hop by hop.
 
 Canonical: https://spinwave.tech/flow.html
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 ## CAPITAL FLOW
 Where STANZA sits today, hop by hop. Live, on-chain.
@@ -42,7 +42,7 @@ Locked · Phase 1
 Under the terms published when Phase 1 opens.
 4
 Live · Cross-Chain
-### Readers pay STANZA to license data
+### Readers license data via Cross-Chain
 Live now at crosschain.spinwave.tech. Splits between scholar and repository published with the repository.
 The on-chain figures above are read from Base. The planned flows are not live — nothing is promised but the work. Amounts are counted in STANZA, never in dollars.
 

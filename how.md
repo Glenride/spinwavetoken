@@ -3,7 +3,7 @@
 > The frozen SpinWave mechanism: scholar upload, license tiers, reader access. What's being built next.
 
 Canonical: https://spinwave.tech/how.html
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 ## HOW IT WILL WORK
 The mechanism, step by step. Decided, not built yet.
@@ -38,16 +38,16 @@ Live · Readers
 2
 **See the terms** — what it is, what it costs, what the license allows.
 3
-**Pay STANZA.**
+**Pay via Cross-Chain.**
 4
 **Access** per the license — read, or reuse commercially.
 ## License tiers
 Read — $1
-Pay STANZA to read and browse the work.
+License to read and browse the work.
 Citation — $25
-Pay STANZA to cite the work in your own published research.
+License to cite the work in your own published research.
 Commercial — $150
-Pay STANZA to reuse the work commercially.
+License to reuse the work commercially.
 Exclusive — $500
 $500 — including embargo-style timed exclusives: one outlet, one window, terms visible to everyone. A priced product, not a backroom deal.
 **Operated by Glenride.** Glenride holds the manuscripts and runs the platform day to day. Changes to this mechanism go through consensus of the larger Glenride body — and the trust center stays the public record of what is live versus planned.
@@ -68,7 +68,7 @@ The foundation: the repository, the review standard, the token mechanics — bei
 Phase 1 · Next
 For scholars: bring your manuscript or dataset out from behind the paywall and be recognized for it — named, counted, on the record. 25,000 STANZA for an accepted manuscript, 40,000 for a dataset, 55,000 with a worked example.
 Live · Cross-Chain
-For readers: license what you need, directly — no subscriptions, no gates. 60% of every license goes straight to the scholar who wrote it.
+For readers: license what you need, directly — no subscriptions, no gates. Every license settles on Base to the scholar who wrote it.
 We’re building it in the open, and we’re telling you exactly where it stands. Staggered launch: Jan 15, 2027 licensing launch; Feb 15, 2027 Witness attestations; Mar 15, 2027 certificates.
 [BACK TO THE TRUST CENTER →](https://spinwave.tech/trust.html)
 

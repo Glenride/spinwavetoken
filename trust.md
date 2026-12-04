@@ -3,15 +3,15 @@
 > What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.
 
 Canonical: https://spinwave.tech/trust.html
-Last updated: 2026-12-01
+Last updated: 2026-12-04
 
-Published: 2026 · Updated: December 1, 2026
+Published: 2026 · Updated: December 4, 2026
 ## TRUST CENTER
 What is live, what is not. Five minutes, plainly.
 ## On this page
 How recognition works What “pending” means What is live and what is not Token status Trail-marks Privacy Security Risks
 ## How recognition works
-SpinWave is becoming a **scholarly repository**: scholars upload manuscripts and datasets, and the clever recognize their own — in STANZA. Readers pay STANZA to browse and license data. That is the whole economy, and it is deliberately simple.
+SpinWave is becoming a **scholarly repository**: scholars upload manuscripts and datasets, and the clever recognize their own — in STANZA. Readers license data directly via Cross-Chain — payment settles on Base to the scholar, and the license is recorded on-chain. That is the whole economy, and it is deliberately simple.
 The repository opens in **Phase 1**. Until then, any recognition recorded for scholars is **pending** — counted, not paid. Reader licensing is **live now** via Cross-Chain at crosschain.spinwave.tech (Read $1 / Citation $25 / Commercial $150 / Exclusive $500; first license settled on-chain). Amounts are always counted in STANZA, never in dollars. We do not promise what a token is worth; we only promise to keep the books straight.
 [SEE HOW IT WILL WORK →](https://spinwave.tech/how.html)
 ## What “pending” means
@@ -35,7 +35,7 @@ Said plainly, because the fox respects a reader who reads:
 - **No market yet.** The pool has seen zero trades. Price discovery has not happened, and there is no price to point at.
 - **A token can lose some or all of its value.** Anything counted in STANZA carries that risk.
 - **Code can fail.** The token, the pool, and the vesting reserve are smart contracts, and smart contracts can have bugs.
-- **Vesting reserve.** 15B STANZA is reserved under creator vesting — 1 year, 30-day cliff, nothing claimable before mid-November.
+- **Vesting reserve.** 15B STANZA is reserved under creator vesting — 1 year, 30-day cliff, nothing claimable in the first 30 days.
 - **Ticker confusion.** An unrelated token on Solana also calls itself SPIN. Ours lives on Base at the contract in the footer — anything else wearing the ticker is not us.
 - **The pool is paired with TAO.** TAO's own price moves will move the pair.
 - **The repository does not exist yet.** Scholar recognition is Phase 1; reader licensing is live via Cross-Chain. Pending is not a balance.
