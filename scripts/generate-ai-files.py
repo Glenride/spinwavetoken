@@ -482,7 +482,8 @@ def at_a_glance(page, st):
     s = st["stanza"]
     if page["slug"] == "token":
         rows = [
-            ("Status", "Live — deployed and on-chain, as of October 19, 2026"),
+            ("Status", f"Live — deployed and on-chain, as of "
+                       f"{date.today().strftime('%B %-d, %Y')}"),
             ("Contract (STANZA)",
              f"`{s['contract']}` ([View on Basescan]"
              f"(https://basescan.org/address/{s['contract']}))"),

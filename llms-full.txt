@@ -150,7 +150,7 @@ Last updated: 2026-12-04
 
 | Fact | Detail |
 |---|---|
-| Status | Live — deployed and on-chain, as of October 19, 2026 |
+| Status | Live — deployed and on-chain, as of December 4, 2026 |
 | Contract (STANZA) | `0xf629f16ba91086e266accc417d10742f76207ba3` ([View on Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3)) |
 | Network | Base — and only Base |
 | Supply | 100,000,000,000 STANZA |
