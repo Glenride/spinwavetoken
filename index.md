@@ -51,7 +51,7 @@ Accepted
 Dataset + example
 55,000 STANZA
 Reader license
-settles to scholar
+60% to scholar
 ### Worked example & licenses
 ## License a work
 Three manuscripts live now. One license settled.

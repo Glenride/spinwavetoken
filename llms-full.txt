@@ -61,7 +61,7 @@ Accepted
 Dataset + example
 55,000 STANZA
 Reader license
-settles to scholar
+60% to scholar
 ### Worked example & licenses
 ## License a work
 Three manuscripts live now. One license settled.
@@ -213,7 +213,7 @@ Here's the whole path, honestly. The pool has seen zero trades and liquidity is 
 1
 **A wallet that speaks Base** — Coinbase Wallet, MetaMask, or Rainbow.
 2
-**ETH on Base** — buy it there or bridge it over.
+**Wrapped TAO on Base** — the pool pairs STANZA with Wrapped TAO (Bittensor). You need TAO on Base to swap.
 3
 **Open the swap** — the button below loads Uniswap with STANZA already filled in.
 4
@@ -221,8 +221,8 @@ Here's the whole path, honestly. The pool has seen zero trades and liquidity is 
 5
 **Swap.** Start small — you're early, and early is thin.
 Contract address — scan to copy it straight into your wallet.
-[OPEN IN UNISWAP →](https://app.uniswap.org/swap?chain=base&inputCurrency=ETH&outputCurrency=0xf629f16ba91086e266accc417d10742f76207ba3)
-Loads the STANZA/ETH swap on Base with the verified contract prefilled. Nothing here is financial advice.
+[OPEN IN UNISWAP →](https://app.uniswap.org/swap?chain=base&inputCurrency=0xf3081494b87e8d5fb7960f066e931d1d0e6e3d67&outputCurrency=0xf629f16ba91086e266accc417d10742f76207ba3)
+Loads the Wrapped TAO → STANZA swap on Base with the verified contract prefilled. Nothing here is financial advice.
 
 ## Related
 
@@ -415,7 +415,7 @@ The foundation: the repository, the review standard, the token mechanics — bei
 Phase 1 · Next
 For scholars: bring your manuscript or dataset out from behind the paywall and be recognized for it — named, counted, on the record. 25,000 STANZA for an accepted manuscript, 40,000 for a dataset, 55,000 with a worked example.
 Live · Cross-Chain
-For readers: license what you need, directly — no subscriptions, no gates. Every license settles on Base to the scholar who wrote it.
+For readers: license what you need, directly — no subscriptions, no gates. 60% of every license goes straight to the scholar who wrote it.
 We’re building it in the open, and we’re telling you exactly where it stands. Staggered launch: Jan 15, 2027 licensing launch; Feb 15, 2027 Witness attestations; Mar 15, 2027 certificates.
 [BACK TO THE TRUST CENTER →](https://spinwave.tech/trust.html)
 
@@ -436,14 +436,14 @@ We’re building it in the open, and we’re telling you exactly where it stands
 Canonical: https://spinwave.tech/letter.html
 Last updated: 2026-12-04
 
-An open letter · October 18, 2026
+An open letter · December 4, 2026
 ## $SPIN is now STANZA.
 A name should mean something before it means money.
 That's why the token is now **STANZA**, by **SpinWave**. SpinWave is the database and storage layer of the Glenride think tank — the repository being built so scholars can publish as stanzas and earn directly from reader licenses. STANZA is the mode of data transfer that powers it, represented by monetary value or attested certificates. One name for the work, one name for the money, and the straight line between them.
 ## What changed, plainly
 **STANZA — the token going forward**
 `0xf629f16ba91086e266accc417d10742f76207ba3`
-Launched October 17, 2026, on Base. 100 billion supply: 85% in the liquidity pool, 15% in creator vesting (one year, 30-day cliff — nothing claimable before mid-November).
+Launched October 17, 2026, on Base. 100 billion supply: 85% in the liquidity pool, 15% in creator vesting (one year, 30-day cliff — the cliff passed in mid-November; vesting runs to October 2027).
 **$SPIN — superseded, not erased**
 `0x4c972afefa2e4552307b87cf944e53136c361ba3`
 The first deployment, September 27, 2026. The pool went up and never saw a single trade. It stays on the record — on-chain and on our token page — because history you can verify is worth more than history you hide.

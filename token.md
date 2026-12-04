@@ -72,7 +72,7 @@ Here's the whole path, honestly. The pool has seen zero trades and liquidity is 
 1
 **A wallet that speaks Base** — Coinbase Wallet, MetaMask, or Rainbow.
 2
-**ETH on Base** — buy it there or bridge it over.
+**Wrapped TAO on Base** — the pool pairs STANZA with Wrapped TAO (Bittensor). You need TAO on Base to swap.
 3
 **Open the swap** — the button below loads Uniswap with STANZA already filled in.
 4
@@ -80,8 +80,8 @@ Here's the whole path, honestly. The pool has seen zero trades and liquidity is 
 5
 **Swap.** Start small — you're early, and early is thin.
 Contract address — scan to copy it straight into your wallet.
-[OPEN IN UNISWAP →](https://app.uniswap.org/swap?chain=base&inputCurrency=ETH&outputCurrency=0xf629f16ba91086e266accc417d10742f76207ba3)
-Loads the STANZA/ETH swap on Base with the verified contract prefilled. Nothing here is financial advice.
+[OPEN IN UNISWAP →](https://app.uniswap.org/swap?chain=base&inputCurrency=0xf3081494b87e8d5fb7960f066e931d1d0e6e3d67&outputCurrency=0xf629f16ba91086e266accc417d10742f76207ba3)
+Loads the Wrapped TAO → STANZA swap on Base with the verified contract prefilled. Nothing here is financial advice.
 
 ## Related
 
