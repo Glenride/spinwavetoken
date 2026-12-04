@@ -98,8 +98,9 @@ PAGES = [
                 "tiers, reader access. What's being built next.",
         "ai_summary": "How SpinWave will work: scholars upload manuscripts "
                 "and datasets, recognition is recorded as pending STANZA, "
-                "and readers pay STANZA to license work directly via "
-                "Cross-Chain, live now. The repository mechanism is "
+                "and readers license work directly via Cross-Chain, "
+                "live now, with payment settling on Base to the "
+                "scholar. The repository mechanism is "
                 "decided, not built.",
         "related": ["trust", "flow", "token"],
     },
