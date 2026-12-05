@@ -3,7 +3,7 @@
 > What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.
 
 Canonical: https://spinwave.tech/trust.html
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 Published: 2026 · Updated: December 5, 2026
 ## TRUST CENTER

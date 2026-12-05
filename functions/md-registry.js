@@ -47,7 +47,7 @@ export const REGISTRY = {
     "title": "Token Status \u2014 SpinWave",
     "description": "STANZA exactly as it stands: live on Base, pool deployed, no trades yet.",
     "ai_summary": "STANZA is live on Base at contract 0xf629f16ba91086e266accc417d10742f76207ba3, with 100 billion supply, 85 billion in the liquidity pool and 15 billion under creator vesting. No trade has ever executed, so there is no price.",
-    "lastmod": "2026-12-04",
+    "lastmod": "2026-12-05",
     "dynamic": false
   },
   "trust": {
@@ -59,7 +59,7 @@ export const REGISTRY = {
     "title": "Trust Center \u2014 SpinWave",
     "description": "What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.",
     "ai_summary": "The SpinWave trust center: what is live, what is not, and what a pending recognition actually is. Scholar recognition is locked until Phase 1; reader licensing is live via Cross-Chain; the STANZA token is live on Base with no trades yet.",
-    "lastmod": "2026-12-04",
+    "lastmod": "2026-12-05",
     "dynamic": false
   },
   "how": {
