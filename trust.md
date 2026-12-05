@@ -5,7 +5,7 @@
 Canonical: https://spinwave.tech/trust.html
 Last updated: 2026-12-04
 
-Published: 2026 · Updated: December 4, 2026
+Published: 2026 · Updated: December 5, 2026
 ## TRUST CENTER
 What is live, what is not. Five minutes, plainly.
 ## On this page
@@ -27,7 +27,7 @@ The pool is deployed but has seen **no trades**. There is, effectively, no marke
 ## Trail-marks
 Your trail-mark is derived from your wallet — share it, and the den knows who walked you in. Trail-marks carry **recognition, not payment**: they mark standing among the clever, never a balance. One walker, one mark.
 ## Privacy
-Connecting a wallet shares two things: **your address and your on-chain STANZA balance** — that is all we read, and we read it only to show your standing. We never see, ask for, or store anything else. No email is collected on this site.
+Connecting a wallet shares two things: **your address and your on-chain STANZA balance** — that is all we read, and we read it only to show your standing. Connecting a wallet collects no email. Email is received only if you sign in or join the waitlist — see the [Privacy Policy](https://spinwave.tech/privacy.html).
 ## Security
 **SpinWave will never ask for a seed phrase or a private key.** Scholar recognition and anything claimable in the future happen only on this site, signed in with your own wallet. Messages offering early recognition, bonus STANZA, or “support” are not from us.
 ## Risks

@@ -9,7 +9,7 @@ Last updated: 2026-12-04
 
 | Fact | Detail |
 |---|---|
-| Status | Live — deployed and on-chain, as of December 4, 2026 |
+| Status | Live — deployed and on-chain, as of December 5, 2026 |
 | Contract (STANZA) | `0xf629f16ba91086e266accc417d10742f76207ba3` ([View on Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3)) |
 | Network | Base — and only Base |
 | Supply | 100,000,000,000 STANZA |
@@ -22,12 +22,12 @@ Last updated: 2026-12-04
 Amounts are counted in STANZA, never in dollars.
 The address above is the only STANZA contract.
 
-Published: September 2026 · Updated: December 4, 2026
+Published: September 2026 · Updated: December 5, 2026
 ## THE TOKEN IS LIVE. Trading is not here yet.
 The token exactly as it stands. Live on Base.
 ## Is STANZA trading yet?
 No — not yet. The contract is live on Base and the pool is deployed, but no trade has ever executed, so there is no price. “Live” means the token exists on-chain; “trading” means a market has formed. We are at the first and not the second, and we will say so plainly until that changes.
-Contract status as of **December 4, 2026** — verify on [Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3).
+Contract status as of **December 5, 2026** — verify on [Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3).
 **Staggered launch:** Jan 15, 2027 licensing launch; Feb 15, 2027 Witness attestations; Mar 15, 2027 certificates. Reader licensing is already live via Cross-Chain since November 22, 2026; the January date is the formal licensing launch.
 ## STANZA vs $SPIN — which one do I use?
 **STANZA.** It is the current token — contract `0xf629f16ba91086e266accc417d10742f76207ba3`, on Base and only Base. $SPIN (`0x4c972afefa2e4552307b87cf944e53136c361ba3`) was the first deployment, launched September 27, 2026; its pool never saw a single trade, and it is superseded. We keep it on record below so the history stays verifiable — but for anything you do, verify, or hold, STANZA is the one.
