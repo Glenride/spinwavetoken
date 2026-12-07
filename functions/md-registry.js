@@ -47,7 +47,7 @@ export const REGISTRY = {
     "title": "Token Status \u2014 SpinWave",
     "description": "STANZA exactly as it stands: live on Base, pool deployed, no trades yet.",
     "ai_summary": "STANZA is live on Base at contract 0xf629f16ba91086e266accc417d10742f76207ba3, with 100 billion supply, 85 billion in the liquidity pool and 15 billion under creator vesting. No trade has ever executed, so there is no price.",
-    "lastmod": "2026-12-05",
+    "lastmod": "2026-12-07",
     "dynamic": false
   },
   "trust": {
