@@ -19,7 +19,7 @@ Built by
 Glenride
 ## How it works
 SpinWave
-Database & storage layer, Glenride think tank
+Glenride’s foundational intelligence platform
 STANZA
 Mode of transfer — money or attested certificates
 Scholars

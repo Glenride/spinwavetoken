@@ -1,8 +1,8 @@
 # SpinWave
 
-> SpinWave is the database and storage layer of the Glenride think tank. STANZA is its mode of data transfer, represented by monetary value or attested certificates, for recognizing scholars and licensing their work directly.
+> SpinWave is Glenride's foundational intelligence platform — data architecture, persistent records, retrieval, provenance, verification, and licensing. STANZA is its mode of data transfer, represented by monetary value or attested certificates, for recognizing scholars and licensing their work directly.
 
-SpinWave is the database and storage layer of the Glenride think tank. STANZA is the mode of data transfer, represented by monetary value or attested certificates, for recognizing scholars and licensing their work directly. The STANZA token is live on Base (contract 0xf629f16ba91086e266accc417d10742f76207ba3), launched October 17, 2026 via Bankr, with a supply of 100,000,000,000 STANZA. No trade has ever executed. Scholar recognition opens in Phase 1; reader licensing is live via Cross-Chain at crosschain.spinwave.tech. Contact: Glenride team via the contact page at https://dvaughnhouse.com.
+SpinWave is Glenride's foundational intelligence platform — data architecture, persistent records, retrieval, provenance, verification, and licensing. STANZA is the mode of data transfer, represented by monetary value or attested certificates, for recognizing scholars and licensing their work directly. The STANZA token is live on Base (contract 0xf629f16ba91086e266accc417d10742f76207ba3), launched October 17, 2026 via Bankr, with a supply of 100,000,000,000 STANZA. No trade has ever executed. Scholar recognition opens in Phase 1; reader licensing is live via Cross-Chain at crosschain.spinwave.tech. Contact: Glenride team via the contact page at https://dvaughnhouse.com.
 
 ## Core pages
 
@@ -12,7 +12,7 @@ SpinWave is the database and storage layer of the Glenride think tank. STANZA is
 - [Capital Flow — SpinWave](https://spinwave.tech/flow.md): Where the STANZA sits today and how it will move, hop by hop.
 - [Trust Center — SpinWave](https://spinwave.tech/trust.md): What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.
 - [How It Will Work — SpinWave](https://spinwave.tech/how.md): The frozen SpinWave mechanism: scholar upload, license tiers, reader access. What's being built next.
-- [An Open Letter on the Rebrand — SpinWave](https://spinwave.tech/letter.md): $SPIN is now STANZA. SpinWave is the database and storage layer of the Glenride think tank; STANZA is the mode of data transfer — both contracts, plainly stated.
+- [An Open Letter on the Rebrand — SpinWave](https://spinwave.tech/letter.md): $SPIN is now STANZA. SpinWave is Glenride's foundational intelligence platform; STANZA is the mode of data transfer — both contracts, plainly stated.
 
 ## Token and trust
 

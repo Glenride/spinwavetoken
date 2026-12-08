@@ -10,7 +10,7 @@ What we collect, what we don't, and why there's so little to say.
 ## The short version
 This is a mostly static website with optional sign-in. There are no analytics and no advertising trackers. If you never sign in, we collect almost nothing. If you sign in, we keep only what the sign-in, the waitlist, and your dashboard need — everything is listed below, plainly.
 ## Who we are
-SpinWave is the database and storage layer of **Glenride**, an independent think tank. This policy covers **spinwave.tech** (“the site”).
+SpinWave is Glenride's foundational intelligence platform. This policy covers **spinwave.tech** (“the site”).
 ## What we collect
 **Practically nothing — unless you sign in.** The public pages are static, served by Cloudflare Pages.
 Three things can leave your browser when you visit:

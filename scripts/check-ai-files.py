@@ -87,7 +87,7 @@ def main():
         fail("ai.txt identity does not match llms.txt")
     if llms.split("\n")[0] != "# SpinWave":
         fail("llms.txt must start with '# SpinWave'")
-    if "SpinWave is the database and storage layer" not in llms:
+    if "SpinWave is Glenride's foundational intelligence platform" not in llms:
         fail("llms.txt description drifted from site description")
     if "/*" not in headers and "/*.md" not in headers:
         fail("_headers missing .md section")

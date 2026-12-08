@@ -12,7 +12,7 @@ const OPENAPI = {
     title: 'SpinWave public records API',
     version: '1.0.0',
     description:
-      'Read-only public access to SpinWave records and certificates. SpinWave is the database and storage layer of the Glenride think tank. A record is certified only when its Base anchor has at least 12 recorded confirmations. A missing record is "not found", never "invalid" and never a placeholder.',
+      'Read-only public access to SpinWave records and certificates. SpinWave is Glenride\'s foundational intelligence platform. A record is certified only when its Base anchor has at least 12 recorded confirmations. A missing record is "not found", never "invalid" and never a placeholder.',
   },
   servers: [{ url: 'https://spinwave.tech' }],
   paths: {

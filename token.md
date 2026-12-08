@@ -33,7 +33,7 @@ Contract status as of **December 7, 2026** — verify on [Basescan](https://base
 **STANZA.** It is the current token — contract `0xf629f16ba91086e266accc417d10742f76207ba3`, on Base and only Base. $SPIN (`0x4c972afefa2e4552307b87cf944e53136c361ba3`) was the first deployment, launched September 27, 2026; its pool never saw a single trade, and it is superseded. We keep it on record below so the history stays verifiable — but for anything you do, verify, or hold, STANZA is the one.
 ## STANZA by SpinWave
 Rebrand, October 2026.
-SpinWave is the database and storage layer of the Glenride think tank. **STANZA** is the mode of data transfer, represented by monetary value or attested certificates. A name should mean something before it means money — the work has to live up to the name. [Read the open letter →](https://spinwave.tech/letter.html)
+SpinWave is Glenride's foundational intelligence platform. **STANZA** is the mode of data transfer, represented by monetary value or attested certificates. A name should mean something before it means money — the work has to live up to the name. [Read the open letter →](https://spinwave.tech/letter.html)
 | Fact | Detail |
 |---|---|
 | STANZA — current | `0xf629f16ba91086e266accc417d10742f76207ba3` [View on Basescan →](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3) Launched October 17, 2026 via Bankr on Base. 100B supply — 85% LP, 15% creator vesting (1 year, 30-day cliff). This is the token going forward. |
@@ -59,8 +59,8 @@ The first deployment, September 27, 2026. Superseded by STANZA — kept on recor
 Every term on this page, without the jargon.
 | Fact | Detail |
 |---|---|
-| AI native | STANZA was not hand-coded and deployed by a dev team. It was launched through **Bankr, an AI agent** — instructed in plain language, executed on-chain. The launch mechanics are the agent's standard, enforced by smart contracts. |
-| Bankr | The AI launch platform behind both deployments — $SPIN (September 27, 2026) and STANZA (October 17, 2026). Bankr routes launches through a Doppler airlock into a Uniswap V4 pool — that pipeline is why the supply, vesting, and pool shape are what they are. |
+| Agent-launched | STANZA was not hand-coded and deployed by a dev team. It was launched through **Bankr, an agent** — instructed in plain language, executed on-chain. The launch mechanics are the agent's standard, enforced by smart contracts. |
+| Bankr | The launch platform behind both deployments — $SPIN (September 27, 2026) and STANZA (October 17, 2026). Bankr routes launches through a Doppler airlock into a Uniswap V4 pool — that pipeline is why the supply, vesting, and pool shape are what they are. |
 | Liquidity pool | 85B STANZA sits in the liquidity pool, paired with Wrapped TAO. The pool is what makes STANZA swappable: traders put in one side and take out the other. No pool, no market. |
 | Wrapped TAO | TAO is the token of the Bittensor network; “wrapped” means a version that works on Base. The pool pairs STANZA against it — so TAO's own price moves will move the pair. |
 | Vesting | 15% of STANZA (15B) is reserved under creator vesting and unlocks on a schedule instead of all at once: 1 year, 30-day cliff — nothing moves for the first 30 days. It exists so the reserve can't flood the market on day one. |

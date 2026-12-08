@@ -1,6 +1,6 @@
 # An Open Letter on the Rebrand — SpinWave
 
-> $SPIN is now STANZA. SpinWave is the database and storage layer of the Glenride think tank; STANZA is the mode of data transfer — both contracts, plainly stated.
+> $SPIN is now STANZA. SpinWave is Glenride's foundational intelligence platform; STANZA is the mode of data transfer — both contracts, plainly stated.
 
 Canonical: https://spinwave.tech/letter.html
 Last updated: 2026-12-04
@@ -8,7 +8,7 @@ Last updated: 2026-12-04
 An open letter · December 4, 2026
 ## $SPIN is now STANZA.
 A name should mean something before it means money.
-That's why the token is now **STANZA**, by **SpinWave**. SpinWave is the database and storage layer of the Glenride think tank — the repository being built so scholars can publish as stanzas and earn directly from reader licenses. STANZA is the mode of data transfer that powers it, represented by monetary value or attested certificates. One name for the work, one name for the money, and the straight line between them.
+That's why the token is now **STANZA**, by **SpinWave**. SpinWave is Glenride's foundational intelligence platform — the repository being built so scholars can publish as stanzas and earn directly from reader licenses. STANZA is the mode of data transfer that powers it, represented by monetary value or attested certificates. One name for the work, one name for the money, and the straight line between them.
 ## What changed, plainly
 **STANZA — the token going forward**
 `0xf629f16ba91086e266accc417d10742f76207ba3`

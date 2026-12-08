@@ -26,10 +26,11 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE_URL = "https://spinwave.tech"
 SITE_NAME = "SpinWave"
 SITE_DESC = (
-    "SpinWave is the database and storage layer of the Glenride think tank. "
-    "STANZA is its mode of data transfer, represented by monetary value or "
-    "attested certificates, for recognizing scholars and licensing their "
-    "work directly."
+    "SpinWave is Glenride's foundational intelligence platform — data "
+    "architecture, persistent records, retrieval, provenance, verification, "
+    "and licensing. STANZA is its mode of data transfer, represented by "
+    "monetary value or attested certificates, for recognizing scholars and "
+    "licensing their work directly."
 )
 SITE_LOGO = f"{SITE_URL}/spinwave-fox-mark.jpg"
 CONTACT = "Glenride team via the contact page at https://dvaughnhouse.com"
@@ -39,11 +40,13 @@ TODAY = date.today().isoformat()  # generation date for ai.txt / llms-full.txt
 PAGES = [
     {
         "slug": "index", "html": "index.html",
-        "desc": "SpinWave — the database and storage layer of the Glenride "
-                "think tank; STANZA is the mode of data transfer. The "
+        "desc": "SpinWave — Glenride's foundational intelligence "
+                "platform; STANZA is the mode of data transfer. The "
                 "straight line through the paywall maze.",
-        "ai_summary": "SpinWave is the database and storage layer of the "
-                "Glenride think tank. STANZA is its mode of data transfer, "
+        "ai_summary": "SpinWave is Glenride's foundational intelligence "
+                "platform — data architecture, persistent records, "
+                "retrieval, provenance, verification, and licensing. "
+                "STANZA is its mode of data transfer, "
                 "represented by monetary value or attested certificates; "
                 "the STANZA token is live on Base with 100 billion supply "
                 "and no trades yet.",
@@ -106,12 +109,12 @@ PAGES = [
     },
     {
         "slug": "letter", "html": "letter.html",
-        "desc": "$SPIN is now STANZA. SpinWave is the database and storage "
-                "layer of the Glenride think tank; STANZA is the mode of "
-                "data transfer — both contracts, plainly stated.",
-        "ai_summary": "$SPIN is now STANZA. SpinWave is the database and "
-                "storage layer of the Glenride think tank; STANZA is the "
-                "mode of data transfer. The STANZA contract is "
+        "desc": "$SPIN is now STANZA. SpinWave is Glenride's foundational "
+                "intelligence platform; STANZA is the mode of data "
+                "transfer — both contracts, plainly stated.",
+        "ai_summary": "$SPIN is now STANZA. SpinWave is Glenride's "
+                "foundational intelligence platform; STANZA is the mode "
+                "of data transfer. The STANZA contract is "
                 "0xf629f16ba91086e266accc417d10742f76207ba3 on Base.",
         "related": ["token", "trust"],
     },
@@ -635,8 +638,10 @@ def main():
         return f"- [{p['title']}]({md_url(p)}): {p['desc']}"
 
     llms = [f"# {SITE_NAME}", "", f"> {SITE_DESC}", "",
-            "SpinWave is the database and storage layer of the Glenride "
-            "think tank. STANZA is the mode of data transfer, represented "
+            "SpinWave is Glenride's foundational intelligence platform — "
+            "data architecture, persistent records, retrieval, provenance, "
+            "verification, and licensing. STANZA is the mode of data "
+            "transfer, represented "
             "by monetary value or attested certificates, for recognizing "
             "scholars and licensing their work directly. The STANZA token "
             f"is live on Base (contract "

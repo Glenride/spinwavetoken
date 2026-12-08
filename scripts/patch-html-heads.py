@@ -16,10 +16,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://spinwave.tech"
 SITE_DESC = (
-    "SpinWave is the database and storage layer of the Glenride think tank. "
-    "STANZA is its mode of data transfer, represented by monetary value or "
-    "attested certificates, for recognizing scholars and licensing their "
-    "work directly."
+    "SpinWave is Glenride's foundational intelligence platform — data "
+    "architecture, persistent records, retrieval, provenance, verification, "
+    "and licensing. STANZA is its mode of data transfer, represented by "
+    "monetary value or attested certificates, for recognizing scholars and "
+    "licensing their work directly."
 )
 
 

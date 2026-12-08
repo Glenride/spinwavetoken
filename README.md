@@ -1,6 +1,6 @@
 # SpinWave
 
-SpinWave site. The database and storage layer of the Glenride think tank. STANZA is its mode of data transfer, represented by monetary value or attested certificates.
+SpinWave site. Glenride's foundational intelligence platform. STANZA is its mode of data transfer, represented by monetary value or attested certificates.
 
 - **Live:** https://spinwave.tech/
 - **Licensing:** https://crosschain.spinwave.tech/ (3 works live. Read $1, Citation $25, Commercial $150, Exclusive $500)

@@ -1,6 +1,6 @@
 # SpinWave — Product truth
 
-SpinWave is the database and storage layer of the Glenride think tank. STANZA is its mode of data transfer, represented by monetary value or by attested certificates, for recognizing scholars. Scholars earn STANZA for manuscripts and datasets freed from paywalls; readers license that work directly.
+SpinWave is Glenride's foundational intelligence platform — data architecture, persistent records, retrieval, provenance, verification, and licensing. STANZA is its mode of data transfer, represented by monetary value or by attested certificates, for recognizing scholars. Scholars earn STANZA for manuscripts and datasets freed from paywalls; readers license that work directly.
 
 - Live at spinwave.tech (Cloudflare Pages project `spinwave`). STANZA token live on Base: `0xf629f16ba91086e266accc417d10742f76207ba3`, 100B supply, pool deployed, no trades yet, no market formed.
 - $SPIN is superseded history only (launched Sep 27, 2026, never traded). It appears only where labeled superseded.

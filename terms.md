@@ -10,7 +10,7 @@ The whole arrangement, without the legalese fog.
 ## The short version
 STANZA is a utility token for recognizing scholars and licensing their work. It is not an investment, and we make no promises about its value. Use the site, read everything, verify on-chain — that is the whole arrangement. By using spinwave.tech, you agree to these terms.
 ## Who we are
-SpinWave is the database and storage layer of **Glenride**, an independent think tank. These terms cover **spinwave.tech** (“the site”). Glenride operates the site and the repository; changes to the mechanism go through the larger Glenride body — no single party moves the rules alone.
+SpinWave is Glenride's foundational intelligence platform. These terms cover **spinwave.tech** (“the site”). Glenride operates the site and the repository; changes to the mechanism go through the larger Glenride body — no single party moves the rules alone.
 ## What STANZA is
 **STANZA** (`0xf629f16ba91086e266accc417d10742f76207ba3`) is an ERC-20 token on the Base blockchain. Its purpose is recognition: honoring scholars for manuscripts and datasets, and letting readers license that work directly. Amounts are counted in STANZA, never in dollars.
 An earlier deployment, **$SPIN** (`0x4c972afefa2e4552307b87cf944e53136c361ba3`), launched September 27, 2026, never saw a single trade, and is **superseded**. For anything you do, verify, or hold, STANZA is the mode of data transfer, represented by monetary value or attested certificates.

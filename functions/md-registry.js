@@ -10,7 +10,7 @@ export const REGISTRY = {
     "canonical": "https://spinwave.tech/",
     "title": "SpinWave \u2014 The straight line.",
     "description": "Archimedes wrote: of all lines with the same extremities, the straight line is the least. A lion king summoned Reynard the fox \u2014 the ember still burns. SpinWave is the straight line.",
-    "ai_summary": "SpinWave is the database and storage layer of the Glenride think tank. STANZA is its mode of data transfer, represented by monetary value or attested certificates; the STANZA token is live on Base with 100 billion supply and no trades yet.",
+    "ai_summary": "SpinWave is Glenride's foundational intelligence platform \u2014 data architecture, persistent records, retrieval, provenance, verification, and licensing. STANZA is its mode of data transfer, represented by monetary value or attested certificates; the STANZA token is live on Base with 100 billion supply and no trades yet.",
     "lastmod": "2026-12-04",
     "dynamic": false
   },
@@ -81,8 +81,8 @@ export const REGISTRY = {
     "md": "/letter.md",
     "canonical": "https://spinwave.tech/letter.html",
     "title": "An Open Letter on the Rebrand \u2014 SpinWave",
-    "description": "$SPIN is now STANZA. SpinWave is the database and storage layer of the Glenride think tank; STANZA is the mode of data transfer \u2014 both contracts, plainly stated.",
-    "ai_summary": "$SPIN is now STANZA. SpinWave is the database and storage layer of the Glenride think tank; STANZA is the mode of data transfer. The STANZA contract is 0xf629f16ba91086e266accc417d10742f76207ba3 on Base.",
+    "description": "$SPIN is now STANZA. SpinWave is Glenride's foundational intelligence platform; STANZA is the mode of data transfer \u2014 both contracts, plainly stated.",
+    "ai_summary": "$SPIN is now STANZA. SpinWave is Glenride's foundational intelligence platform; STANZA is the mode of data transfer. The STANZA contract is 0xf629f16ba91086e266accc417d10742f76207ba3 on Base.",
     "lastmod": "2026-12-04",
     "dynamic": false
   },

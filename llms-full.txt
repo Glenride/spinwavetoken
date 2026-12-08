@@ -1,6 +1,6 @@
 # SpinWave - full content
 
-> SpinWave is the database and storage layer of the Glenride think tank. STANZA is its mode of data transfer, represented by monetary value or attested certificates, for recognizing scholars and licensing their work directly.
+> SpinWave is Glenride's foundational intelligence platform — data architecture, persistent records, retrieval, provenance, verification, and licensing. STANZA is its mode of data transfer, represented by monetary value or attested certificates, for recognizing scholars and licensing their work directly.
 
 Generated: 2026-12-07
 
@@ -29,7 +29,7 @@ Built by
 Glenride
 ## How it works
 SpinWave
-Database & storage layer, Glenride think tank
+Glenride’s foundational intelligence platform
 STANZA
 Mode of transfer — money or attested certificates
 Scholars
@@ -107,7 +107,7 @@ Archimedes formalizes what every road-builder already knew: of all lines which h
 c. 1175 — The tale
 Across Europe, ordinary people tell stories of Reynard the Fox — small against kings and courts, who never petitions the powerful and simply does what should be done: he routes around them. The tales are satire, and that is the politics — among the first stories common people used to laugh at power. They loved him because he was obviously right.
 Today — The token
-Glenride is a think tank in the traditional structure — manuscripts, peer review, rigor, scholars named for their work. But ideologically separate: no tower decides what gets read or who gets honored. Independence needs a mechanism, because recognition can't run on goodwill. **STANZA is that mechanism** — and it is a promise: that those who truly move the world with research will be honored for it. Not by the court. By the commons. The straight line, drawn a third time.
+Glenride is an intelligence infrastructure company — manuscripts, peer review, rigor, scholars named for their work. But ideologically separate: no tower decides what gets read or who gets honored. Independence needs a mechanism, because recognition can't run on goodwill. **STANZA is that mechanism** — and it is a promise: that those who truly move the world with research will be honored for it. Not by the court. By the commons. The straight line, drawn a third time.
 ## Who is Reynard?
 In the medieval tales, Reynard was the fox who outwitted kings — summoned to the lion’s court, condemned by wolves, hunted by bears, and he talked his way out every single time. Not with force. With wit. The powerful built their courts and wrote their rules. Reynard built his exits. Eight hundred years later, the court is publishers and the walls are paywalls. The fox is back.
 The SpinWave mark
@@ -174,7 +174,7 @@ Contract status as of **December 7, 2026** — verify on [Basescan](https://base
 **STANZA.** It is the current token — contract `0xf629f16ba91086e266accc417d10742f76207ba3`, on Base and only Base. $SPIN (`0x4c972afefa2e4552307b87cf944e53136c361ba3`) was the first deployment, launched September 27, 2026; its pool never saw a single trade, and it is superseded. We keep it on record below so the history stays verifiable — but for anything you do, verify, or hold, STANZA is the one.
 ## STANZA by SpinWave
 Rebrand, October 2026.
-SpinWave is the database and storage layer of the Glenride think tank. **STANZA** is the mode of data transfer, represented by monetary value or attested certificates. A name should mean something before it means money — the work has to live up to the name. [Read the open letter →](https://spinwave.tech/letter.html)
+SpinWave is Glenride's foundational intelligence platform. **STANZA** is the mode of data transfer, represented by monetary value or attested certificates. A name should mean something before it means money — the work has to live up to the name. [Read the open letter →](https://spinwave.tech/letter.html)
 | Fact | Detail |
 |---|---|
 | STANZA — current | `0xf629f16ba91086e266accc417d10742f76207ba3` [View on Basescan →](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3) Launched October 17, 2026 via Bankr on Base. 100B supply — 85% LP, 15% creator vesting (1 year, 30-day cliff). This is the token going forward. |
@@ -200,8 +200,8 @@ The first deployment, September 27, 2026. Superseded by STANZA — kept on recor
 Every term on this page, without the jargon.
 | Fact | Detail |
 |---|---|
-| AI native | STANZA was not hand-coded and deployed by a dev team. It was launched through **Bankr, an AI agent** — instructed in plain language, executed on-chain. The launch mechanics are the agent's standard, enforced by smart contracts. |
-| Bankr | The AI launch platform behind both deployments — $SPIN (September 27, 2026) and STANZA (October 17, 2026). Bankr routes launches through a Doppler airlock into a Uniswap V4 pool — that pipeline is why the supply, vesting, and pool shape are what they are. |
+| Agent-launched | STANZA was not hand-coded and deployed by a dev team. It was launched through **Bankr, an agent** — instructed in plain language, executed on-chain. The launch mechanics are the agent's standard, enforced by smart contracts. |
+| Bankr | The launch platform behind both deployments — $SPIN (September 27, 2026) and STANZA (October 17, 2026). Bankr routes launches through a Doppler airlock into a Uniswap V4 pool — that pipeline is why the supply, vesting, and pool shape are what they are. |
 | Liquidity pool | 85B STANZA sits in the liquidity pool, paired with Wrapped TAO. The pool is what makes STANZA swappable: traders put in one side and take out the other. No pool, no market. |
 | Wrapped TAO | TAO is the token of the Bittensor network; “wrapped” means a version that works on Base. The pool pairs STANZA against it — so TAO's own price moves will move the pair. |
 | Vesting | 15% of STANZA (15B) is reserved under creator vesting and unlocks on a schedule instead of all at once: 1 year, 30-day cliff — nothing moves for the first 30 days. It exists so the reserve can't flood the market on day one. |
@@ -431,7 +431,7 @@ We’re building it in the open, and we’re telling you exactly where it stands
 
 # An Open Letter on the Rebrand — SpinWave
 
-> $SPIN is now STANZA. SpinWave is the database and storage layer of the Glenride think tank; STANZA is the mode of data transfer — both contracts, plainly stated.
+> $SPIN is now STANZA. SpinWave is Glenride's foundational intelligence platform; STANZA is the mode of data transfer — both contracts, plainly stated.
 
 Canonical: https://spinwave.tech/letter.html
 Last updated: 2026-12-04
@@ -439,7 +439,7 @@ Last updated: 2026-12-04
 An open letter · December 4, 2026
 ## $SPIN is now STANZA.
 A name should mean something before it means money.
-That's why the token is now **STANZA**, by **SpinWave**. SpinWave is the database and storage layer of the Glenride think tank — the repository being built so scholars can publish as stanzas and earn directly from reader licenses. STANZA is the mode of data transfer that powers it, represented by monetary value or attested certificates. One name for the work, one name for the money, and the straight line between them.
+That's why the token is now **STANZA**, by **SpinWave**. SpinWave is Glenride's foundational intelligence platform — the repository being built so scholars can publish as stanzas and earn directly from reader licenses. STANZA is the mode of data transfer that powers it, represented by monetary value or attested certificates. One name for the work, one name for the money, and the straight line between them.
 ## What changed, plainly
 **STANZA — the token going forward**
 `0xf629f16ba91086e266accc417d10742f76207ba3`
@@ -544,7 +544,7 @@ What we collect, what we don't, and why there's so little to say.
 ## The short version
 This is a mostly static website with optional sign-in. There are no analytics and no advertising trackers. If you never sign in, we collect almost nothing. If you sign in, we keep only what the sign-in, the waitlist, and your dashboard need — everything is listed below, plainly.
 ## Who we are
-SpinWave is the database and storage layer of **Glenride**, an independent think tank. This policy covers **spinwave.tech** (“the site”).
+SpinWave is Glenride's foundational intelligence platform. This policy covers **spinwave.tech** (“the site”).
 ## What we collect
 **Practically nothing — unless you sign in.** The public pages are static, served by Cloudflare Pages.
 Three things can leave your browser when you visit:
@@ -596,7 +596,7 @@ The whole arrangement, without the legalese fog.
 ## The short version
 STANZA is a utility token for recognizing scholars and licensing their work. It is not an investment, and we make no promises about its value. Use the site, read everything, verify on-chain — that is the whole arrangement. By using spinwave.tech, you agree to these terms.
 ## Who we are
-SpinWave is the database and storage layer of **Glenride**, an independent think tank. These terms cover **spinwave.tech** (“the site”). Glenride operates the site and the repository; changes to the mechanism go through the larger Glenride body — no single party moves the rules alone.
+SpinWave is Glenride's foundational intelligence platform. These terms cover **spinwave.tech** (“the site”). Glenride operates the site and the repository; changes to the mechanism go through the larger Glenride body — no single party moves the rules alone.
 ## What STANZA is
 **STANZA** (`0xf629f16ba91086e266accc417d10742f76207ba3`) is an ERC-20 token on the Base blockchain. Its purpose is recognition: honoring scholars for manuscripts and datasets, and letting readers license that work directly. Amounts are counted in STANZA, never in dollars.
 An earlier deployment, **$SPIN** (`0x4c972afefa2e4552307b87cf944e53136c361ba3`), launched September 27, 2026, never saw a single trade, and is **superseded**. For anything you do, verify, or hold, STANZA is the mode of data transfer, represented by monetary value or attested certificates.
