@@ -3,7 +3,7 @@
 > The tale behind SpinWave: Archimedes, Reynard the fox, and the straight line through the paywall maze.
 
 Canonical: https://spinwave.tech/tale.html
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 
 Published: 2026 · Updated: December 3, 2026
 ## The maze

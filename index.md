@@ -3,7 +3,7 @@
 > Archimedes wrote: of all lines with the same extremities, the straight line is the least. A lion king summoned Reynard the fox — the ember still burns. SpinWave is the straight line.
 
 Canonical: https://spinwave.tech/
-Last updated: 2026-12-04
+Last updated: 2026-12-08
 
 ## The straight line.
 Set knowledge free. Scholars honored, work anchored on Base.

@@ -3,7 +3,7 @@
 > $SPIN is now STANZA. SpinWave is Glenride's foundational intelligence platform; STANZA is the mode of data transfer — both contracts, plainly stated.
 
 Canonical: https://spinwave.tech/letter.html
-Last updated: 2026-12-04
+Last updated: 2026-12-08
 
 An open letter · December 4, 2026
 ## $SPIN is now STANZA.

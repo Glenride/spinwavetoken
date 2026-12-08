@@ -11,7 +11,7 @@ export const REGISTRY = {
     "title": "SpinWave \u2014 The straight line.",
     "description": "Archimedes wrote: of all lines with the same extremities, the straight line is the least. A lion king summoned Reynard the fox \u2014 the ember still burns. SpinWave is the straight line.",
     "ai_summary": "SpinWave is Glenride's foundational intelligence platform \u2014 data architecture, persistent records, retrieval, provenance, verification, and licensing. STANZA is its mode of data transfer, represented by monetary value or attested certificates; the STANZA token is live on Base with 100 billion supply and no trades yet.",
-    "lastmod": "2026-12-04",
+    "lastmod": "2026-12-08",
     "dynamic": false
   },
   "tale": {
@@ -23,7 +23,7 @@ export const REGISTRY = {
     "title": "The Tale of Reynard \u2014 SpinWave",
     "description": "The tale behind SpinWave: Archimedes, Reynard the fox, and the straight line through the paywall maze.",
     "ai_summary": "The tale behind SpinWave: Archimedes wrote that the straight line is the least; Reynard the fox routed around the courts of the powerful; SpinWave draws the straight line a third time, through the paywall maze.",
-    "lastmod": "2026-12-03",
+    "lastmod": "2026-12-08",
     "dynamic": false
   },
   "flow": {
@@ -47,7 +47,7 @@ export const REGISTRY = {
     "title": "Token Status \u2014 SpinWave",
     "description": "STANZA exactly as it stands: live on Base, pool deployed, no trades yet.",
     "ai_summary": "STANZA is live on Base at contract 0xf629f16ba91086e266accc417d10742f76207ba3, with 100 billion supply, 85 billion in the liquidity pool and 15 billion under creator vesting. No trade has ever executed, so there is no price.",
-    "lastmod": "2026-12-07",
+    "lastmod": "2026-12-08",
     "dynamic": false
   },
   "trust": {
@@ -83,7 +83,7 @@ export const REGISTRY = {
     "title": "An Open Letter on the Rebrand \u2014 SpinWave",
     "description": "$SPIN is now STANZA. SpinWave is Glenride's foundational intelligence platform; STANZA is the mode of data transfer \u2014 both contracts, plainly stated.",
     "ai_summary": "$SPIN is now STANZA. SpinWave is Glenride's foundational intelligence platform; STANZA is the mode of data transfer. The STANZA contract is 0xf629f16ba91086e266accc417d10742f76207ba3 on Base.",
-    "lastmod": "2026-12-04",
+    "lastmod": "2026-12-08",
     "dynamic": false
   },
   "certificate": {
@@ -119,7 +119,7 @@ export const REGISTRY = {
     "title": "Privacy Policy \u2014 SpinWave",
     "description": "What SpinWave collects (almost nothing) and what it does not. Plain language.",
     "ai_summary": "SpinWave is a mostly static website with optional sign-in, no analytics, and no advertising trackers. Signed out it collects almost nothing; signed in it keeps only what sign-in, the waitlist, and your dashboard need.",
-    "lastmod": "2026-12-04",
+    "lastmod": "2026-12-08",
     "dynamic": false
   },
   "terms": {
@@ -131,7 +131,7 @@ export const REGISTRY = {
     "title": "Terms of Service \u2014 SpinWave",
     "description": "What STANZA is, what it is not, and the responsibilities of using this site. Plain language.",
     "ai_summary": "STANZA is a utility token for recognizing scholars and licensing their work. It is not an investment, and SpinWave makes no promises about its value.",
-    "lastmod": "2026-12-04",
+    "lastmod": "2026-12-08",
     "dynamic": false
   },
   "dashboard": {
