@@ -35,7 +35,7 @@ Scholars upload manuscripts and datasets. Nothing to upload to yet.
 2
 Locked · Phase 1
 ### Recognition is recorded — as pending
-Counted in STANZA, never in dollars. Pending is not a balance.
+Recognition is counted in STANZA. License prices are in dollars. Pending is not a balance.
 3
 Locked · Phase 1
 ### Pending recognition settles
@@ -43,8 +43,8 @@ Under the terms published when Phase 1 opens.
 4
 Live · Cross-Chain
 ### Readers license data via Cross-Chain
-Live now at crosschain.spinwave.tech. Splits between scholar and repository published with the repository.
-The on-chain figures above are read from Base. The planned flows are not live — nothing is promised but the work. Amounts are counted in STANZA, never in dollars.
+Live now at crosschain.spinwave.tech. The 60% scholar / 40% treasury split begins at the January 15, 2027 licensing launch.
+The on-chain figures above are read from Base. The planned flows are not live — nothing is promised but the work. Recognition is counted in STANZA; license prices are in dollars.
 
 ## Related
 

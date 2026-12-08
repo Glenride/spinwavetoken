@@ -504,7 +504,7 @@ def at_a_glance(page, st):
                "| Fact | Detail |", "|---|---|"]
         out += [f"| {k} | {v} |" for k, v in rows]
         out += ["",
-                "Amounts are counted in STANZA, never in dollars.",
+                "Recognition is counted in STANZA; license prices are in dollars.",
                 "The address above is the only STANZA contract."]
         return out
     if page["slug"] == "records":

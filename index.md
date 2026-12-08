@@ -51,10 +51,10 @@ Accepted
 Dataset + example
 55,000 STANZA
 Reader license
-60% to scholar
+60% to scholar at launch
 ### Worked example & licenses
 ## License a work
-Three manuscripts live now. One license settled.
+Three manuscripts live now. Four licenses recorded on-chain; first settled November 2026.
 Read $1 · Citation $25 · Commercial $150 · Exclusive $500
 ### A Replication of “A Flexible Design for Funding Public Goods”
 numerical verification of quadratic funding equilibria · [DOI 10.5281/zenodo.24661787](https://doi.org/10.5281/zenodo.24661787) · [ThinkTank OS](https://thinktank.glenride.com/briefs/728fc5e0-175a-57a0-95c1-95d43414643e)

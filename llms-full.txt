@@ -61,10 +61,10 @@ Accepted
 Dataset + example
 55,000 STANZA
 Reader license
-60% to scholar
+60% to scholar at launch
 ### Worked example & licenses
 ## License a work
-Three manuscripts live now. One license settled.
+Three manuscripts live now. Four licenses recorded on-chain; first settled November 2026.
 Read $1 · Citation $25 · Commercial $150 · Exclusive $500
 ### A Replication of “A Flexible Design for Funding Public Goods”
 numerical verification of quadratic funding equilibria · [DOI 10.5281/zenodo.24661787](https://doi.org/10.5281/zenodo.24661787) · [ThinkTank OS](https://thinktank.glenride.com/briefs/728fc5e0-175a-57a0-95c1-95d43414643e)
@@ -160,7 +160,7 @@ Last updated: 2026-12-08
 | Trades to date | None — no trade has ever executed |
 | Superseded token | $SPIN, `0x4c972afefa2e4552307b87cf944e53136c361ba3`, launched September 27, 2026, no trades ever |
 
-Amounts are counted in STANZA, never in dollars.
+Recognition is counted in STANZA; license prices are in dollars.
 The address above is the only STANZA contract.
 
 Published: September 2026 · Updated: December 8, 2026
@@ -271,7 +271,7 @@ Scholars upload manuscripts and datasets. Nothing to upload to yet.
 2
 Locked · Phase 1
 ### Recognition is recorded — as pending
-Counted in STANZA, never in dollars. Pending is not a balance.
+Recognition is counted in STANZA. License prices are in dollars. Pending is not a balance.
 3
 Locked · Phase 1
 ### Pending recognition settles
@@ -279,8 +279,8 @@ Under the terms published when Phase 1 opens.
 4
 Live · Cross-Chain
 ### Readers license data via Cross-Chain
-Live now at crosschain.spinwave.tech. Splits between scholar and repository published with the repository.
-The on-chain figures above are read from Base. The planned flows are not live — nothing is promised but the work. Amounts are counted in STANZA, never in dollars.
+Live now at crosschain.spinwave.tech. The 60% scholar / 40% treasury split begins at the January 15, 2027 licensing launch.
+The on-chain figures above are read from Base. The planned flows are not live — nothing is promised but the work. Recognition is counted in STANZA; license prices are in dollars.
 
 ## Related
 
@@ -306,7 +306,7 @@ What is live, what is not. Five minutes, plainly.
 How recognition works What “pending” means What is live and what is not Token status Trail-marks Privacy Security Risks
 ## How recognition works
 SpinWave is becoming a **scholarly repository**: scholars upload manuscripts and datasets, and the clever recognize their own — in STANZA. Readers license data directly via Cross-Chain — payment settles on Base to the scholar, and the license is recorded on-chain. That is the whole economy, and it is deliberately simple.
-The repository opens in **Phase 1**. Until then, any recognition recorded for scholars is **pending** — counted, not paid. Reader licensing is **live now** via Cross-Chain at crosschain.spinwave.tech (Read $1 / Citation $25 / Commercial $150 / Exclusive $500; first license settled on-chain). Amounts are always counted in STANZA, never in dollars. We do not promise what a token is worth; we only promise to keep the books straight.
+The repository opens in **Phase 1**. Until then, any recognition recorded for scholars is **pending** — counted, not paid. Reader licensing is **live now** via Cross-Chain at crosschain.spinwave.tech (Read $1 / Citation $25 / Commercial $150 / Exclusive $500; first license settled on-chain November 2026, four recorded to date). Recognition is always counted in STANZA; license prices are in dollars. We do not promise what a token is worth; we only promise to keep the books straight.
 [SEE HOW IT WILL WORK →](https://spinwave.tech/how.html)
 ## What “pending” means
 **Pending means reserved, not paid.** Nothing has been sent to you and nothing is held in an account in your name. It is not a balance and is never shown as one.
@@ -407,7 +407,7 @@ STANZA · accepted dataset
 55,000
 STANZA · dataset with worked example
 60%
-of every reader license — straight to the scholar
+of every reader license to the scholar at launch
 Peer reviewers are honored for their part. If you do the work, you get named for it. That’s the whole of it.
 ## The build
 Phase 0 · Now
@@ -415,7 +415,7 @@ The foundation: the repository, the review standard, the token mechanics — bei
 Phase 1 · Next
 For scholars: bring your manuscript or dataset out from behind the paywall and be recognized for it — named, counted, on the record. 25,000 STANZA for an accepted manuscript, 40,000 for a dataset, 55,000 with a worked example.
 Live · Cross-Chain
-For readers: license what you need, directly — no subscriptions, no gates. 60% of every license goes straight to the scholar who wrote it.
+For readers: license what you need, directly — no subscriptions, no gates. At the January 15, 2027 licensing launch, 60% of every license goes straight to the scholar who wrote it, 40% to the treasury.
 We’re building it in the open, and we’re telling you exactly where it stands. Staggered launch: Jan 15, 2027 licensing launch; Feb 15, 2027 Witness attestations; Mar 15, 2027 certificates.
 [BACK TO THE TRUST CENTER →](https://spinwave.tech/trust.html)
 
@@ -598,7 +598,7 @@ STANZA is a utility token for recognizing scholars and licensing their work. It 
 ## Who we are
 SpinWave is Glenride's foundational intelligence platform. These terms cover **spinwave.tech** (“the site”). Glenride operates the site and the repository; changes to the mechanism go through the larger Glenride body — no single party moves the rules alone.
 ## What STANZA is
-**STANZA** (`0xf629f16ba91086e266accc417d10742f76207ba3`) is an ERC-20 token on the Base blockchain. Its purpose is recognition: honoring scholars for manuscripts and datasets, and letting readers license that work directly. Amounts are counted in STANZA, never in dollars.
+**STANZA** (`0xf629f16ba91086e266accc417d10742f76207ba3`) is an ERC-20 token on the Base blockchain. Its purpose is recognition: honoring scholars for manuscripts and datasets, and letting readers license that work directly. Recognition is counted in STANZA; license prices are in dollars.
 An earlier deployment, **$SPIN** (`0x4c972afefa2e4552307b87cf944e53136c361ba3`), launched September 27, 2026, never saw a single trade, and is **superseded**. For anything you do, verify, or hold, STANZA is the mode of data transfer, represented by monetary value or attested certificates.
 ## What STANZA is not
 STANZA is not an investment, a security offering, or a promise of profit. We make no promises about its value, and nothing on this site is financial advice. Recognition balances are **pending until Phase 1** — counted, not paid, and not withdrawable, transferable, or spendable until then.

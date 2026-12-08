@@ -60,7 +60,7 @@ STANZA · accepted dataset
 55,000
 STANZA · dataset with worked example
 60%
-of every reader license — straight to the scholar
+of every reader license to the scholar at launch
 Peer reviewers are honored for their part. If you do the work, you get named for it. That’s the whole of it.
 ## The build
 Phase 0 · Now
@@ -68,7 +68,7 @@ The foundation: the repository, the review standard, the token mechanics — bei
 Phase 1 · Next
 For scholars: bring your manuscript or dataset out from behind the paywall and be recognized for it — named, counted, on the record. 25,000 STANZA for an accepted manuscript, 40,000 for a dataset, 55,000 with a worked example.
 Live · Cross-Chain
-For readers: license what you need, directly — no subscriptions, no gates. 60% of every license goes straight to the scholar who wrote it.
+For readers: license what you need, directly — no subscriptions, no gates. At the January 15, 2027 licensing launch, 60% of every license goes straight to the scholar who wrote it, 40% to the treasury.
 We’re building it in the open, and we’re telling you exactly where it stands. Staggered launch: Jan 15, 2027 licensing launch; Feb 15, 2027 Witness attestations; Mar 15, 2027 certificates.
 [BACK TO THE TRUST CENTER →](https://spinwave.tech/trust.html)
 

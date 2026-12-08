@@ -19,7 +19,7 @@ Last updated: 2026-12-08
 | Trades to date | None — no trade has ever executed |
 | Superseded token | $SPIN, `0x4c972afefa2e4552307b87cf944e53136c361ba3`, launched September 27, 2026, no trades ever |
 
-Amounts are counted in STANZA, never in dollars.
+Recognition is counted in STANZA; license prices are in dollars.
 The address above is the only STANZA contract.
 
 Published: September 2026 · Updated: December 8, 2026

@@ -12,7 +12,7 @@ What is live, what is not. Five minutes, plainly.
 How recognition works What “pending” means What is live and what is not Token status Trail-marks Privacy Security Risks
 ## How recognition works
 SpinWave is becoming a **scholarly repository**: scholars upload manuscripts and datasets, and the clever recognize their own — in STANZA. Readers license data directly via Cross-Chain — payment settles on Base to the scholar, and the license is recorded on-chain. That is the whole economy, and it is deliberately simple.
-The repository opens in **Phase 1**. Until then, any recognition recorded for scholars is **pending** — counted, not paid. Reader licensing is **live now** via Cross-Chain at crosschain.spinwave.tech (Read $1 / Citation $25 / Commercial $150 / Exclusive $500; first license settled on-chain). Amounts are always counted in STANZA, never in dollars. We do not promise what a token is worth; we only promise to keep the books straight.
+The repository opens in **Phase 1**. Until then, any recognition recorded for scholars is **pending** — counted, not paid. Reader licensing is **live now** via Cross-Chain at crosschain.spinwave.tech (Read $1 / Citation $25 / Commercial $150 / Exclusive $500; first license settled on-chain November 2026, four recorded to date). Recognition is always counted in STANZA; license prices are in dollars. We do not promise what a token is worth; we only promise to keep the books straight.
 [SEE HOW IT WILL WORK →](https://spinwave.tech/how.html)
 ## What “pending” means
 **Pending means reserved, not paid.** Nothing has been sent to you and nothing is held in an account in your name. It is not a balance and is never shown as one.
