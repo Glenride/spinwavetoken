@@ -1,0 +1,18 @@
+# Minimal wrangler config for the SpinWave dual-write hook ONLY.
+# Used via `wrangler d1 execute SPINWAVE_DB --remote --config
+# scripts/d1.wrangler.toml` from scripts/dual-write-spinwave.py.
+#
+# Deliberately NOT named wrangler.toml: wrangler auto-loads wrangler.toml
+# from the cwd, and the spinwave Pages deploy runs with cwd = this repo.
+# This file must never change the Pages deploy; it is only ever loaded
+# explicitly by the dual-write wrapper.
+#
+# SPINWAVE_DB is the D1 binding on the spinwave Pages project; the
+# underlying database is spinwave-waitlist (the 10-D1 free cap means no
+# new database is created for Pearls).
+name = "spinwave-d1-dual-write"
+
+[[d1_databases]]
+binding = "SPINWAVE_DB"
+database_name = "spinwave-waitlist"
+database_id = "d0aab590-e0eb-43d3-963f-8339fbb80f77"
