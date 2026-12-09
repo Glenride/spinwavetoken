@@ -3,7 +3,7 @@
 > Where the STANZA sits today and how it will move, hop by hop.
 
 Canonical: https://spinwave.tech/flow.html
-Last updated: 2026-12-04
+Last updated: 2026-12-08
 
 ## CAPITAL FLOW
 Where STANZA sits today, hop by hop. Live, on-chain.

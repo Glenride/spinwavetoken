@@ -35,7 +35,7 @@ export const REGISTRY = {
     "title": "Capital Flow \u2014 SpinWave",
     "description": "Where the STANZA sits today and how it will move, hop by hop.",
     "ai_summary": "Capital flow for STANZA: 100 billion minted October 17, 2026; 85 billion in the Uniswap V4 pool paired with Wrapped TAO, 15 billion under creator vesting, and no trades since deployment. Scholar recognition is locked until Phase 1; reader licensing is live via Cross-Chain.",
-    "lastmod": "2026-12-04",
+    "lastmod": "2026-12-08",
     "dynamic": false
   },
   "token": {
@@ -47,7 +47,7 @@ export const REGISTRY = {
     "title": "Token Status \u2014 SpinWave",
     "description": "STANZA exactly as it stands: live on Base, pool deployed, no trades yet.",
     "ai_summary": "STANZA is live on Base at contract 0xf629f16ba91086e266accc417d10742f76207ba3, with 100 billion supply, 85 billion in the liquidity pool and 15 billion under creator vesting. No trade has ever executed, so there is no price.",
-    "lastmod": "2026-12-08",
+    "lastmod": "2026-12-09",
     "dynamic": false
   },
   "trust": {
@@ -59,7 +59,7 @@ export const REGISTRY = {
     "title": "Trust Center \u2014 SpinWave",
     "description": "What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.",
     "ai_summary": "The SpinWave trust center: what is live, what is not, and what a pending recognition actually is. Scholar recognition is locked until Phase 1; reader licensing is live via Cross-Chain; the STANZA token is live on Base with no trades yet.",
-    "lastmod": "2026-12-05",
+    "lastmod": "2026-12-09",
     "dynamic": false
   },
   "how": {
@@ -71,7 +71,7 @@ export const REGISTRY = {
     "title": "How It Will Work \u2014 SpinWave",
     "description": "The frozen SpinWave mechanism: scholar upload, license tiers, reader access. What's being built next.",
     "ai_summary": "How SpinWave will work: scholars upload manuscripts and datasets, recognition is recorded as pending STANZA, and readers license work directly via Cross-Chain, live now, with payment settling on Base to the scholar. The repository mechanism is decided, not built.",
-    "lastmod": "2026-12-04",
+    "lastmod": "2026-12-08",
     "dynamic": false
   },
   "letter": {
