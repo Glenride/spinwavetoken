@@ -23,7 +23,7 @@ export const REGISTRY = {
     "title": "The Tale of Reynard \u2014 SpinWave",
     "description": "The tale behind SpinWave: Archimedes, Reynard the fox, and the straight line through the paywall maze.",
     "ai_summary": "The tale behind SpinWave: Archimedes wrote that the straight line is the least; Reynard the fox routed around the courts of the powerful; SpinWave draws the straight line a third time, through the paywall maze.",
-    "lastmod": "2026-12-08",
+    "lastmod": "2026-12-11",
     "dynamic": false
   },
   "flow": {
@@ -47,7 +47,7 @@ export const REGISTRY = {
     "title": "Token Status \u2014 SpinWave",
     "description": "STANZA exactly as it stands: live on Base, pool deployed, no trades yet.",
     "ai_summary": "STANZA is live on Base at contract 0xf629f16ba91086e266accc417d10742f76207ba3, with 100 billion supply, 85 billion in the liquidity pool and 15 billion under creator vesting. No trade has ever executed, so there is no price.",
-    "lastmod": "2026-12-10",
+    "lastmod": "2026-12-11",
     "dynamic": false
   },
   "trust": {
