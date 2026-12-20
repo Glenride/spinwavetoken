@@ -44,19 +44,30 @@
     if (d.status === 'not_certified') { st.textContent = 'NOT CERTIFIED — this record is not certified with a confirmed anchor yet.'; return; }
     st.textContent = 'CERTIFIED';
     document.getElementById('verify-link').href = '/api/verify?id=' + encodeURIComponent(d.record_id);
-    function f(label, v){ return '<div class="field"><b>' + label + ':</b> ' + (v == null ? '—' : v) + '</div>'; }
-    cert.innerHTML =
-      f('Certificate ID', '<code>' + d.certificate_id + '</code>') +
-      f('Record ID', '<code>' + d.record_id + '</code>') +
-      f('Title', d.title) +
-      f('Version', d.version) +
-      f('Scholar', d.scholar) +
-      f('Scholar wallet', '<code>' + (d.scholar_wallet || '') + '</code>') +
-      f('Verdict', d.verdict) +
-      f('Payment transaction', '<code>' + (d.payment_transaction || '') + '</code>') +
-      f('Base anchor transaction', '<a href="' + d.basescan_url + '"><code>' + d.anchor_transaction + '</code></a>') +
-      f('Anchor confirmations', d.anchor_confirmations + ' (required: 12)') +
-      f('Document fingerprint', '<code>' + (d.document_fingerprint || '') + '</code>');
+    function code(v){ var c = document.createElement('code'); c.textContent = v == null ? '' : String(v); return c; }
+    function f(label, v){
+      var div = document.createElement('div'); div.className = 'field';
+      var b = document.createElement('b'); b.textContent = label + ':';
+      div.append(b, document.createTextNode(' '));
+      div.append(v instanceof Node ? v : document.createTextNode(v == null ? '\u2014' : String(v)));
+      return div;
+    }
+    var anchor = code(d.anchor_transaction);
+    if (typeof d.basescan_url === 'string' && d.basescan_url.indexOf('https://basescan.org/') === 0) {
+      var link = document.createElement('a'); link.href = d.basescan_url; link.append(anchor); anchor = link;
+    }
+    cert.replaceChildren(
+      f('Certificate ID', code(d.certificate_id)),
+      f('Record ID', code(d.record_id)),
+      f('Title', d.title),
+      f('Version', d.version),
+      f('Scholar', d.scholar),
+      f('Scholar wallet', code(d.scholar_wallet || '')),
+      f('Verdict', d.verdict),
+      f('Payment transaction', code(d.payment_transaction || '')),
+      f('Base anchor transaction', anchor),
+      f('Anchor confirmations', d.anchor_confirmations + ' (required: 12)'),
+      f('Document fingerprint', code(d.document_fingerprint || '')));
     cert.hidden = false;
   }).catch(function(){ st.textContent = 'Could not load the certificate right now.'; });
 })();

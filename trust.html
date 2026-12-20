@@ -162,9 +162,18 @@
   var list = document.getElementById("live-list");
   var states = { live: "LIVE", pending: "NOT YET", locked: "LOCKED" };
   if (list && window.SPIN_STATUS) {
-    list.innerHTML = window.SPIN_STATUS.map(function(s){
-      return '<li><span class="chip"><span class="dot ' + s.state + '"></span><span class="lbl">' + (states[s.state] || s.state.toUpperCase()) + '</span></span><span>' + s.label + ' — ' + s.text + '</span></li>';
-    }).join("");
+    list.replaceChildren.apply(list, window.SPIN_STATUS.map(function(s){
+      var li = document.createElement("li");
+      var chip = document.createElement("span"); chip.className = "chip";
+      var dot = document.createElement("span"); dot.className = "dot " + s.state;
+      var lbl = document.createElement("span"); lbl.className = "lbl";
+      lbl.textContent = states[s.state] || String(s.state).toUpperCase();
+      chip.append(dot, lbl);
+      var text = document.createElement("span");
+      text.textContent = s.label + " \u2014 " + s.text;
+      li.append(chip, text);
+      return li;
+    }));
   }
 })();
 </script>

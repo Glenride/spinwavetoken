@@ -194,9 +194,12 @@
   /* --- single source of truth for status (see status.js) --- */
   var STATUS = window.SPIN_STATUS || [];
   var board = document.getElementById("status-board");
-  if (board) board.innerHTML = STATUS.map(function(s){
-    return '<span class="chip"><span class="dot ' + s.state + '"></span>' + s.label + " · " + s.text + "</span>";
-  }).join("");
+  if (board) board.replaceChildren.apply(board, STATUS.map(function(s){
+    var chip = document.createElement("span"); chip.className = "chip";
+    var dot = document.createElement("span"); dot.className = "dot " + s.state;
+    chip.append(dot, document.createTextNode(s.label + " \u00b7 " + s.text));
+    return chip;
+  }));
   /* phase dots: Phase 0 live, Phase 1 pending, reader licensing live */
   var phaseStates = ["live", "pending", "live"];
   Array.prototype.forEach.call(document.querySelectorAll(".phase"), function(p, i){
@@ -221,9 +224,17 @@
 
   /* --- ticker --- */
   var tickItems = ["Wit over walls","Knowledge belongs to everyone","Honor the scholars","No permission needed","Ideas set free","STANZA is how the clever recognize their own"];
-  var half = tickItems.map(function(t){ return "<span>" + t + " <b>❦</b></span>"; }).join("");
   var track = document.getElementById("ticker-track");
-  if (track) track.innerHTML = half + half;
+  if (track) {
+    var tickNodes = [];
+    for (var copy = 0; copy < 2; copy++) tickItems.forEach(function(t){
+      var span = document.createElement("span");
+      var mark = document.createElement("b"); mark.textContent = "\u2766";
+      span.append(document.createTextNode(t + " "), mark);
+      tickNodes.push(span);
+    });
+    track.replaceChildren.apply(track, tickNodes);
+  }
 
   /* --- 3D tilt on the founder's mark --- */
   Array.prototype.forEach.call(document.querySelectorAll(".figure-sketch"), function(el){
@@ -399,7 +410,6 @@
 (function(){
   "use strict";
   function short(a){ return a.slice(0, 6) + "…" + a.slice(-4); }
-  function esc(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
   var STATE_TEXT = {
     "awaiting validity": "Awaiting validity — judged, with reasons, before anything else happens.",
     "payment failed": "Payment failed — no document uploaded, no certificate. The reason is shown to you and to the operator.",
@@ -421,20 +431,26 @@
       }
       line.textContent = "Your works, in pipeline state:";
       var sw = document.getElementById("dash-sum-works"); if (sw) sw.textContent = d.works.length ? d.works.length + " in the pipeline" : "No works yet";
-      list.innerHTML = d.works.map(function(w){
+      list.replaceChildren.apply(list, d.works.map(function(w){
         var extra = "";
-        if (w.payment_ref) extra += " Payment: " + esc(w.payment_ref) + ".";
-        if (w.record_id) extra += " Record: " + esc(w.record_id) + ".";
-        if (w.anchor_tx) extra += " Anchor: " + esc(w.anchor_tx) + ".";
-        if (w.certificate_id) extra += " Certificate: " + esc(w.certificate_id) + ".";
+        if (w.payment_ref) extra += " Payment: " + w.payment_ref + ".";
+        if (w.record_id) extra += " Record: " + w.record_id + ".";
+        if (w.anchor_tx) extra += " Anchor: " + w.anchor_tx + ".";
+        if (w.certificate_id) extra += " Certificate: " + w.certificate_id + ".";
         if (w.coauthors && w.coauthors.length) {
           extra += " Co-authors: " + w.coauthors.map(function(c){
-            return esc(c.email) + " " + esc(c.share_percent) + "% (" + (c.share_status === "held" ? "share held until verified" : "payable") + ")";
+            return c.email + " " + c.share_percent + "% (" + (c.share_status === "held" ? "share held until verified" : "payable") + ")";
           }).join(", ") + ".";
         }
-        var slug = (w.state || "").replace(/ /g, "-");
-        return "<li><strong>" + esc(w.title || "Untitled") + "</strong> (" + esc(w.work_type || "") + ") <span class=\"state-badge state-" + slug + "\">" + esc(w.state || "") + "</span> " + esc(STATE_TEXT[w.state] || "") + extra + "</li>";
-      }).join("");
+        var item = document.createElement("li");
+        var strong = document.createElement("strong"); strong.textContent = w.title || "Untitled";
+        var badge = document.createElement("span");
+        badge.className = "state-badge state-" + String(w.state || "").replace(/[^a-z0-9]+/gi, "-");
+        badge.textContent = w.state || "";
+        item.append(strong, document.createTextNode(" (" + (w.work_type || "") + ") "), badge,
+          document.createTextNode(" " + (STATE_TEXT[w.state] || "") + extra));
+        return item;
+      }));
     }).catch(function(){ line.textContent = "Could not load your works right now."; });
   }
   function loadReasons(){
@@ -445,9 +461,13 @@
       if (!d.verdicts.length) { line.textContent = "No verdicts yet. When a work is judged, its reasons will appear here in writing."; return; }
       line.textContent = "Your verdicts:";
       var sv = document.getElementById("dash-sum-verdicts"); if (sv) sv.textContent = d.verdicts.length ? d.verdicts.length + " recorded" : "No verdicts yet";
-      list.innerHTML = d.verdicts.map(function(v){
-        return "<li><strong>" + esc(v.title || v.work_id) + "</strong> — " + esc(v.verdict) + ": " + esc(v.reasons || "(no reasons recorded — that is a pipeline defect, not a verdict)") + "</li>";
-      }).join("");
+      list.replaceChildren.apply(list, d.verdicts.map(function(v){
+        var item = document.createElement("li");
+        var strong = document.createElement("strong"); strong.textContent = v.title || v.work_id || "";
+        item.append(strong, document.createTextNode(" \u2014 " + (v.verdict || "") + ": " +
+          (v.reasons || "(no reasons recorded \u2014 that is a pipeline defect, not a verdict)")));
+        return item;
+      }));
     }).catch(function(){ line.textContent = "Could not load your verdicts right now."; });
   }
   function loadVerifiedWallet(){
@@ -497,7 +517,20 @@
     var url = isHash ? "/api/verify?hash=" + encodeURIComponent(q) : "/api/verify?id=" + encodeURIComponent(q);
     fetch(url).then(function(r){ return r.json(); }).then(function(d){
       if (d.status === "verified") {
-        out.innerHTML = "VERIFIED — " + esc(d.record.title) + ". Anchor: <a href=\"" + esc(d.basescan_url) + "\">" + esc(d.record.anchor_tx) + "</a> (" + esc(d.record.anchor_confirmations) + " confirmations, required: 12). Fingerprint: " + esc(d.record.document_fingerprint || "—") + ". Record: <a href=\"" + esc(d.record.record_url) + "\">" + esc(d.record.id) + "</a>. Certificate: <a href=\"/certificate?id=" + encodeURIComponent(d.record.certificate_id || "") + "\">" + esc(d.record.certificate_id || "") + "</a>.";
+        var safeLink = function(href, text, prefixes){
+          var ok = typeof href === "string" && prefixes.some(function(p){ return href.indexOf(p) === 0; });
+          if (!ok) return document.createTextNode(text == null ? "" : String(text));
+          var a = document.createElement("a"); a.href = href; a.textContent = text == null ? "" : String(text); return a;
+        };
+        out.replaceChildren(
+          document.createTextNode("VERIFIED \u2014 " + (d.record.title || "") + ". Anchor: "),
+          safeLink(d.basescan_url, d.record.anchor_tx, ["https://basescan.org/"]),
+          document.createTextNode(" (" + d.record.anchor_confirmations + " confirmations, required: 12). Fingerprint: " +
+            (d.record.document_fingerprint || "\u2014") + ". Record: "),
+          safeLink(d.record.record_url, d.record.id, ["https://spinwave.tech/", "/records"]),
+          document.createTextNode(". Certificate: "),
+          safeLink("/certificate?id=" + encodeURIComponent(d.record.certificate_id || ""), d.record.certificate_id || "", ["/certificate"]),
+          document.createTextNode("."));
       } else if (d.status === "invalid") {
         out.textContent = "INVALID — " + (d.message || "") + (d.failed_check ? " (failed check: " + d.failed_check + ")" : "");
       } else if (d.status === "not_certified") {
@@ -521,7 +554,7 @@
    record, anchor, or certificate is created from this page. */
 (function(){
   "use strict";
-  function esc(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+  function li(strong, rest){ var item = document.createElement("li"); var s = document.createElement("strong"); s.textContent = strong; item.append(s, document.createTextNode(rest)); return item; }
   var line = document.getElementById("review-line"), list = document.getElementById("review-list");
   var form = document.getElementById("review-form"), sel = document.getElementById("review-work");
   var note = document.getElementById("review-note");
@@ -554,11 +587,11 @@
       if (form) form.hidden = false;
       if (!res.body.queue.length) { line.textContent = "No works awaiting validity right now."; return; }
       line.textContent = "Works awaiting validity (21-day review window):";
-      list.innerHTML = res.body.queue.map(function(w){
+      list.replaceChildren.apply(list, res.body.queue.map(function(w){
         var by = w.review_by ? " Review by " + new Date(w.review_by).toLocaleDateString() + "." : "";
-        return "<li><strong>" + esc(w.title || "Untitled") + "</strong> (" + esc(w.work_type || "") + ") — owner " + esc(w.owner_email || "") + "." + by + "</li>";
-      }).join("");
-      if (sel) sel.innerHTML = res.body.queue.map(function(w){ return "<option value=\"" + esc(w.id) + "\">" + esc(w.title || w.id) + "</option>"; }).join("");
+        return li(w.title || "Untitled", " (" + (w.work_type || "") + ") \u2014 owner " + (w.owner_email || "") + "." + by);
+      }));
+      if (sel) sel.replaceChildren.apply(sel, res.body.queue.map(function(w){ return new Option(w.title || w.id, w.id); }));
     }).catch(function(){ line.textContent = "Could not load the review queue right now."; });
   }).catch(function(){});
 })();
@@ -567,7 +600,7 @@
 /* ===== Pipeline (2026-10-29): operator steps, server never signs. ===== */
 (function(){
   "use strict";
-  function esc(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+  function li(strong, rest){ var item = document.createElement("li"); var s = document.createElement("strong"); s.textContent = strong; item.append(s, document.createTextNode(rest)); return item; }
   var line = document.getElementById("pipeline-line"), list = document.getElementById("pipeline-list");
   var form = document.getElementById("pipeline-form"), sel = document.getElementById("pipeline-work");
   var note = document.getElementById("pipeline-note");
@@ -594,12 +627,12 @@
       if (form) form.hidden = false;
       if (!res.body.works.length) { line.textContent = "No works in the pipeline yet."; return; }
       line.textContent = "Works in the pipeline:";
-      list.innerHTML = res.body.works.map(function(w){
-        var v = w.verdict ? " Verdict: " + esc(w.verdict.verdict) + "." : "";
-        var p = w.payment ? " Payment: " + esc(w.payment.status) + "." : "";
-        return "<li><strong>" + esc(w.title || "Untitled") + "</strong> — " + esc(w.state || "") + "." + v + p + "</li>";
-      }).join("");
-      if (sel) sel.innerHTML = res.body.works.map(function(w){ return "<option value=\"" + esc(w.id) + "\">" + esc(w.title || w.id) + " — " + esc(w.state || "") + "</option>"; }).join("");
+      list.replaceChildren.apply(list, res.body.works.map(function(w){
+        var v = w.verdict ? " Verdict: " + w.verdict.verdict + "." : "";
+        var p = w.payment ? " Payment: " + w.payment.status + "." : "";
+        return li(w.title || "Untitled", " \u2014 " + (w.state || "") + "." + v + p);
+      }));
+      if (sel) sel.replaceChildren.apply(sel, res.body.works.map(function(w){ return new Option((w.title || w.id) + " \u2014 " + (w.state || ""), w.id); }));
     }).catch(function(){ line.textContent = "Could not load the pipeline right now."; });
   }).catch(function(){});
 })();

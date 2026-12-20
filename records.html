@@ -76,7 +76,8 @@
 <script>
 (function(){
   "use strict";
-  function esc(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+  function code(v){ var c = document.createElement("code"); c.textContent = v == null ? "" : String(v); return c; }
+  function link(href, node){ var a = document.createElement("a"); a.href = href; a.append(node); return a; }
   var id = new URLSearchParams(window.location.search).get("id") || "";
   var status = document.getElementById("rec-status"), title = document.getElementById("rec-title"), fields = document.getElementById("rec-fields");
   if (!id) { status.textContent = "No record ID was given. Open a record from My Works, or from a certificate link."; return; }
@@ -90,17 +91,24 @@
     title.textContent = rec.title || rec.id;
     status.textContent = "State: " + rec.state + (rec.state === "certified" ? " — certified." : ".");
     var rows = [
-      ["Record ID", "<code>" + esc(rec.id) + "</code>"],
-      ["Authors", esc(rec.authors)],
-      ["Version", esc(rec.version)],
-      ["Scholar wallet", rec.scholar_wallet ? "<code>" + esc(rec.scholar_wallet) + "</code>" : "—"],
-      ["State", esc(rec.state)],
-      ["Anchor (Base hash)", rec.anchor_tx ? "<a href=\"https://basescan.org/tx/" + esc(rec.anchor_tx) + "\"><code>" + esc(rec.anchor_tx) + "</code></a>" : "Pending — no confirmed anchor yet."],
-      ["Anchor confirmations", rec.anchor_confirmations != null ? esc(rec.anchor_confirmations) + " (required: 12)" : "Not recorded yet."],
-      ["Document fingerprint", rec.document_fingerprint ? "<code>" + esc(rec.document_fingerprint) + "</code>" : "Not recorded yet."],
-      ["Certificate", rec.certificate_id ? "<a href=\"/certificate?id=" + encodeURIComponent(rec.certificate_id) + "\"><code>" + esc(rec.certificate_id) + "</code></a>" : "Not issued yet — a certificate is issued only after the anchor confirms."]
+      ["Record ID", code(rec.id)],
+      ["Authors", rec.authors == null ? "" : String(rec.authors)],
+      ["Version", rec.version == null ? "" : String(rec.version)],
+      ["Scholar wallet", rec.scholar_wallet ? code(rec.scholar_wallet) : "\u2014"],
+      ["State", rec.state == null ? "" : String(rec.state)],
+      ["Anchor (Base hash)", rec.anchor_tx ? link("https://basescan.org/tx/" + encodeURIComponent(rec.anchor_tx), code(rec.anchor_tx)) : "Pending \u2014 no confirmed anchor yet."],
+      ["Anchor confirmations", rec.anchor_confirmations != null ? String(rec.anchor_confirmations) + " (required: 12)" : "Not recorded yet."],
+      ["Document fingerprint", rec.document_fingerprint ? code(rec.document_fingerprint) : "Not recorded yet."],
+      ["Certificate", rec.certificate_id ? link("/certificate?id=" + encodeURIComponent(rec.certificate_id), code(rec.certificate_id)) : "Not issued yet \u2014 a certificate is issued only after the anchor confirms."]
     ];
-    fields.innerHTML = rows.map(function(r){ return "<div class=\"field\"><span class=\"k\">" + r[0] + "</span><span class=\"v\">" + r[1] + "</span></div>"; }).join("");
+    fields.replaceChildren.apply(fields, rows.map(function(r){
+      var div = document.createElement("div"); div.className = "field";
+      var k = document.createElement("span"); k.className = "k"; k.textContent = r[0];
+      var v = document.createElement("span"); v.className = "v";
+      v.append(r[1] instanceof Node ? r[1] : document.createTextNode(r[1]));
+      div.append(k, v);
+      return div;
+    }));
     fields.hidden = false;
   }).catch(function(){ status.textContent = "Could not load this record right now."; });
 })();

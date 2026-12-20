@@ -36,7 +36,8 @@ def main():
                f'href="{SITE}/{slug}.md">')
         if alt not in html:
             m = re.search(r'<meta name="description"[^>]*>', html)
-            assert m, f"{e['html']}: no meta description to anchor on"
+            if not m:
+                raise RuntimeError(f"{e['html']}: no meta description to anchor on")
             html = html[:m.end()] + "\n" + alt + html[m.end():]
             changed = True
         summary = (f'<meta name="ai-summary" content="'
@@ -70,7 +71,8 @@ def main():
             }, indent=2)
             block = ('<script type="application/ld+json">\n' + ld +
                      '\n</script>\n</head>')
-            assert "</head>" in html
+            if "</head>" not in html:
+                raise RuntimeError(f"{e['html']}: no </head> to anchor on")
             html = html.replace("</head>", block, 1)
             changed = True
         # Footer "View as Markdown" (pages with a footer only).

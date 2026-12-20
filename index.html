@@ -269,7 +269,8 @@ document.getElementById("notify-form").addEventListener("submit", async function
         note.textContent = res.ok ? "You are on the waitlist (supporter track) - switch tracks in your dashboard above." : "Something went wrong - please try again later.";
       }).catch(function(){ note.textContent = "Something went wrong - please try again later."; });
     }
-    note.innerHTML = 'Sign in to join the waitlist - <a href="/auth/login">Sign in</a>.';
+    var signIn = document.createElement("a"); signIn.href = "/auth/login"; signIn.textContent = "Sign in";
+    note.replaceChildren(document.createTextNode("Sign in to join the waitlist - "), signIn, document.createTextNode("."));
   }).catch(function(){ note.textContent = "Something went wrong - please try again later."; });
   return;
 
@@ -297,9 +298,12 @@ document.getElementById("notify-form").addEventListener("submit", async function
   /* --- single source of truth for status (see status.js) --- */
   var STATUS = window.SPIN_STATUS || [];
   var board = document.getElementById("status-board");
-  if (board) board.innerHTML = STATUS.map(function(s){
-    return '<span class="chip"><span class="dot ' + s.state + '"></span>' + s.label + " · " + s.text + "</span>";
-  }).join("");
+  if (board) board.replaceChildren.apply(board, STATUS.map(function(s){
+    var chip = document.createElement("span"); chip.className = "chip";
+    var dot = document.createElement("span"); dot.className = "dot " + s.state;
+    chip.append(dot, document.createTextNode(s.label + " \u00b7 " + s.text));
+    return chip;
+  }));
   /* phase dots: Phase 0 live, Phase 1 pending, reader licensing live */
   var phaseStates = ["live", "pending", "live"];
   Array.prototype.forEach.call(document.querySelectorAll(".phase"), function(p, i){
@@ -324,9 +328,17 @@ document.getElementById("notify-form").addEventListener("submit", async function
 
   /* --- ticker --- */
   var tickItems = ["Wit over walls","Knowledge belongs to everyone","Honor the scholars","No permission needed","Ideas set free","STANZA is how the clever recognize their own"];
-  var half = tickItems.map(function(t){ return "<span>" + t + " <b>❦</b></span>"; }).join("");
   var track = document.getElementById("ticker-track");
-  if (track) track.innerHTML = half + half;
+  if (track) {
+    var tickNodes = [];
+    for (var copy = 0; copy < 2; copy++) tickItems.forEach(function(t){
+      var span = document.createElement("span");
+      var mark = document.createElement("b"); mark.textContent = "\u2766";
+      span.append(document.createTextNode(t + " "), mark);
+      tickNodes.push(span);
+    });
+    track.replaceChildren.apply(track, tickNodes);
+  }
 
   /* --- 3D tilt on the founder's mark --- */
   Array.prototype.forEach.call(document.querySelectorAll(".figure-sketch"), function(el){
