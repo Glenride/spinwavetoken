@@ -51,7 +51,7 @@
     <a href="how.html">How it works</a>
     <a href="records.html">Records</a>
     <a href="trust.html">Trust Center</a>
-    <a href="/auth/login" id="authLogin">Sign in</a>
+    <a href="/auth/login" id="authLogin">Albert Pass</a>
     <span id="authSigned" class="auth-signed" hidden>Signed in · <a href="/auth/logout">Sign out</a></span>
   </nav>
 </nav>
@@ -269,8 +269,8 @@ document.getElementById("notify-form").addEventListener("submit", async function
         note.textContent = res.ok ? "You are on the waitlist (supporter track) - switch tracks in your dashboard above." : "Something went wrong - please try again later.";
       }).catch(function(){ note.textContent = "Something went wrong - please try again later."; });
     }
-    var signIn = document.createElement("a"); signIn.href = "/auth/login"; signIn.textContent = "Sign in";
-    note.replaceChildren(document.createTextNode("Sign in to join the waitlist - "), signIn, document.createTextNode("."));
+    var signIn = document.createElement("a"); signIn.href = "/auth/login"; signIn.textContent = "Albert Pass";
+    note.replaceChildren(document.createTextNode("Continue with Albert Pass to join the waitlist - "), signIn, document.createTextNode("."));
   }).catch(function(){ note.textContent = "Something went wrong - please try again later."; });
   return;
 

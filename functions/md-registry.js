@@ -11,7 +11,7 @@ export const REGISTRY = {
     "title": "SpinWave \u2014 The straight line.",
     "description": "Archimedes wrote: of all lines with the same extremities, the straight line is the least. A lion king summoned Reynard the fox \u2014 the ember still burns. SpinWave is the straight line.",
     "ai_summary": "SpinWave is Glenride's foundational intelligence platform \u2014 data architecture, persistent records, retrieval, provenance, verification, and licensing. STANZA is its mode of data transfer, represented by monetary value or attested certificates; the STANZA token is live on Base with 100 billion supply and no trades yet.",
-    "lastmod": "2026-12-08",
+    "lastmod": "2026-12-20",
     "dynamic": false
   },
   "tale": {
@@ -23,7 +23,7 @@ export const REGISTRY = {
     "title": "The Tale of Reynard \u2014 SpinWave",
     "description": "The tale behind SpinWave: Archimedes, Reynard the fox, and the straight line through the paywall maze.",
     "ai_summary": "The tale behind SpinWave: Archimedes wrote that the straight line is the least; Reynard the fox routed around the courts of the powerful; SpinWave draws the straight line a third time, through the paywall maze.",
-    "lastmod": "2026-12-11",
+    "lastmod": "2026-12-20",
     "dynamic": false
   },
   "flow": {
@@ -59,7 +59,7 @@ export const REGISTRY = {
     "title": "Trust Center \u2014 SpinWave",
     "description": "What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.",
     "ai_summary": "The SpinWave trust center: what is live, what is not, and what a pending recognition actually is. Scholar recognition is locked until Phase 1; reader licensing is live via Cross-Chain; the STANZA token is live on Base with no trades yet.",
-    "lastmod": "2026-12-09",
+    "lastmod": "2026-12-20",
     "dynamic": false
   },
   "how": {
@@ -95,7 +95,7 @@ export const REGISTRY = {
     "title": "Certificate \u2014 SpinWave",
     "description": "A SpinWave certificate, rendered from its canonical JSON. If this page and the JSON disagree, the JSON, the record, and the Base anchor win.",
     "ai_summary": "A SpinWave certificate, rendered from its canonical JSON. A certificate verifies only with a confirmed Base anchor (12 or more confirmations); if the page and the JSON disagree, the JSON, the record, and the anchor win.",
-    "lastmod": "2026-11-29",
+    "lastmod": "2026-12-20",
     "dynamic": true
   },
   "records": {
@@ -107,7 +107,7 @@ export const REGISTRY = {
     "title": "Record \u2014 SpinWave",
     "description": "A validated SpinWave record, with its pipeline state and, once confirmed, its Base anchor.",
     "ai_summary": "A validated SpinWave record, with its pipeline state and, once confirmed, its Base anchor. A record is certified only when its anchor has confirmed on Base.",
-    "lastmod": "2026-12-04",
+    "lastmod": "2026-12-20",
     "dynamic": true
   },
   "privacy": {
@@ -143,7 +143,7 @@ export const REGISTRY = {
     "title": "Inside SpinWave",
     "description": "The SpinWave operator dashboard: your works, verdicts, verified wallet, and certificates. Sign-in required.",
     "ai_summary": "Inside SpinWave: the operator dashboard for signed-in scholars and reviewers \u2014 works in the pipeline, verdicts in writing, verified wallet, and certificates. Sign-in required.",
-    "lastmod": "2026-12-04",
+    "lastmod": "2026-12-20",
     "dynamic": false
   }
 };

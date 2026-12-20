@@ -3,7 +3,7 @@
 > A validated SpinWave record, with its pipeline state and, once confirmed, its Base anchor.
 
 Canonical: https://spinwave.tech/records.html
-Last updated: 2026-12-04
+Last updated: 2026-12-20
 
 ## At a glance
 

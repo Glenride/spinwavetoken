@@ -2,7 +2,7 @@
 
 > SpinWave is Glenride's foundational intelligence platform — data architecture, persistent records, retrieval, provenance, verification, and licensing. STANZA is its mode of data transfer, represented by monetary value or attested certificates, for recognizing scholars and licensing their work directly.
 
-Generated: 2026-12-19
+Generated: 2026-12-20
 
 ---
 
@@ -13,7 +13,7 @@ Generated: 2026-12-19
 > Archimedes wrote: of all lines with the same extremities, the straight line is the least. A lion king summoned Reynard the fox — the ember still burns. SpinWave is the straight line.
 
 Canonical: https://spinwave.tech/
-Last updated: 2026-12-08
+Last updated: 2026-12-20
 
 ## The straight line.
 Set knowledge free. Scholars honored, work anchored on Base.
@@ -96,7 +96,7 @@ No sign-in. Record ID, certificate ID, or Base hash.
 > The tale behind SpinWave: Archimedes, Reynard the fox, and the straight line through the paywall maze.
 
 Canonical: https://spinwave.tech/tale.html
-Last updated: 2026-12-11
+Last updated: 2026-12-20
 
 Published: 2026 · Updated: December 8, 2026
 ## The maze
@@ -150,7 +150,7 @@ Last updated: 2026-12-19
 
 | Fact | Detail |
 |---|---|
-| Status | Live — deployed and on-chain, as of December 19, 2026 |
+| Status | Live — deployed and on-chain, as of December 20, 2026 |
 | Contract (STANZA) | `0xf629f16ba91086e266accc417d10742f76207ba3` ([View on Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3)) |
 | Network | Base — and only Base |
 | Supply | 100,000,000,000 STANZA |
@@ -297,7 +297,7 @@ The on-chain figures above are read from Base. The planned flows are not live �
 > What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.
 
 Canonical: https://spinwave.tech/trust.html
-Last updated: 2026-12-09
+Last updated: 2026-12-20
 
 Published: 2026 · Updated: December 9, 2026
 ## TRUST CENTER
@@ -467,7 +467,7 @@ Nothing here is financial advice. We're early, and early is thin. But the name m
 > A SpinWave certificate, rendered from its canonical JSON. If this page and the JSON disagree, the JSON, the record, and the Base anchor win.
 
 Canonical: https://spinwave.tech/certificate.html
-Last updated: 2026-11-29
+Last updated: 2026-12-20
 
 ## At a glance
 
@@ -502,7 +502,7 @@ This page renders the canonical certificate JSON. If this page and the JSON disa
 > A validated SpinWave record, with its pipeline state and, once confirmed, its Base anchor.
 
 Canonical: https://spinwave.tech/records.html
-Last updated: 2026-12-04
+Last updated: 2026-12-20
 
 ## At a glance
 
@@ -643,7 +643,7 @@ Last updated: December 1, 2026.
 > The SpinWave operator dashboard: your works, verdicts, verified wallet, and certificates. Sign-in required.
 
 Canonical: https://spinwave.tech/dashboard.html
-Last updated: 2026-12-04
+Last updated: 2026-12-20
 
 ## Verify a certificate
 Anyone can check a SpinWave certificate here, with no sign-in. Enter a record ID, a certificate ID, or a Base transaction hash.
