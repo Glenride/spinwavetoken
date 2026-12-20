@@ -144,7 +144,7 @@ Ideas set free.
 > STANZA exactly as it stands: live on Base, pool deployed, no trades yet.
 
 Canonical: https://spinwave.tech/token.html
-Last updated: 2026-12-19
+Last updated: 2026-12-20
 
 ## At a glance
 
@@ -163,12 +163,12 @@ Last updated: 2026-12-19
 Recognition is counted in STANZA; license prices are in dollars.
 The address above is the only STANZA contract.
 
-Published: September 2026 · Updated: December 19, 2026
+Published: September 2026 · Updated: December 20, 2026
 ## THE TOKEN IS LIVE. Trading is not here yet.
 The token exactly as it stands. Live on Base.
 ## Is STANZA trading yet?
 No — not yet. The contract is live on Base and the pool is deployed, but no trade has ever executed, so there is no price. “Live” means the token exists on-chain; “trading” means a market has formed. We are at the first and not the second, and we will say so plainly until that changes.
-Contract status as of **December 19, 2026** — verify on [Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3).
+Contract status as of **December 20, 2026** — verify on [Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3).
 **Staggered launch:** Jan 15, 2027 licensing launch; Feb 15, 2027 Witness attestations; Mar 15, 2027 certificates. Reader licensing is already live via Cross-Chain since November 22, 2026; the January date is the formal licensing launch.
 ## STANZA vs $SPIN — which one do I use?
 **STANZA.** It is the current token — contract `0xf629f16ba91086e266accc417d10742f76207ba3`, on Base and only Base. $SPIN (`0x4c972afefa2e4552307b87cf944e53136c361ba3`) was the first deployment, launched September 27, 2026; its pool never saw a single trade, and it is superseded. We keep it on record below so the history stays verifiable — but for anything you do, verify, or hold, STANZA is the one.
@@ -239,7 +239,7 @@ Loads the Wrapped TAO → STANZA swap on Base with the verified contract prefill
 > Where the STANZA sits today and how it will move, hop by hop.
 
 Canonical: https://spinwave.tech/flow.html
-Last updated: 2026-12-08
+Last updated: 2026-12-20
 
 ## CAPITAL FLOW
 Where STANZA sits today, hop by hop. Live, on-chain.
@@ -350,7 +350,7 @@ Said plainly, because the fox respects a reader who reads:
 > The frozen SpinWave mechanism: scholar upload, license tiers, reader access. What's being built next.
 
 Canonical: https://spinwave.tech/how.html
-Last updated: 2026-12-08
+Last updated: 2026-12-20
 
 ## HOW IT WILL WORK
 The mechanism, step by step. Decided, not built yet.
@@ -434,7 +434,7 @@ We’re building it in the open, and we’re telling you exactly where it stands
 > $SPIN is now STANZA. SpinWave is Glenride's foundational intelligence platform; STANZA is the mode of data transfer — both contracts, plainly stated.
 
 Canonical: https://spinwave.tech/letter.html
-Last updated: 2026-12-08
+Last updated: 2026-12-20
 
 An open letter · December 4, 2026
 ## $SPIN is now STANZA.
@@ -537,7 +537,7 @@ Certified only when the Base anchor has confirmed.
 > What SpinWave collects (almost nothing) and what it does not. Plain language.
 
 Canonical: https://spinwave.tech/privacy.html
-Last updated: 2026-12-08
+Last updated: 2026-12-20
 
 ## PRIVACY POLICY
 What we collect, what we don't, and why there's so little to say.
@@ -589,7 +589,7 @@ Last updated: December 2, 2026.
 > What STANZA is, what it is not, and the responsibilities of using this site. Plain language.
 
 Canonical: https://spinwave.tech/terms.html
-Last updated: 2026-12-08
+Last updated: 2026-12-20
 
 ## TERMS OF SERVICE
 The whole arrangement, without the legalese fog.

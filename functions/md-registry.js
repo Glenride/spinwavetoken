@@ -35,7 +35,7 @@ export const REGISTRY = {
     "title": "Capital Flow \u2014 SpinWave",
     "description": "Where the STANZA sits today and how it will move, hop by hop.",
     "ai_summary": "Capital flow for STANZA: 100 billion minted October 17, 2026; 85 billion in the Uniswap V4 pool paired with Wrapped TAO, 15 billion under creator vesting, and no trades since deployment. Scholar recognition is locked until Phase 1; reader licensing is live via Cross-Chain.",
-    "lastmod": "2026-12-08",
+    "lastmod": "2026-12-20",
     "dynamic": false
   },
   "token": {
@@ -47,7 +47,7 @@ export const REGISTRY = {
     "title": "Token Status \u2014 SpinWave",
     "description": "STANZA exactly as it stands: live on Base, pool deployed, no trades yet.",
     "ai_summary": "STANZA is live on Base at contract 0xf629f16ba91086e266accc417d10742f76207ba3, with 100 billion supply, 85 billion in the liquidity pool and 15 billion under creator vesting. No trade has ever executed, so there is no price.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "dynamic": false
   },
   "trust": {
@@ -71,7 +71,7 @@ export const REGISTRY = {
     "title": "How It Will Work \u2014 SpinWave",
     "description": "The frozen SpinWave mechanism: scholar upload, license tiers, reader access. What's being built next.",
     "ai_summary": "How SpinWave will work: scholars upload manuscripts and datasets, recognition is recorded as pending STANZA, and readers license work directly via Cross-Chain, live now, with payment settling on Base to the scholar. The repository mechanism is decided, not built.",
-    "lastmod": "2026-12-08",
+    "lastmod": "2026-12-20",
     "dynamic": false
   },
   "letter": {
@@ -83,7 +83,7 @@ export const REGISTRY = {
     "title": "An Open Letter on the Rebrand \u2014 SpinWave",
     "description": "$SPIN is now STANZA. SpinWave is Glenride's foundational intelligence platform; STANZA is the mode of data transfer \u2014 both contracts, plainly stated.",
     "ai_summary": "$SPIN is now STANZA. SpinWave is Glenride's foundational intelligence platform; STANZA is the mode of data transfer. The STANZA contract is 0xf629f16ba91086e266accc417d10742f76207ba3 on Base.",
-    "lastmod": "2026-12-08",
+    "lastmod": "2026-12-20",
     "dynamic": false
   },
   "certificate": {
@@ -119,7 +119,7 @@ export const REGISTRY = {
     "title": "Privacy Policy \u2014 SpinWave",
     "description": "What SpinWave collects (almost nothing) and what it does not. Plain language.",
     "ai_summary": "SpinWave is a mostly static website with optional sign-in, no analytics, and no advertising trackers. Signed out it collects almost nothing; signed in it keeps only what sign-in, the waitlist, and your dashboard need.",
-    "lastmod": "2026-12-08",
+    "lastmod": "2026-12-20",
     "dynamic": false
   },
   "terms": {
@@ -131,7 +131,7 @@ export const REGISTRY = {
     "title": "Terms of Service \u2014 SpinWave",
     "description": "What STANZA is, what it is not, and the responsibilities of using this site. Plain language.",
     "ai_summary": "STANZA is a utility token for recognizing scholars and licensing their work. It is not an investment, and SpinWave makes no promises about its value.",
-    "lastmod": "2026-12-08",
+    "lastmod": "2026-12-20",
     "dynamic": false
   },
   "dashboard": {
