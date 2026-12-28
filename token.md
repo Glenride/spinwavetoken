@@ -3,7 +3,7 @@
 > STANZA exactly as it stands: live on Base, pool deployed, no trades yet.
 
 Canonical: https://spinwave.tech/token.html
-Last updated: 2026-12-27
+Last updated: 2026-12-28
 
 ## At a glance
 
