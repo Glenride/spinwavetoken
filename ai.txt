@@ -1,7 +1,7 @@
 [identity]
 name: SpinWave
 url: https://spinwave.tech
-description: SpinWave is Glenride's foundational intelligence platform — data architecture, persistent records, retrieval, provenance, verification, and licensing. STANZA is its mode of data transfer, represented by monetary value or attested certificates, for recognizing scholars and licensing their work directly.
+description: SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. It holds persistent records that Pearls, Glenride's methodology, structures and connects, and Witness attests. STANZA is its mode of data transfer, represented by monetary value or attested certificates; reader licensing is live via Cross-Chain.
 logo: https://spinwave.tech/spinwave-fox-mark.jpg
 contact: Glenride team via the contact page at https://dvaughnhouse.com
 llms: https://spinwave.tech/llms.txt
@@ -26,4 +26,4 @@ excluded: /api/*, /auth/*, /dashboard.html
 [contact]
 Glenride team via the contact page at https://dvaughnhouse.com
 
-Last updated: 2026-12-28
+Last updated: 2026-12-29

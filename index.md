@@ -1,27 +1,33 @@
-# SpinWave — The straight line.
+# SpinWave — Glenride's database
 
-> Archimedes wrote: of all lines with the same extremities, the straight line is the least. A lion king summoned Reynard the fox — the ember still burns. SpinWave is the straight line.
+> SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. Persistent records for Pearls, Glenride's methodology, and Witness provenance.
 
 Canonical: https://spinwave.tech/
-Last updated: 2026-12-20
+Last updated: 2026-12-29
 
-## The straight line.
-Set knowledge free. Scholars honored, work anchored on Base.
-Run with Reynard
+## SpinWave is the database.
+The persistent record layer at the foundation of Glenride. Pearls structures what SpinWave holds. Witness attests it.
+See how it connects
 Verify a certificate →
-STANZA live on Base · 3 works licensing live
-STANZA
-live on Base
-3 works
-licensing live
-Certificates verifiable on Base
+Glenride intelligence infrastructure · Reader licensing live via Cross-Chain · Formal launch January 15, 2027
+SpinWave
+database
+Pearls
+methodology
+Witness
+provenance
 Built by
 Glenride
-## How it works
+## The database under Glenride
+Glenride builds intelligence infrastructure for a more accessible, verifiable, interconnected knowledge economy. SpinWave is where the records live. Pearls, the methodology, aggregates, normalizes, structures, and connects disparate information into SpinWave without erasing source differences. Witness provides provenance, verification, and attestation over what is held. ShortageSignal, the drug-shortage register, is the first application demonstrating the infrastructure, not the definition of it.
 SpinWave
-Glenride’s foundational intelligence platform
+The database. Persistent records at Glenride’s foundation
+Pearls
+The methodology. Structures and connects what SpinWave holds
+Witness
+Provenance, verification, attestation
 STANZA
-Mode of transfer — money or attested certificates
+Licensing mode. Reader licensing live; formal launch January 15, 2027
 Scholars
 Earn STANZA for manuscripts & datasets
 Readers

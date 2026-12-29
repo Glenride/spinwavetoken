@@ -8,10 +8,10 @@ export const REGISTRY = {
     "clean_route": "/",
     "md": "/index.md",
     "canonical": "https://spinwave.tech/",
-    "title": "SpinWave \u2014 The straight line.",
-    "description": "Archimedes wrote: of all lines with the same extremities, the straight line is the least. A lion king summoned Reynard the fox \u2014 the ember still burns. SpinWave is the straight line.",
-    "ai_summary": "SpinWave is Glenride's foundational intelligence platform \u2014 data architecture, persistent records, retrieval, provenance, verification, and licensing. STANZA is its mode of data transfer, represented by monetary value or attested certificates; the STANZA token is live on Base with 100 billion supply and no trades yet.",
-    "lastmod": "2026-12-20",
+    "title": "SpinWave \u2014 Glenride's database",
+    "description": "SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. Persistent records for Pearls, Glenride's methodology, and Witness provenance.",
+    "ai_summary": "SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. It holds persistent records that Pearls, Glenride's methodology, structures and connects, and Witness attests. Reader licensing is live via Cross-Chain; the formal licensing launch is January 15, 2027.",
+    "lastmod": "2026-12-29",
     "dynamic": false
   },
   "tale": {
@@ -47,7 +47,7 @@ export const REGISTRY = {
     "title": "Token Status \u2014 SpinWave",
     "description": "STANZA exactly as it stands: live on Base, pool deployed, no trades yet.",
     "ai_summary": "STANZA is live on Base at contract 0xf629f16ba91086e266accc417d10742f76207ba3, with 100 billion supply, 85 billion in the liquidity pool and 15 billion under creator vesting. No trade has ever executed, so there is no price.",
-    "lastmod": "2026-12-28",
+    "lastmod": "2026-12-29",
     "dynamic": false
   },
   "trust": {

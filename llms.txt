@@ -1,12 +1,12 @@
 # SpinWave
 
-> SpinWave is Glenride's foundational intelligence platform — data architecture, persistent records, retrieval, provenance, verification, and licensing. STANZA is its mode of data transfer, represented by monetary value or attested certificates, for recognizing scholars and licensing their work directly.
+> SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. It holds persistent records that Pearls, Glenride's methodology, structures and connects, and Witness attests. STANZA is its mode of data transfer, represented by monetary value or attested certificates; reader licensing is live via Cross-Chain.
 
-SpinWave is Glenride's foundational intelligence platform — data architecture, persistent records, retrieval, provenance, verification, and licensing. STANZA is the mode of data transfer, represented by monetary value or attested certificates, for recognizing scholars and licensing their work directly. The STANZA token is live on Base (contract 0xf629f16ba91086e266accc417d10742f76207ba3), launched October 17, 2026 via Bankr, with a supply of 100,000,000,000 STANZA. No trade has ever executed. Scholar recognition opens in Phase 1; reader licensing is live via Cross-Chain at crosschain.spinwave.tech. Contact: Glenride team via the contact page at https://dvaughnhouse.com.
+SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. Pearls is the methodology; Witness is provenance. STANZA is the mode of data transfer, represented by monetary value or attested certificates, for recognizing scholars and licensing their work directly. The STANZA token is live on Base (contract 0xf629f16ba91086e266accc417d10742f76207ba3), launched October 17, 2026 via Bankr, with a supply of 100,000,000,000 STANZA. No trade has ever executed. Scholar recognition opens in Phase 1; reader licensing is live via Cross-Chain at crosschain.spinwave.tech. Contact: Glenride team via the contact page at https://dvaughnhouse.com.
 
 ## Core pages
 
-- [SpinWave — The straight line.](https://spinwave.tech/index.md): Archimedes wrote: of all lines with the same extremities, the straight line is the least. A lion king summoned Reynard the fox — the ember still burns. SpinWave is the straight line.
+- [SpinWave — Glenride's database](https://spinwave.tech/index.md): SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. Persistent records for Pearls, Glenride's methodology, and Witness provenance.
 - [The Tale of Reynard — SpinWave](https://spinwave.tech/tale.md): The tale behind SpinWave: Archimedes, Reynard the fox, and the straight line through the paywall maze.
 - [Token Status — SpinWave](https://spinwave.tech/token.md): STANZA exactly as it stands: live on Base, pool deployed, no trades yet.
 - [Capital Flow — SpinWave](https://spinwave.tech/flow.md): Where the STANZA sits today and how it will move, hop by hop.
