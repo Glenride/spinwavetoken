@@ -49,9 +49,7 @@ PAGES = [
                 "holds persistent records that Pearls, Glenride's "
                 "methodology, structures and connects, and Witness "
                 "attests. Reader licensing is live via Cross-Chain; "
-                "the formal licensing launch is January 15, 2027. "
-                "The STANZA token is live on Base with 100 billion "
-                "supply and no trades yet.",
+                "the formal licensing launch is January 15, 2027.",
         "related": ["token", "trust", "flow", "how"],
     },
     {
