@@ -13,7 +13,7 @@ Generated: 2026-12-31
 > SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. Persistent records for Pearls, Glenride's methodology, and Witness provenance.
 
 Canonical: https://spinwave.tech/
-Last updated: 2026-12-29
+Last updated: 2026-12-31
 
 ## SpinWave is the database.
 The persistent record layer at the foundation of Glenride. Pearls structures what SpinWave holds. Witness attests it.
@@ -102,7 +102,7 @@ No sign-in. Record ID, certificate ID, or Base hash.
 > The tale behind SpinWave: Archimedes, Reynard the fox, and the straight line through the paywall maze.
 
 Canonical: https://spinwave.tech/tale.html
-Last updated: 2026-12-20
+Last updated: 2026-12-31
 
 Published: 2026 · Updated: December 8, 2026
 ## The maze
@@ -150,7 +150,7 @@ Ideas set free.
 > STANZA exactly as it stands: live on Base, pool deployed, no trades yet.
 
 Canonical: https://spinwave.tech/token.html
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 ## At a glance
 
@@ -245,7 +245,7 @@ Loads the Wrapped TAO → STANZA swap on Base with the verified contract prefill
 > Where the STANZA sits today and how it will move, hop by hop.
 
 Canonical: https://spinwave.tech/flow.html
-Last updated: 2026-12-20
+Last updated: 2026-12-31
 
 ## CAPITAL FLOW
 Where STANZA sits today, hop by hop. Live, on-chain.
@@ -303,7 +303,7 @@ The on-chain figures above are read from Base. The planned flows are not live �
 > What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.
 
 Canonical: https://spinwave.tech/trust.html
-Last updated: 2026-12-20
+Last updated: 2026-12-31
 
 Published: 2026 · Updated: December 9, 2026
 ## TRUST CENTER
@@ -356,7 +356,7 @@ Said plainly, because the fox respects a reader who reads:
 > The frozen SpinWave mechanism: scholar upload, license tiers, reader access. What's being built next.
 
 Canonical: https://spinwave.tech/how.html
-Last updated: 2026-12-20
+Last updated: 2026-12-31
 
 ## HOW IT WILL WORK
 The mechanism, step by step. Decided, not built yet.
@@ -440,7 +440,7 @@ We’re building it in the open, and we’re telling you exactly where it stands
 > $SPIN is now STANZA. SpinWave is Glenride's foundational intelligence platform; STANZA is the mode of data transfer — both contracts, plainly stated.
 
 Canonical: https://spinwave.tech/letter.html
-Last updated: 2026-12-20
+Last updated: 2026-12-31
 
 An open letter · December 4, 2026
 ## $SPIN is now STANZA.
@@ -508,7 +508,7 @@ This page renders the canonical certificate JSON. If this page and the JSON disa
 > A validated SpinWave record, with its pipeline state and, once confirmed, its Base anchor.
 
 Canonical: https://spinwave.tech/records.html
-Last updated: 2026-12-20
+Last updated: 2026-12-31
 
 ## At a glance
 
@@ -543,7 +543,7 @@ Certified only when the Base anchor has confirmed.
 > What SpinWave collects (almost nothing) and what it does not. Plain language.
 
 Canonical: https://spinwave.tech/privacy.html
-Last updated: 2026-12-20
+Last updated: 2026-12-31
 
 ## PRIVACY POLICY
 What we collect, what we don't, and why there's so little to say.
@@ -595,7 +595,7 @@ Last updated: December 2, 2026.
 > What STANZA is, what it is not, and the responsibilities of using this site. Plain language.
 
 Canonical: https://spinwave.tech/terms.html
-Last updated: 2026-12-20
+Last updated: 2026-12-31
 
 ## TERMS OF SERVICE
 The whole arrangement, without the legalese fog.
@@ -649,7 +649,7 @@ Last updated: December 1, 2026.
 > The SpinWave operator dashboard: your works, verdicts, verified wallet, and certificates. Sign-in required.
 
 Canonical: https://spinwave.tech/dashboard.html
-Last updated: 2026-12-20
+Last updated: 2026-12-31
 
 ## Verify a certificate
 Anyone can check a SpinWave certificate here, with no sign-in. Enter a record ID, a certificate ID, or a Base transaction hash.

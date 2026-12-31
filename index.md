@@ -3,7 +3,7 @@
 > SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. Persistent records for Pearls, Glenride's methodology, and Witness provenance.
 
 Canonical: https://spinwave.tech/
-Last updated: 2026-12-29
+Last updated: 2026-12-31
 
 ## SpinWave is the database.
 The persistent record layer at the foundation of Glenride. Pearls structures what SpinWave holds. Witness attests it.
