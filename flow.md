@@ -9,23 +9,23 @@ Last updated: 2026-12-31
 Where STANZA sits today, hop by hop. Live, on-chain.
 ## Today — where the 100 billion sits
 Every figure below is read from the Base chain. STANZA was launched once, on October 17, 2026, and the supply has not moved since except as shown. The first deployment, $SPIN (September 27, 2026), never saw a single trade and is superseded — its figures live on the [token page](https://spinwave.tech/token.html). Staggered launch: Jan 15, 2027 licensing launch; Feb 15, 2027 Witness attestations; Mar 15, 2027 certificates.
-No trades since deployment. The dashed box is the creator vesting reserve — 1 year, 30-day cliff; nothing moves for the first 30 days.
+The pool has not been activated yet. The dashed box is the creator vesting reserve — 1 year, 30-day cliff; nothing moves for the first 30 days.
 1
 Done
 ### 100B STANZA minted
 One mint, one supply, eighteen decimals. October 17, 2026.
 2
 Done
-### 85B seeded into the Uniswap V4 pool
-Paired with ForeverMoney Wrapped TAO on Base. The pool is deployed and visible on-chain.
+### 85B allocated to the Uniswap V4 pool
+Paired with ForeverMoney Wrapped TAO on Base. The pool has not been activated yet.
 3
 Done · mechanics unpublished
 ### 15B held under creator vesting
 One year, 30-day cliff — nothing moves for the first 30 days.
 4
 Not yet
-### The first trade
-Zero trades since deployment. There is a pool but effectively no market — yet.
+### Pool activation
+The liquidity pool has not been activated yet. No market, no price — yet.
 ## Tomorrow — how STANZA will move
 The repository economy, as planned. Every hop below is locked until its phase opens, except reader licensing, which is live now via Cross-Chain — the diagram shows the shape of the thing, not a promise of timing.
 1

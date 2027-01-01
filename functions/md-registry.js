@@ -34,7 +34,7 @@ export const REGISTRY = {
     "canonical": "https://spinwave.tech/flow.html",
     "title": "Capital Flow \u2014 SpinWave",
     "description": "Where the STANZA sits today and how it will move, hop by hop.",
-    "ai_summary": "Capital flow for STANZA: 100 billion minted October 17, 2026; 85 billion in the Uniswap V4 pool paired with Wrapped TAO, 15 billion under creator vesting, and no trades since deployment. Scholar recognition is locked until Phase 1; reader licensing is live via Cross-Chain.",
+    "ai_summary": "Capital flow for STANZA: 100 billion minted October 17, 2026; 85 billion allocated to the Uniswap V4 pool paired with Wrapped TAO, 15 billion under creator vesting, and the pool not yet activated. Scholar recognition is locked until Phase 1; reader licensing is live via Cross-Chain.",
     "lastmod": "2026-12-31",
     "dynamic": false
   },
@@ -45,8 +45,8 @@ export const REGISTRY = {
     "md": "/token.md",
     "canonical": "https://spinwave.tech/token.html",
     "title": "Token Status \u2014 SpinWave",
-    "description": "STANZA exactly as it stands: live on Base, pool deployed, no trades yet.",
-    "ai_summary": "STANZA is live on Base at contract 0xf629f16ba91086e266accc417d10742f76207ba3, with 100 billion supply, 85 billion in the liquidity pool and 15 billion under creator vesting. No trade has ever executed, so there is no price.",
+    "description": "STANZA exactly as it stands: live on Base; liquidity pool not yet activated, no market yet.",
+    "ai_summary": "STANZA is live on Base at contract 0xf629f16ba91086e266accc417d10742f76207ba3, with 100 billion supply, 85 billion allocated to the liquidity pool and 15 billion under creator vesting. The pool has not been activated yet, so there is no market and no price.",
     "lastmod": "2026-12-31",
     "dynamic": false
   },
@@ -58,7 +58,7 @@ export const REGISTRY = {
     "canonical": "https://spinwave.tech/trust.html",
     "title": "Trust Center \u2014 SpinWave",
     "description": "What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.",
-    "ai_summary": "The SpinWave trust center: what is live, what is not, and what a pending recognition actually is. Scholar recognition is locked until Phase 1; reader licensing is live via Cross-Chain; the STANZA token is live on Base with no trades yet.",
+    "ai_summary": "The SpinWave trust center: what is live, what is not, and what a pending recognition actually is. Scholar recognition is locked until Phase 1; reader licensing is live via Cross-Chain; the STANZA token is live on Base and its liquidity pool has not been activated yet.",
     "lastmod": "2026-12-31",
     "dynamic": false
   },

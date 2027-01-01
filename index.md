@@ -43,7 +43,7 @@ The work is validated and recorded on SpinWave.
 ### Anchored on Base, certified
 Certified only when the Base anchor confirms.
 ## Recognition
-Not an investment. Contract live, pool deployed, no market yet.
+Not an investment. Contract live, liquidity pool not yet activated, no market yet.
 Manuscript
 25,000 STANZA
 State

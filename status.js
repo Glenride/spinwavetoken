@@ -3,7 +3,7 @@
    so the site can never contradict itself about what is live. */
 window.SPIN_STATUS = [
   { label: "Token", text: "Live on Base", state: "live" },
-  { label: "Trading", text: "Not yet — pool deployed, no trades", state: "pending" },
+  { label: "Trading", text: "Not yet — liquidity pool not activated", state: "pending" },
   { label: "Scholar recognition", text: "Locked — opens Phase 1", state: "locked" },
   { label: "Reader licensing", text: "Live — via Cross-Chain (crosschain.spinwave.tech)", state: "live" },
   { label: "Staggered launch", text: "Jan 15, 2027 licensing launch; Feb 15, 2027 Witness attestations; Mar 15, 2027 certificates", state: "pending" },
@@ -31,8 +31,8 @@ window.STANZA_META = {
   supply: "100,000,000,000",
   launched: "October 17, 2026",
   launchRoute: "Bankr on Base",
-  poolNote: "85B STANZA in the liquidity pool, paired with Wrapped TAO. 15B STANZA under creator vesting (1 year, 30-day cliff).",
-  trades: "No trades have occurred since deployment."
+  poolNote: "85B STANZA allocated to the liquidity pool, paired with Wrapped TAO — pool not yet activated. 15B STANZA under creator vesting (1 year, 30-day cliff).",
+  trades: "The liquidity pool has not been activated yet; no market, no price."
 };
 window.SPIN_META = {
   name: "spinwave",

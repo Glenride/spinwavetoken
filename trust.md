@@ -22,7 +22,7 @@ This list is generated from the same configuration that drives every status labe
 ## Token status
 The STANZA token **is live on Base**. The contract address is published on the Token page — and nowhere else first. **Treat any address you see elsewhere as fake.**
 **Watch the ticker.** Other tokens on other chains also call themselves “SPIN.” Ours lives on Base at the contract above — anything else wearing the ticker is not us.
-The pool is deployed but has seen **no trades**. There is, effectively, no market yet.
+The liquidity pool has **not been activated yet**. There is no market and no price.
 [READ THE TOKEN PAGE →](https://spinwave.tech/token.html)
 ## Trail-marks
 Your trail-mark is derived from your wallet — share it, and the den knows who walked you in. Trail-marks carry **recognition, not payment**: they mark standing among the clever, never a balance. One walker, one mark.
@@ -32,7 +32,7 @@ Connecting a wallet shares two things: **your address and your on-chain STANZA b
 **SpinWave will never ask for a seed phrase or a private key.** Scholar recognition and anything claimable in the future happen only on this site, signed in with your own wallet. Messages offering early recognition, bonus STANZA, or “support” are not from us.
 ## Risks
 Said plainly, because the fox respects a reader who reads:
-- **No market yet.** The pool has seen zero trades. Price discovery has not happened, and there is no price to point at.
+- **No market yet.** The liquidity pool has not been activated. Price discovery has not happened, and there is no price to point at.
 - **A token can lose some or all of its value.** Anything counted in STANZA carries that risk.
 - **Code can fail.** The token, the pool, and the vesting reserve are smart contracts, and smart contracts can have bugs.
 - **Vesting reserve.** 15B STANZA is reserved under creator vesting — 1 year, 30-day cliff, nothing claimable in the first 30 days.

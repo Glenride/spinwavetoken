@@ -18,7 +18,7 @@ An earlier deployment, **$SPIN** (`0x4c972afefa2e4552307b87cf944e53136c361ba3`),
 STANZA is not an investment, a security offering, or a promise of profit. We make no promises about its value, and nothing on this site is financial advice. Recognition balances are **pending until Phase 1** — counted, not paid, and not withdrawable, transferable, or spendable until then.
 ## What is live and what is not
 **Live:** the STANZA token contract, the Uniswap V4 pool position, and this trust layer. **Not yet live:** the repository itself — scholar uploads and review arrive in Phase 1. **Reader licensing is live** via Cross-Chain at crosschain.spinwave.tech. The mechanism pages describe the frozen spec: what is decided, not what is shipped.
-The pool has seen no trades since deployment. Until a market forms, there is no price.
+The liquidity pool has not been activated yet. Until it is activated and a market forms, there is no price.
 ## Eligibility
 You must be at least 18 years old to interact with the token or connect a wallet. The informational pages may be read by anyone.
 ## Your responsibilities

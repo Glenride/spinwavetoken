@@ -118,8 +118,8 @@ def main():
         fail("STANZA contract from status.js missing from token.md/llms.txt")
     if "100,000,000,000" not in token_md:
         fail("token.md missing the 100B supply from status.js")
-    if "no trade has ever executed" not in token_md.lower():
-        fail("token.md must state plainly that no trade has ever executed")
+    if "liquidity pool has not been activated" not in token_md.lower():
+        fail("token.md must state plainly that the liquidity pool has not been activated yet")
 
     if not (ROOT / "functions" / "_middleware.js").exists():
         fail("functions/_middleware.js missing")

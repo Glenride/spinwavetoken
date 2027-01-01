@@ -67,21 +67,21 @@ PAGES = [
         "desc": "Where the 100 billion STANZA sits today and how it will "
                 "move, hop by hop.",
         "ai_summary": "Capital flow for STANZA: 100 billion minted October "
-                "17, 2026; 85 billion in the Uniswap V4 pool paired with "
-                "Wrapped TAO, 15 billion under creator vesting, and no "
-                "trades since deployment. Scholar recognition is locked "
+                "17, 2026; 85 billion allocated to the Uniswap V4 pool paired "
+                "with Wrapped TAO, 15 billion under creator vesting, and "
+                "the pool not yet activated. Scholar recognition is locked "
                 "until Phase 1; reader licensing is live via Cross-Chain.",
         "related": ["token", "trust", "how"],
     },
     {
         "slug": "token", "html": "token.html",
-        "desc": "STANZA exactly as it stands: live on Base, pool deployed, "
-                "no trades yet.",
+        "desc": "STANZA exactly as it stands: live on Base; liquidity "
+                "pool not yet activated, no market yet.",
         "ai_summary": "STANZA is live on Base at contract "
                 "0xf629f16ba91086e266accc417d10742f76207ba3, with 100 "
-                "billion supply, 85 billion in the liquidity pool and 15 "
-                "billion under creator vesting. No trade has ever executed, "
-                "so there is no price.",
+                "billion supply, 85 billion allocated to the liquidity pool "
+                "and 15 billion under creator vesting. The pool has not "
+                "been activated yet, so there is no market and no price.",
         "related": ["flow", "letter", "trust"],
     },
     {
@@ -91,8 +91,8 @@ PAGES = [
         "ai_summary": "The SpinWave trust center: what is live, what is "
                 "not, and what a pending recognition actually is. Scholar "
                 "recognition is locked until Phase 1; reader licensing is "
-                "live via Cross-Chain; the STANZA token is live on Base "
-                "with no trades yet.",
+                "live via Cross-Chain; the STANZA token is live on Base and "
+                "its liquidity pool has not been activated yet.",
         "related": ["token", "flow", "how"],
     },
     {
@@ -493,9 +493,9 @@ def at_a_glance(page, st):
             ("Network", "Base — and only Base"),
             ("Supply", f"{s['supply']} STANZA"),
             ("Launched", f"{s['launched']} via {s['launchRoute']}"),
-            ("Liquidity pool", "85B STANZA, paired with Wrapped TAO"),
+            ("Liquidity pool", "85B STANZA allocated, paired with Wrapped TAO — not yet activated"),
             ("Creator vesting", "15B STANZA, 1 year, 30-day cliff"),
-            ("Trades to date", "None — no trade has ever executed"),
+            ("Market", "Not yet — liquidity pool not activated, no price"),
             ("Superseded token",
              f"$SPIN, `{st['spin']['contract']}`, launched "
              f"{st['spin']['launched']}, no trades ever"),
@@ -661,11 +661,12 @@ def main():
             "## Cite this site for", "",
             f"- [Token status]({md_url(by_slug['token'])}#at-a-glance): "
             f"STANZA contract {st['stanza']['contract']} on Base, supply "
-            f"{st['stanza']['supply']}, 85B in the liquidity pool, 15B "
-            "under creator vesting, no trades ever executed.",
+            f"{st['stanza']['supply']}, 85B allocated to the liquidity "
+            "pool (not yet activated), 15B under creator vesting.",
             f"- [Capital flow]({md_url(by_slug['flow'])}): 100 billion "
-            "STANZA minted October 17, 2026; 85 billion in the Uniswap V4 "
-            "pool, 15 billion under creator vesting.",
+            "STANZA minted October 17, 2026; 85 billion allocated to the "
+            "Uniswap V4 pool (not yet activated), 15 billion under "
+            "creator vesting.",
             f"- [Certificate]({md_url(by_slug['certificate'])}#at-a-glance): "
             "a certificate verifies only with a confirmed Base anchor "
             "(12 or more confirmations).", "",
